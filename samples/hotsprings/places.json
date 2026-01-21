@@ -1,0 +1,805 @@
+[
+  {
+    "amenities": [], 
+    "audioDescription": "", 
+    "bodyText": "The administration building was built in 1936 and became a National Historic Landmark in 1987. It's the newest building to be added onto bathhouse row, and started out as the park's visitor center and museum in addition to being the administration building. It wasn't until 1989 when the visitor center and museum operations moved into the newly refurbished Fordyce Bathhouse. <br /> <br /> It was designed in 1936 by Charles Peterson and Thomas Vint of the Park Service's Eastern Planning Division. Peterson especially liked Spanish architecture as the roof is made of clay tiles and the entrance also features Spanish Baroque doors.The building does have one other function: in the basement there is a pump room and reservoir to help distribute the thermal spring water.", 
+    "credit": "", 
+    "designation": "National Park", 
+    "fullName": "Hot Springs National Park", 
+    "geometryPoiId": "", 
+    "id": "D219ABD2-714D-4793-B148-9AAC20000EC2", 
+    "images": [
+      {
+        "altText": "A rectangular, yellow building with a brown roof and a white arch decorating the large front doors.", 
+        "caption": "Hot Springs National Park Administration Building", 
+        "credit": "", 
+        "crops": [
+          {
+            "aspectRatio": "1.78", 
+            "url": "https://www.nps.gov/common/uploads/cropped_image/primary/06616434-A171-7C70-E6FBB3040EFE0367.jpg"
+          }, 
+          {
+            "aspectRatio": "1.33", 
+            "url": "https://www.nps.gov/common/uploads/cropped_image/secondary/06616434-A171-7C70-E6FBB3040EFE0367.jpg"
+          }
+        ], 
+        "description": "", 
+        "title": "Administration Building", 
+        "url": "https://www.nps.gov/common/uploads/cropped_image/06616434-A171-7C70-E6FBB3040EFE0367.jpg"
+      }
+    ], 
+    "isManagedByNps": "1", 
+    "isMapPinHidden": "0", 
+    "isOpenToPublic": "0", 
+    "isPassportStampLocation": "0", 
+    "latLong": "34.51191650836993,-93.05357502422264", 
+    "latitude": "34.51191650836993", 
+    "listingDescription": "The administration building was built in 1936 and became a National Historic Landmark in 1987. It's the newest building to be added onto bathhouse row, and started out as the park's visitor center and museum in addition to being the administration building. It wasn't until 1989 when the visitor center and museum operations moved into the newly refurbished Fordyce Bathhouse. ", 
+    "location": "", 
+    "locationDescription": "", 
+    "longitude": "-93.05357502422264", 
+    "managedByOrg": "", 
+    "managedByUrl": "", 
+    "multimedia": [], 
+    "name": "Hot Springs", 
+    "npmapId": "", 
+    "parkCode": "hosp", 
+    "passportStampImages": [], 
+    "passportStampLocationDescription": "", 
+    "quickFacts": [], 
+    "relatedOrganizations": [], 
+    "relatedParks": [
+      {
+        "designation": "National Park", 
+        "fullName": "Hot Springs National Park", 
+        "name": "Hot Springs", 
+        "parkCode": "hosp", 
+        "states": "AR", 
+        "url": "https://www.nps.gov/hosp/index.htm"
+      }
+    ], 
+    "relevanceScore": "1.0", 
+    "states": "AR", 
+    "tags": [
+      "administration building", 
+      "admin", 
+      "Bathhouse Row"
+    ], 
+    "title": "Administration Building", 
+    "url": "https://www.nps.gov/places/administration-building.htm", 
+    "url_1": "https://www.nps.gov/hosp/index.htm"
+  }, 
+  {
+    "amenities": [
+      "Benches/Seating", 
+      "Bicycle - Rack", 
+      "Picnic Shelter/Pavilion", 
+      "Scenic View/Photo Spot", 
+      "Trailhead", 
+      "Wheelchair Accessible"
+    ], 
+    "audioDescription": "Arlington Lawn in a nice little area to enjoy nature and the town. It's right across the street from the shops and right next to the hot water cascade and hot spring mountain trials. It offers many benches and a pavilion to cool off in the shade.", 
+    "bodyText": "Arlington Lawn gets its name from the fact that the first two versions of the luxury hotel now located north of the park across Fountain Street were located here on government property. The first, a 150-room wooden structure completed in 1875, was designed specifically to offer patrons the most modern, first-class accommodations possible, the same as they would expect in New York or Chicago. It was replaced in 1893 by a larger, more elaborate brick, stone, and iron version. The grand hotel was of Moorish and Spanish Renaissance style and featured a glass-topped rotunda, large ballroom, and bridges onto Hot Springs Mountain from several floors. It offered 300 guest rooms, 50 of which had private bathrooms. The 2nd Arlington burned in 1923 and was replaced in 1925 by the iconic 500-room Arlington Hotel still in use today.", 
+    "credit": "", 
+    "designation": "National Park", 
+    "fullName": "Hot Springs National Park", 
+    "geometryPoiId": "", 
+    "id": "A6B52836-B617-442D-9989-B8D800FD1B6A", 
+    "images": [
+      {
+        "altText": "A group of young boys practice catching baseballs on the green lawn.", 
+        "caption": "Arlington Lawn, at the northern end of Bathhouse Row", 
+        "credit": "NPS Photo/M. Smith", 
+        "crops": [
+          {
+            "aspectRatio": "1.78", 
+            "url": "https://www.nps.gov/common/uploads/cropped_image/primary/06AFE1B2-A050-9B66-61BCD24766095E15.jpg"
+          }, 
+          {
+            "aspectRatio": "1.33", 
+            "url": "https://www.nps.gov/common/uploads/cropped_image/secondary/06AFE1B2-A050-9B66-61BCD24766095E15.jpg"
+          }
+        ], 
+        "description": "", 
+        "title": "Arlington Lawn", 
+        "url": "https://www.nps.gov/common/uploads/cropped_image/06AFE1B2-A050-9B66-61BCD24766095E15.jpg"
+      }
+    ], 
+    "isManagedByNps": "1", 
+    "isMapPinHidden": "0", 
+    "isOpenToPublic": "1", 
+    "isPassportStampLocation": "0", 
+    "latLong": "34.51612417325656,-93.05284512028183", 
+    "latitude": "34.51612417325656", 
+    "listingDescription": "Arlington Lawn in a nice little area to enjoy nature and the town. It's right across the street from the shops and right next to the hot water cascade and hot spring mountain trials. It offers many benches and a pavilion to cool off in the shade.", 
+    "location": "", 
+    "locationDescription": "", 
+    "longitude": "-93.05284512028183", 
+    "managedByOrg": "", 
+    "managedByUrl": "", 
+    "multimedia": [], 
+    "name": "Hot Springs", 
+    "npmapId": "", 
+    "parkCode": "hosp", 
+    "passportStampImages": [], 
+    "passportStampLocationDescription": "", 
+    "quickFacts": [], 
+    "relatedOrganizations": [], 
+    "relatedParks": [
+      {
+        "designation": "National Park", 
+        "fullName": "Hot Springs National Park", 
+        "name": "Hot Springs", 
+        "parkCode": "hosp", 
+        "states": "AR", 
+        "url": "https://www.nps.gov/hosp/index.htm"
+      }
+    ], 
+    "relevanceScore": "1.0", 
+    "states": "AR", 
+    "tags": [
+      "Arlington Lawn", 
+      "lawn", 
+      "Pets", 
+      "Bathhouse Row"
+    ], 
+    "title": "Arlington Lawn", 
+    "url": "https://www.nps.gov/places/arlington-lawn.htm", 
+    "url_1": "https://www.nps.gov/hosp/index.htm"
+  }, 
+  {
+    "amenities": [], 
+    "audioDescription": "A large hospital building on top of a hill. It has a grand entrance with tower at the top. It's made of tan brick and concrete, and stand tall and authoritative. Due to being out of use, the windows are dark and the building looks resting.", 
+    "bodyText": "<p>Hot Springs is home to the former Army-Navy Hospital, the first general hospital in the nation that provided treatment to both Army and Navy patients.</p> <p>The dream of the Army-Navy Hospital came to be during a dinner party in the Palace Bathhouse in 1882. Sen. John Logan declared Hot Springs to be “an ideal location for an institution of this character” and promised to introduce legislation for an appropriation upon his return to Washington, D.C. The Army-Navy Hospital opened to patients in January 1887 and was led by the Secretary of War, but control was handed off to the U.S. Army in 1957.</p> <p>In the early 1930s, the original building was replaced with a brick-mortar and steel facility with 412 beds. It cost a mere $1.5 million, which would equal nearly $15 million in today’s market. (Photos of both facilities seen below)</p> <p>During World War II, the hospital was at its peak business, having become the army’s leading medical facility in the country for treating patients with arthritis. Even after the close of the war, the hospital continued to grow, serving more than 100,000 veterans by 1945.</p> <p>In 1960, the hospital became a rehabilitation center and was run by the state of Arkansas. It continues to serve as one of the most interesting historical landmarks in the state.</p>", 
+    "credit": "", 
+    "designation": "National Park", 
+    "fullName": "Hot Springs National Park", 
+    "geometryPoiId": "", 
+    "id": "9F104205-0C35-4AAD-9B72-E36FE8764B52", 
+    "images": [
+      {
+        "altText": "A large tan brick building behind a hill of green grass", 
+        "caption": "The Rehabilitated Army & Navy Hospital", 
+        "credit": "NPS Photo/Mitch Smith", 
+        "crops": [
+          {
+            "aspectRatio": "1.78", 
+            "url": "https://www.nps.gov/common/uploads/cropped_image/primary/5A3F593D-A166-4921-10211C79026CFCAA.jpg"
+          }, 
+          {
+            "aspectRatio": "1.33", 
+            "url": "https://www.nps.gov/common/uploads/cropped_image/secondary/5A3F593D-A166-4921-10211C79026CFCAA.jpg"
+          }
+        ], 
+        "description": "", 
+        "title": "Army Navy Hospital", 
+        "url": "https://www.nps.gov/common/uploads/cropped_image/5A3F593D-A166-4921-10211C79026CFCAA.jpg"
+      }
+    ], 
+    "isManagedByNps": "1", 
+    "isMapPinHidden": "0", 
+    "isOpenToPublic": "1", 
+    "isPassportStampLocation": "0", 
+    "latLong": "34.5121762854603,-93.05261673791665", 
+    "latitude": "34.5121762854603", 
+    "listingDescription": "Hot Springs is home to the former Army-Navy Hospital, the first general hospital in the nation that provided treatment to both Army and Navy patients.", 
+    "location": "", 
+    "locationDescription": "", 
+    "longitude": "-93.05261673791665", 
+    "managedByOrg": "", 
+    "managedByUrl": "", 
+    "multimedia": [
+      {
+        "id": "943A177B-D7C1-41CD-8B68-B611234D7B5C", 
+        "title": "Army Navy Hospital Today ", 
+        "type": "multimedia/galleries", 
+        "url": "https://www.nps.gov/media/photo/gallery.htm?pg=6618946&id=943A177B-D7C1-41CD-8B68-B611234D7B5C"
+      }, 
+      {
+        "id": "43E7A934-5F3F-481F-9455-DAC639D6F909", 
+        "title": "Army - Navy Hospital ", 
+        "type": "multimedia/galleries", 
+        "url": "https://www.nps.gov/media/photo/gallery.htm?pg=6618946&id=43E7A934-5F3F-481F-9455-DAC639D6F909"
+      }
+    ], 
+    "name": "Hot Springs", 
+    "npmapId": "", 
+    "parkCode": "hosp", 
+    "passportStampImages": [], 
+    "passportStampLocationDescription": "", 
+    "quickFacts": [], 
+    "relatedOrganizations": [], 
+    "relatedParks": [
+      {
+        "designation": "National Park", 
+        "fullName": "Hot Springs National Park", 
+        "name": "Hot Springs", 
+        "parkCode": "hosp", 
+        "states": "AR", 
+        "url": "https://www.nps.gov/hosp/index.htm"
+      }
+    ], 
+    "relevanceScore": "1.0", 
+    "states": "AR", 
+    "tags": [
+      "Army navy hospital", 
+      "hospital", 
+      "building on top of hill", 
+      "historic", 
+      "around the park"
+    ], 
+    "title": "Army and Navy Hospital", 
+    "url": "https://www.nps.gov/places/army-and-navy-hospital.htm", 
+    "url_1": "https://www.nps.gov/hosp/index.htm"
+  }, 
+  {
+    "amenities": [], 
+    "audioDescription": "Standing on the walking path, Arsenic Spring is one of two green boxes located on a short, steep section of hillside. Arsenic Spring is the lower spring at the surface of the lawn while Arsenic Spring North is located a few feet higher in elevation. Between the visitor and the green boxes is a landscaped area with plants and a fence. To the right of the viewer is the maintenance area. To the left is more landscaping at the base of the hillside.", 
+    "bodyText": "Arsenic Spring is the northernmost of the springs located along Hot Springs Creek. Historical photos show that the spring emerged at the base of a cliff of tufa. By the late 1800s, a Victorian-era wooden structure was built over the spring.<br /> <br /> Despite its name, Arsenic Spring became a favorite drinking spring for nineteenth century visitors, particularly for women. A national publication in the 1870s wrote that Arsenic Spring was “in great repute among the fair sex, who fancy that it improves their complexion.”<br /> <br /> Drinking the hot water from springs like Arsenic Spring was an important step in the hot springs treatment for health seekers. Physicians believed the hydrating waters helped flush out toxins. Though temperature and waterflow has changed over the years, in 1901, the water emerged at 134 degrees and 7.5 gal/minute.<br /> <br /> Testing showed that it had a similar chemical profile to the other springs. Fortunately, there was no arsenic to be found in the waters.<br /> <br /> The water of Arsenic Spring temporarily dried up in the 1880s, when blasting along the base of Hot Springs Mountain interrupted the flow of thermal water.<br /> <br /> By 1901, Arsenic Spring was inaccessible underneath the Arlington Hotel. Following the destruction of Arlington Hotel due to fire in the 1920s, the Arsenic Spring was covered by tufa and dirt.<br /> <br /> Eventually the spring water was combined into the park’s common collection system. Today’s hot water fountains in the park include the water of Arsenic Spring.", 
+    "credit": "", 
+    "designation": "National Park", 
+    "fullName": "Hot Springs National Park", 
+    "geometryPoiId": "", 
+    "id": "B265FCD3-EBC5-4591-AA37-83D87D53810D", 
+    "images": [
+      {
+        "altText": "Six well-dressed men & women in front of carved railings of Arsenic Spring covered porch.", 
+        "caption": "19th century visitors made Arsenic Springs one of Hot Springs' most popular drinking destinations.", 
+        "credit": "NPS/Archive", 
+        "crops": [
+          {
+            "aspectRatio": "1.78", 
+            "url": "https://www.nps.gov/common/uploads/cropped_image/primary/17F5D7F8-AFA5-67E6-70BDCB5DC1617D71.jpg"
+          }, 
+          {
+            "aspectRatio": "1.33", 
+            "url": "https://www.nps.gov/common/uploads/cropped_image/secondary/17F5D7F8-AFA5-67E6-70BDCB5DC1617D71.jpg"
+          }
+        ], 
+        "description": "", 
+        "title": "HOSP 386-Arsenic Spring", 
+        "url": "https://www.nps.gov/common/uploads/cropped_image/17F5D7F8-AFA5-67E6-70BDCB5DC1617D71.jpg"
+      }
+    ], 
+    "isManagedByNps": "1", 
+    "isMapPinHidden": "0", 
+    "isOpenToPublic": "0", 
+    "isPassportStampLocation": "0", 
+    "latLong": "34.51577750323126,-93.0530834197998", 
+    "latitude": "34.51577750323126", 
+    "listingDescription": "Arsenic Spring is the northernmost of the springs located along Hot Springs Creek. By the late 1800s, a Victorian-era wooden structure was built over the spring. Despite its name, Arsenic Spring became a favorite drinking spring for nineteenth century visitors. A national publication in the 1870s wrote that Arsenic Spring was “in great repute among the fair sex, who fancy that it improves their complexion.\"", 
+    "location": "", 
+    "locationDescription": "", 
+    "longitude": "-93.0530834197998", 
+    "managedByOrg": "", 
+    "managedByUrl": "", 
+    "multimedia": [], 
+    "name": "Hot Springs", 
+    "npmapId": "", 
+    "parkCode": "hosp", 
+    "passportStampImages": [], 
+    "passportStampLocationDescription": "", 
+    "quickFacts": [
+      {
+        "id": "5C252B96-2DEB-4EF4-91D1-B5D2B202FCD7", 
+        "name": "Location", 
+        "value": "Hot Springs, Arkansas"
+      }, 
+      {
+        "id": "208F1B3C-44DC-4CF5-9A61-9B26A364D701", 
+        "name": "Significance", 
+        "value": "Arsenic Spring was one of the most popular drinking-water springs for 19th century visitors to Hot Springs Reservation."
+      }
+    ], 
+    "relatedOrganizations": [], 
+    "relatedParks": [
+      {
+        "designation": "National Park", 
+        "fullName": "Hot Springs National Park", 
+        "name": "Hot Springs", 
+        "parkCode": "hosp", 
+        "states": "AR", 
+        "url": "https://www.nps.gov/hosp/index.htm"
+      }
+    ], 
+    "relevanceScore": "1.0", 
+    "states": "AR", 
+    "tags": [
+      "Hot spring", 
+      "thermal feature", 
+      "mineral springs", 
+      "Victorian era", 
+      "spa", 
+      "drinking water"
+    ], 
+    "title": "Arsenic Spring", 
+    "url": "https://www.nps.gov/places/arsenic-spring.htm", 
+    "url_1": "https://www.nps.gov/hosp/index.htm"
+  }, 
+  {
+    "amenities": [
+      "Scenic View/Photo Spot"
+    ], 
+    "audioDescription": "Large novaculite rock formations making an opening in the side of the mountain for a scenic view.", 
+    "bodyText": "Balanced Rock is located on Sugarloaf Mountain along Sunset Trail between Blacksnake and Cedarglades Road. It's a huge novaculite outcrop with a great view. ", 
+    "credit": "", 
+    "designation": "National Park", 
+    "fullName": "Hot Springs National Park", 
+    "geometryPoiId": "", 
+    "id": "A0ABA175-0403-4FBE-9D5C-3979FCCECFA1", 
+    "images": [
+      {
+        "altText": "A sunset over a round hill spilling into a valley", 
+        "caption": "Balanced Rock at sunset", 
+        "credit": "NPS Photo/Mitch Smith", 
+        "crops": [
+          {
+            "aspectRatio": "1.78", 
+            "url": "https://www.nps.gov/common/uploads/cropped_image/primary/5B47D371-D7BA-8965-75D6171FAFDC054E.jpg"
+          }, 
+          {
+            "aspectRatio": "1.33", 
+            "url": "https://www.nps.gov/common/uploads/cropped_image/secondary/5B47D371-D7BA-8965-75D6171FAFDC054E.jpg"
+          }
+        ], 
+        "description": "", 
+        "title": "Balanced Rock", 
+        "url": "https://www.nps.gov/common/uploads/cropped_image/5B47D371-D7BA-8965-75D6171FAFDC054E.jpg"
+      }
+    ], 
+    "isManagedByNps": "1", 
+    "isMapPinHidden": "0", 
+    "isOpenToPublic": "1", 
+    "isPassportStampLocation": "0", 
+    "latLong": "34.52486117580579,-93.07490559948194", 
+    "latitude": "34.52486117580579", 
+    "listingDescription": "Balanced Rock is located on Sugarloaf Mountain along Sunset Trail between Blacksnake and Cedarglades Road. It's a huge novaculite outcrop with a great view. ", 
+    "location": "", 
+    "locationDescription": "", 
+    "longitude": "-93.07490559948194", 
+    "managedByOrg": "", 
+    "managedByUrl": "", 
+    "multimedia": [], 
+    "name": "Hot Springs", 
+    "npmapId": "", 
+    "parkCode": "hosp", 
+    "passportStampImages": [], 
+    "passportStampLocationDescription": "", 
+    "quickFacts": [], 
+    "relatedOrganizations": [], 
+    "relatedParks": [
+      {
+        "designation": "National Park", 
+        "fullName": "Hot Springs National Park", 
+        "name": "Hot Springs", 
+        "parkCode": "hosp", 
+        "states": "AR", 
+        "url": "https://www.nps.gov/hosp/index.htm"
+      }
+    ], 
+    "relevanceScore": "1.0", 
+    "states": "AR", 
+    "tags": [
+      "Balanced Rock", 
+      "sunset trail", 
+      "sugarloaf mountain", 
+      "view point", 
+      "hiking"
+    ], 
+    "title": "Balanced Rock", 
+    "url": "https://www.nps.gov/places/balanced-rock.htm", 
+    "url_1": "https://www.nps.gov/hosp/index.htm"
+  }, 
+  {
+    "amenities": [], 
+    "audioDescription": "Standing on the lawn below Big Iron Spring, the grassy hillside is covered in a few bushes, trees and other spring boxes. The green box covering Big Iron Spring is approximately 20 feet above the level of the lawn. A fence to the left surrounds a maintenance yard. Directly below the spring box is the Superior Bathhouse Brewery and its outdoor patio. Please do not climb up the hillside to the spring box.", 
+    "bodyText": "The Big Iron Spring is located near the base of Hot Springs Mountain. Historical photos show the spring as a tall mound of tufa rising next to the stream bed, situated under a bluff of exposed rock.<br /> <br /> In a 1901 survey the water emerged at 147 degrees, the hottest in that year’s survey, and flowed out at 140 gal/minute.<br /> <br /> By all accounts, the spring was large in several ways. One observer described the mouth of the spring as “a vein nearly as large as the body of a man.” Big Iron Spring produced 250,000 gallons, approximately one-third, of the more than 700,000 gallons of daily water.<br /> <br /> The spring was named for the brownish, rust-colored deposits that the thermal waters created on the tufa outcrop. There was a small amount of Iron found in the water, but not a concentration significantly different from other springs in the park.<br /> <br /> The Big Iron name could be found throughout nineteenth century Hot Springs. In the 1870s, a developer built a bathhouse adjacent to the spring and named the establishment Big Iron Bath House. Big Iron spring water was piped into the bathhouse. The waters of the Big Iron were one of the most popular springs for drinking water.<br /> <br /> Bathhouse developers used dynamite to blast away large portions of tufa rock in the 1880s. The blasting altered the flow of the thermal water, causing the spring to temporarily dry up.<br /> <br /> By 1901, Big Iron Spring was no longer visible. Due to development, it was covered in 5 feet of soil.<br /> <br /> Today, the water of Big Iron Spring contributes significantly the overall average temperature of Hot Springs' thermal water of 143 degrees Fahrenheit.", 
+    "credit": "", 
+    "designation": "National Park", 
+    "fullName": "Hot Springs National Park", 
+    "geometryPoiId": "", 
+    "id": "85ED0AD4-51E0-4ABD-A779-03D1EE687432", 
+    "images": [
+      {
+        "altText": "Black and White photo of six men sitting on a rock outcrop beneath a bluff along a creek.", 
+        "caption": "A group of men are seated on the tufa mound created by Big Iron Spring in Hot Springs, Arkansas", 
+        "credit": "NPS/Archives", 
+        "crops": [
+          {
+            "aspectRatio": "1.78", 
+            "url": "https://www.nps.gov/common/uploads/cropped_image/primary/E9FF1746-F782-A5EA-40C1E9430FD1C9E4.jpg"
+          }, 
+          {
+            "aspectRatio": "1.33", 
+            "url": "https://www.nps.gov/common/uploads/cropped_image/secondary/E9FF1746-F782-A5EA-40C1E9430FD1C9E4.jpg"
+          }
+        ], 
+        "description": "", 
+        "title": "HOSP 1918", 
+        "url": "https://www.nps.gov/common/uploads/cropped_image/E9FF1746-F782-A5EA-40C1E9430FD1C9E4.jpg"
+      }
+    ], 
+    "isManagedByNps": "1", 
+    "isMapPinHidden": "0", 
+    "isOpenToPublic": "1", 
+    "isPassportStampLocation": "0", 
+    "latLong": "34.51463268415043,-93.0534964799881", 
+    "latitude": "34.51463268415043", 
+    "listingDescription": "Big Iron Spring is the largest and one of the hottest springs in Hot Springs. It was a centerpiece of 19th century Hot Springs both as a functioning spring and a marketable name.", 
+    "location": "", 
+    "locationDescription": "", 
+    "longitude": "-93.0534964799881", 
+    "managedByOrg": "", 
+    "managedByUrl": "", 
+    "multimedia": [], 
+    "name": "Hot Springs", 
+    "npmapId": "", 
+    "parkCode": "hosp", 
+    "passportStampImages": [], 
+    "passportStampLocationDescription": "", 
+    "quickFacts": [
+      {
+        "id": "5C252B96-2DEB-4EF4-91D1-B5D2B202FCD7", 
+        "name": "Location", 
+        "value": "Hot Springs, Arkansas"
+      }, 
+      {
+        "id": "208F1B3C-44DC-4CF5-9A61-9B26A364D701", 
+        "name": "Significance", 
+        "value": "Big Iron is one of the largest and hottest springs in the park and was the site of significant bathhouse development in the 19th century."
+      }
+    ], 
+    "relatedOrganizations": [], 
+    "relatedParks": [
+      {
+        "designation": "National Park", 
+        "fullName": "Hot Springs National Park", 
+        "name": "Hot Springs", 
+        "parkCode": "hosp", 
+        "states": "AR", 
+        "url": "https://www.nps.gov/hosp/index.htm"
+      }
+    ], 
+    "relevanceScore": "1.0", 
+    "states": "AR", 
+    "tags": [
+      "Hot spring", 
+      "thermal feature", 
+      "mineral springs", 
+      "spa"
+    ], 
+    "title": "Big Iron Spring", 
+    "url": "https://www.nps.gov/places/big-iron-spring.htm", 
+    "url_1": "https://www.nps.gov/hosp/index.htm"
+  }, 
+  {
+    "amenities": [
+      "Historical/Interpretive Information/Exhibits", 
+      "Wheelchair Accessible"
+    ], 
+    "audioDescription": "The Buckstaff Bathhouse is a large three story building with blue and white stripped awnings on all of its 25 windows. Made of brick and concrete, it stands strong along bathhouse row with neatly trimmed square hedges separating it from the sidewalk. Beyond the hedges is a grassy lawn and blue rocking chairs provided on its porch. Leading up to the porch is a long ramp with golden handlebars and potted plants just before the entrance.", 
+    "bodyText": "Orginally opened in 1912, the Buckstaff is the only facility on the Row that has never fully closed since it first started offering baths. For information about services, rates, and reservations, please <a href=\"https://www.buckstaffbaths.com/services\">visit their website</a> or call them directly at (501) 623-2308.", 
+    "credit": "", 
+    "designation": "National Park", 
+    "fullName": "Hot Springs National Park", 
+    "geometryPoiId": "", 
+    "id": "01AA1834-C199-4FDA-BE36-9BC4A0922F01", 
+    "images": [
+      {
+        "altText": "Buckstaff Bathhouse", 
+        "caption": "Buckstaff Bathhouse", 
+        "credit": "NPS Photo/Mitch Smith", 
+        "crops": [
+          {
+            "aspectRatio": "1.78", 
+            "url": "https://www.nps.gov/common/uploads/cropped_image/primary/B58D3CF5-91D1-E3C1-EF826D63C4E5010D.jpg"
+          }, 
+          {
+            "aspectRatio": "1.33", 
+            "url": "https://www.nps.gov/common/uploads/cropped_image/secondary/B58D3CF5-91D1-E3C1-EF826D63C4E5010D.jpg"
+          }
+        ], 
+        "description": "", 
+        "title": "Buckstaff Bathhouse", 
+        "url": "https://www.nps.gov/common/uploads/cropped_image/B58D3CF5-91D1-E3C1-EF826D63C4E5010D.jpg"
+      }
+    ], 
+    "isManagedByNps": "1", 
+    "isMapPinHidden": "0", 
+    "isOpenToPublic": "1", 
+    "isPassportStampLocation": "0", 
+    "latLong": "34.5124940693691,-93.05369321610264", 
+    "latitude": "34.5124940693691", 
+    "listingDescription": "Orginally opened in 1912, the Buckstaff is the only facility on the Row that has never fully closed since it first started offering baths. For information about services, rates, and reservations, please visit their website (www.buckstaffbaths.com) or call them directly at (501) 623-2308.", 
+    "location": "", 
+    "locationDescription": "", 
+    "longitude": "-93.05369321610264", 
+    "managedByOrg": "", 
+    "managedByUrl": "", 
+    "multimedia": [], 
+    "name": "Hot Springs", 
+    "npmapId": "", 
+    "parkCode": "hosp", 
+    "passportStampImages": [], 
+    "passportStampLocationDescription": "", 
+    "quickFacts": [], 
+    "relatedOrganizations": [], 
+    "relatedParks": [
+      {
+        "designation": "National Park", 
+        "fullName": "Hot Springs National Park", 
+        "name": "Hot Springs", 
+        "parkCode": "hosp", 
+        "states": "AR", 
+        "url": "https://www.nps.gov/hosp/index.htm"
+      }
+    ], 
+    "relevanceScore": "1.0", 
+    "states": "AR", 
+    "tags": [
+      "buckstaff", 
+      "Bathhouse", 
+      "bathing", 
+      "tub", 
+      "Baths", 
+      "water", 
+      "Bathhouse Row", 
+      "spa"
+    ], 
+    "title": "Buckstaff Bathhouse", 
+    "url": "https://www.nps.gov/places/buckstaff-bathhouse.htm", 
+    "url_1": "https://www.nps.gov/hosp/index.htm"
+  }, 
+  {
+    "amenities": [], 
+    "audioDescription": "Standing near the approximate location of the Corn Hole, the paved Grand Promenade traverses north and south along the hillside. On the east side of the Promenade, the hot water overflow chute travels down a natural ravine. On the west side, a small open area is bounded by a chain-link fence and the bathhouses stand at the bottom of the tufa bluff, beyond the fence. To the north, along the Promenade, an exposed tufa bluff lines the right side of the path and several green boxes are on the left side. To the south, along the Promenade, the balustrade appears a few hundred feet away.", 
+    "bodyText": "Corn Hole Springs attracted a broad range of bathers in the nineteenth century because of its ability to treat specific foot ailments.<br /> <br /> The location of Corn Hole is an approximation as it has been covered by more than a century of development. In the nineteenth century, visitors dug into the tufa rock at the mouth of Corn Hole Spring, creating a deeper hole. Bathers placed benches around the spring to make it easier to sit with their feet in the water.<br /> <br /> The Corn Hole was named for its reported power to remove corns, calluses, and bunions on bathers’ feet. Bathers typically sat on the wooden benches and placed their feet in the muddy, 120-degree water for upwards of half an hour. After a week of daily foot-bathing, Bathers could then visit a “corn doctor” practicing near the spring who examined the corns and removed them for 25 cents per callus.<br /> <br /> Corn Hole was popular among all classes of Hot Springs visitors. Observers frequently reported that Corn Hole was the most sociable location in Hot Springs, as strangers chatted about topics like the destruction of Ral Hole and their experiences during the Civil War, while healing their feet. In 1879, a Washington D.C.-based reporter described Corn Hole as “a truly democratic gathering. A judge, a tramp, a Senator, a backwoodsman, may here be sandwhiched.” The only social division was by gender, as women bathed in the morning and men in the afternoon.<br /> <br /> Though Corn Hole was a popular destination for visitors, visitors’ attempts to expand the size of the spring through dynamite blasting caused the spring waters to flow elsewhere. The spring never appeared at its previous location. It was not listed among the active springs in a 1901 survey.", 
+    "credit": "", 
+    "designation": "National Park", 
+    "fullName": "Hot Springs National Park", 
+    "geometryPoiId": "", 
+    "id": "412BE36F-71F0-4511-B0EF-79F735126DA5", 
+    "images": [
+      {
+        "altText": "Five women in Victorian-style clothing sit on wooden benches with their feet in a pool of water.", 
+        "caption": "Men and women bathed separately at Corn Hole, women in the morning, men in the afternoon, c1870s.", 
+        "credit": "NPS/Archive", 
+        "crops": [
+          {
+            "aspectRatio": "1.78", 
+            "url": "https://www.nps.gov/common/uploads/cropped_image/primary/218BEA5A-FD68-B673-A7F237DC638CEDC6.jpg"
+          }, 
+          {
+            "aspectRatio": "1.33", 
+            "url": "https://www.nps.gov/common/uploads/cropped_image/secondary/218BEA5A-FD68-B673-A7F237DC638CEDC6.jpg"
+          }
+        ], 
+        "description": "", 
+        "title": "HOSP 2642", 
+        "url": "https://www.nps.gov/common/uploads/cropped_image/218BEA5A-FD68-B673-A7F237DC638CEDC6.jpg"
+      }
+    ], 
+    "isManagedByNps": "1", 
+    "isMapPinHidden": "0", 
+    "isOpenToPublic": "0", 
+    "isPassportStampLocation": "0", 
+    "latLong": "34.51415530320697,-93.05297613143921", 
+    "latitude": "34.51415530320697", 
+    "listingDescription": "Corn Hole Springs attracted a broad range of bathers in the nineteenth century because of its ability to treat specific foot ailments. Observers frequently reported that Corn Hole was the most sociable location in Hot Springs, as strangers chatted about topics like the destruction of Ral Hole and their experiences during the Civil War, while healing their feet.", 
+    "location": "", 
+    "locationDescription": "", 
+    "longitude": "-93.05297613143921", 
+    "managedByOrg": "", 
+    "managedByUrl": "", 
+    "multimedia": [], 
+    "name": "Hot Springs", 
+    "npmapId": "", 
+    "parkCode": "hosp", 
+    "passportStampImages": [], 
+    "passportStampLocationDescription": "", 
+    "quickFacts": [
+      {
+        "id": "5C252B96-2DEB-4EF4-91D1-B5D2B202FCD7", 
+        "name": "Location", 
+        "value": "Hot Springs, Arkansas"
+      }, 
+      {
+        "id": "208F1B3C-44DC-4CF5-9A61-9B26A364D701", 
+        "name": "Significance", 
+        "value": "Corn Hole Springs attracted a broad range of bathers in the nineteenth century seeking treatment for specific foot ailments."
+      }
+    ], 
+    "relatedOrganizations": [], 
+    "relatedParks": [
+      {
+        "designation": "National Park", 
+        "fullName": "Hot Springs National Park", 
+        "name": "Hot Springs", 
+        "parkCode": "hosp", 
+        "states": "AR", 
+        "url": "https://www.nps.gov/hosp/index.htm"
+      }
+    ], 
+    "relevanceScore": "1.0", 
+    "states": "AR", 
+    "tags": [
+      "medicinal", 
+      "thermal feature", 
+      "Public Health History", 
+      "Hot spring", 
+      "Victorian era", 
+      "Grand Promenade"
+    ], 
+    "title": "Corn Hole", 
+    "url": "https://www.nps.gov/places/corn-hole.htm", 
+    "url_1": "https://www.nps.gov/hosp/index.htm"
+  }, 
+  {
+    "amenities": [
+      "Benches/Seating", 
+      "Historical/Interpretive Information/Exhibits"
+    ], 
+    "audioDescription": "Standing in front of the Display Springs, a lower spring emerges to the left, and the upper spring to the right. The water from these springs is directed via small streams towards a shallow, rock-lined pool. The water is slightly steamy and a green, moss-like plant grows under the path of the water. Behind the springs is a small hillside mixed with trees. In front of the springs is a brick patio for visitors to walk on.", 
+    "bodyText": "The Display Springs are some of the few open-air springs accessible in the Park and<a> </a>are an excellent place to learn to “read’ the landscape for clues about the Hot Springs thermal water cycle.<br /> <br /> The ridges on either side of the valley are composed of a hard, erosion resistant rock called novaculite. The ridges formed during a mountain-building event hundreds of millions of years ago when the ground was squeezed like an accordion into a wave-like shape.<br /> <br /> When rain water falls in the area, some of it is absorbed into the ground, enters the novaculite--and a lower chert layer-- through cracks in the rock, and then follows the plunging rock layers roughly a mile underground, beneath Hot Springs Mountain. As the water travels downwards, the water is heated to roughly 160 degrees fahrenheit by the increasing heat of the Earth, a phenomemon called the geothermal gradient.<br /> <br /> Fault lines help direct the heated water back to the surface. In the area where you are standing, two faults “alpha” and “beta” reach the surface. The location of the “alpha” fault is more clearly visible as it roughly follows Central Avenue and Fountain Street. The “beta” fault roughly follows the top edge of Hot Springs Mountain.<br /> <br /> The faults also formed from the squeezing pressures of the ancient mountain-building event. Large sections of rocks-- hundreds of feet wide and thousands of feet long-- shifted against each other, with one block section sliding up relative to the other, in what is called a \"thrust fault.\" The long fault zones connect the deep aquifer of heated water to the surface and act as a superhighway to conduct the hot water back upwards.<br /> <br /> Most of the four dozen springs, including the Display Springs, emerge in this fault zone, in roughly a 460m by 120m area at the base of Hot Springs Mountain. This area contains several sandstone outcrops associated with the spring openings. The sandstone fractures easily, allowing the thermal water to travel through it. Part of the sandstone layer is visible at the top of the balustrade next to the Display Springs.<br /> <br /> Individual springs then tell the unique story of each flow of water. At the Display Springs, the upper spring is generally slightly hotter than the lower spring, suggesting that the cooler lower spring has a greater interaction with non-thermal water as it reaches the surface than slightly warmer upper spring.  <br /> <br /> Scientists in the 1970s determined that the time it takes one water particle to rain, flow down the rock layers, be heated at depth, and return to the surface via the fault line is over 4,000 years! The roughly four dozen springs produce over 700,000 gallons of water a day, at an average temperature of 143 degrees fahrenheit, easily the hottest springs east of the Rocky Mountains.<br /> <br /> The water from the Display Springs, as well as the other thermal water, eventually enters Hot Springs Creek. Today, Hot Springs Creek is covered by the Creek Arch as it passes through Bathhouse Row. Visitors walking on the Magnolia Walk are walking on top of Hot Springs Creek.", 
+    "credit": "", 
+    "designation": "National Park", 
+    "fullName": "Hot Springs National Park", 
+    "geometryPoiId": "", 
+    "id": "84810559-561E-48C1-9586-B8C6DDC3436F", 
+    "images": [
+      {
+        "altText": "A couple admiring the thermal water from the display spring", 
+        "caption": "Maurice Historic Spring", 
+        "credit": "NPS Photo/Mitch Smith", 
+        "crops": [
+          {
+            "aspectRatio": "1.78", 
+            "url": "https://www.nps.gov/common/uploads/cropped_image/primary/F3E60131-91B8-69AB-BE595F76216762A0.jpg"
+          }, 
+          {
+            "aspectRatio": "1.33", 
+            "url": "https://www.nps.gov/common/uploads/cropped_image/secondary/F3E60131-91B8-69AB-BE595F76216762A0.jpg"
+          }
+        ], 
+        "description": "", 
+        "title": "Maurice Display Spring", 
+        "url": "https://www.nps.gov/common/uploads/cropped_image/F3E60131-91B8-69AB-BE595F76216762A0.jpg"
+      }
+    ], 
+    "isManagedByNps": "1", 
+    "isMapPinHidden": "0", 
+    "isOpenToPublic": "1", 
+    "isPassportStampLocation": "0", 
+    "latLong": "34.514032667579556,-93.05315281837458", 
+    "latitude": "34.514032667579556", 
+    "listingDescription": "This display spring is one of the few thermal springs that can be seen along Bathhouse Row. It is located behind the Maurice Bathhouse, alongside Steven's Balustrade.", 
+    "location": "", 
+    "locationDescription": "", 
+    "longitude": "-93.05315281837458", 
+    "managedByOrg": "", 
+    "managedByUrl": "", 
+    "multimedia": [], 
+    "name": "Hot Springs", 
+    "npmapId": "", 
+    "parkCode": "hosp", 
+    "passportStampImages": [], 
+    "passportStampLocationDescription": "", 
+    "quickFacts": [
+      {
+        "id": "5C252B96-2DEB-4EF4-91D1-B5D2B202FCD7", 
+        "name": "Location", 
+        "value": "Hot Springs, Arkansas"
+      }, 
+      {
+        "id": "208F1B3C-44DC-4CF5-9A61-9B26A364D701", 
+        "name": "Significance", 
+        "value": "The Display Springs are one of the few open-air springs accessible in the Park.  In the 1930s, after decades of being covered by a grate, the Display Springs were uncovered to show thermal springs in their natural state. "
+      }
+    ], 
+    "relatedOrganizations": [], 
+    "relatedParks": [
+      {
+        "designation": "National Park", 
+        "fullName": "Hot Springs National Park", 
+        "name": "Hot Springs", 
+        "parkCode": "hosp", 
+        "states": "AR", 
+        "url": "https://www.nps.gov/hosp/index.htm"
+      }
+    ], 
+    "relevanceScore": "1.0", 
+    "states": "AR", 
+    "tags": [
+      "display spring", 
+      "Maurice Bathhouse", 
+      "thermal spring", 
+      "Bathhouse Row", 
+      "thermal feature", 
+      "Hot spring"
+    ], 
+    "title": "Display Spring", 
+    "url": "https://www.nps.gov/places/maurice-historic-display-spring.htm", 
+    "url_1": "https://www.nps.gov/hosp/index.htm"
+  }, 
+  {
+    "amenities": [], 
+    "audioDescription": "A green box, measuring 4 feet by 4 feet sits on a sloping, grassy hillside. Looking at the spring box from below, the hillside is open to the right and behind the viewer, containing more green spring boxes. Approximately 20 feet behind the spring box is the roadway of the Hot Springs Mountain Drive.", 
+    "bodyText": "In the nineteenth century, Egg Spring impressed visitors with the power of the hot water.<br /> <br /> Egg Spring is the northern-most spring located in the uppermost group of hot springs. Today, the hillside is a grass clearing, but the more natural covering would have been a mix of trees, springs, and tufa outcrops.<br /> <br /> Egg Spring was historically one of the hottest springs in the park, suggesting that its geological structure has limited contact with cooler surface level water. One observer even reported a water temperature over 150 degrees. Its 1901 temperature was 143 degrees and flow 20 gal/minute.<br /> <br /> In the nineteenth century, many visitors described the water by mentioning activities performed at home—including boiling tea and scalding hogs. Egg Spring earned its name because it could supposedly boil an egg the quickest, about 15 minutes.<br /> <br /> Water from the Egg Spring was transported via pipes to the Rockafellow Bathhouse, about half a mile to the north. The water was so hot that it had to be mixed with cooler water before it could be used.<br /> <br /> In the 1880s, the federal government chose the location of Egg Spring as a reservoir from which to distribute thermal water to the various bathhouses by gravity. This reservoir location was later abandoned as the spring began to sink.<br /> <br /> By 1901, Egg Spring was covered by soil and grass, and no water was flowing at the surface", 
+    "credit": "", 
+    "designation": "National Park", 
+    "fullName": "Hot Springs National Park", 
+    "geometryPoiId": "", 
+    "id": "8DFD3A3B-3983-4431-813E-BBE26EAD7850", 
+    "images": [
+      {
+        "altText": "A man sits in a clearing next to a square opening containing a spring.", 
+        "caption": "Egg Spring is one of the hottest springs in the park and likely named for its ability to boil eggs.", 
+        "credit": "NPS/Archive", 
+        "crops": [
+          {
+            "aspectRatio": "1.78", 
+            "url": "https://www.nps.gov/common/uploads/cropped_image/primary/ADD3B293-AA33-5A39-97B7804A1CA739FE.jpg"
+          }, 
+          {
+            "aspectRatio": "1.33", 
+            "url": "https://www.nps.gov/common/uploads/cropped_image/secondary/ADD3B293-AA33-5A39-97B7804A1CA739FE.jpg"
+          }
+        ], 
+        "description": "", 
+        "title": "HOSP 8684", 
+        "url": "https://www.nps.gov/common/uploads/cropped_image/ADD3B293-AA33-5A39-97B7804A1CA739FE.jpg"
+      }
+    ], 
+    "isManagedByNps": "1", 
+    "isMapPinHidden": "0", 
+    "isOpenToPublic": "0", 
+    "isPassportStampLocation": "0", 
+    "latLong": "34.515675840397186,-93.05231630802155", 
+    "latitude": "34.515675840397186", 
+    "listingDescription": "Egg Spring is the northern-most spring located in the uppermost group of hot springs. Egg Spring was historically one of the hottest springs in the park. One observer even reported a water temperature over 150 degrees. Its 1901 temperature was 143 degrees. Egg Spring earned its name because it could supposedly boil an egg the quickest, about 15 minutes.", 
+    "location": "", 
+    "locationDescription": "", 
+    "longitude": "-93.05231630802155", 
+    "managedByOrg": "", 
+    "managedByUrl": "", 
+    "multimedia": [], 
+    "name": "Hot Springs", 
+    "npmapId": "", 
+    "parkCode": "hosp", 
+    "passportStampImages": [], 
+    "passportStampLocationDescription": "", 
+    "quickFacts": [
+      {
+        "id": "5C252B96-2DEB-4EF4-91D1-B5D2B202FCD7", 
+        "name": "Location", 
+        "value": "Hot Springs, Arkansas"
+      }, 
+      {
+        "id": "208F1B3C-44DC-4CF5-9A61-9B26A364D701", 
+        "name": "Significance", 
+        "value": "Egg Spring was historically one of the hottest springs in the park. Egg Spring earned its name because it could supposedly boil an egg the quickest, about 15 minutes."
+      }
+    ], 
+    "relatedOrganizations": [], 
+    "relatedParks": [
+      {
+        "designation": "National Park", 
+        "fullName": "Hot Springs National Park", 
+        "name": "Hot Springs", 
+        "parkCode": "hosp", 
+        "states": "AR", 
+        "url": "https://www.nps.gov/hosp/index.htm"
+      }
+    ], 
+    "relevanceScore": "1.0", 
+    "states": "AR", 
+    "tags": [
+      "Hot spring", 
+      "thermal feature", 
+      "Grand Promenade"
+    ], 
+    "title": "Egg Spring", 
+    "url": "https://www.nps.gov/places/egg-spring.htm", 
+    "url_1": "https://www.nps.gov/hosp/index.htm"
+  }
+]

@@ -1,0 +1,364 @@
+[
+  {
+    "activities": [
+      {
+        "id": "5F723BAD-7359-48FC-98FA-631592256E35", 
+        "name": "Auto and ATV"
+      }, 
+      {
+        "id": "0B4A5320-216D-451A-9990-626E1D5ACE28", 
+        "name": "Scenic Driving"
+      }, 
+      {
+        "id": "7CE6E935-F839-4FEC-A63E-052B1DEF39D2", 
+        "name": "Biking"
+      }, 
+      {
+        "id": "A59947B7-3376-49B4-AD02-C0423E08C5F7", 
+        "name": "Camping"
+      }, 
+      {
+        "id": "9159DF0F-951D-4AAE-9987-CEB3CE2A9ADA", 
+        "name": "Car or Front Country Camping"
+      }, 
+      {
+        "id": "C5C5971C-E325-4CEB-8C81-EE49A881DF17", 
+        "name": "RV Camping"
+      }, 
+      {
+        "id": "AE42B46C-E4B7-4889-A122-08FE180371AE", 
+        "name": "Fishing"
+      }, 
+      {
+        "id": "1DFACD97-1B9C-4F5A-80F2-05593604799E", 
+        "name": "Food"
+      }, 
+      {
+        "id": "E53E1320-9B17-41DC-86A5-37EB7D622572", 
+        "name": "Dining"
+      }, 
+      {
+        "id": "C6D3230A-2CEA-4AFE-BFF3-DC1E2C2C4BB4", 
+        "name": "Picnicking"
+      }, 
+      {
+        "id": "B33DC9B6-0B7D-4322-BAD7-A13A34C584A3", 
+        "name": "Guided Tours"
+      }, 
+      {
+        "id": "BFF8C027-7C8F-480B-A5F8-CD8CE490BFBA", 
+        "name": "Hiking"
+      }, 
+      {
+        "id": "DF4A35E0-7983-4A3E-BC47-F37B872B0F25", 
+        "name": "Junior Ranger Program"
+      }, 
+      {
+        "id": "0B685688-3405-4E2A-ABBA-E3069492EC50", 
+        "name": "Wildlife Watching"
+      }, 
+      {
+        "id": "5A2C91D1-50EC-4B24-8BED-A2E11A1892DF", 
+        "name": "Birdwatching"
+      }, 
+      {
+        "id": "0C0D142F-06B5-4BE1-8B44-491B90F93DEB", 
+        "name": "Park Film"
+      }, 
+      {
+        "id": "C8F98B28-3C10-41AE-AA99-092B3B398C43", 
+        "name": "Museum Exhibits"
+      }, 
+      {
+        "id": "24380E3F-AD9D-4E38-BF13-C8EEB21893E7", 
+        "name": "Shopping"
+      }, 
+      {
+        "id": "467DC8B8-0B7D-436D-A026-80A22358F615", 
+        "name": "Bookstore and Park Store"
+      }, 
+      {
+        "id": "43800AD1-D439-40F3-AAB3-9FB651FE45BB", 
+        "name": "Gift Shop and Souvenirs"
+      }
+    ], 
+    "addresses": [
+      {
+        "city": "Hot Springs", 
+        "countryCode": "US", 
+        "line1": "369 Central Avenue", 
+        "line2": "", 
+        "line3": "", 
+        "postalCode": "71901", 
+        "provinceTerritoryCode": "", 
+        "stateCode": "AR", 
+        "type": "Physical"
+      }, 
+      {
+        "city": "Hot Springs", 
+        "countryCode": "US", 
+        "line1": "101 Reserve Street", 
+        "line2": "", 
+        "line3": "", 
+        "postalCode": "71901", 
+        "provinceTerritoryCode": "", 
+        "stateCode": "AR", 
+        "type": "Mailing"
+      }
+    ], 
+    "contacts": {
+      "emailAddresses": [
+        {
+          "description": "", 
+          "emailAddress": "hosp_park_information@nps.gov"
+        }
+      ], 
+      "phoneNumbers": [
+        {
+          "description": "", 
+          "extension": null, 
+          "phoneNumber": "5016206715", 
+          "type": "Voice"
+        }, 
+        {
+          "description": "", 
+          "extension": null, 
+          "phoneNumber": "5016206779", 
+          "type": "Fax"
+        }
+      ]
+    }, 
+    "description": "Hot Springs National Park has a rich cultural past. The grand architecture of our historic bathhouses is equally matched by the natural curiosities that have been drawing people here for hundreds of years. Ancient thermal springs, mountain views, incredible geology, forested hikes, and abundant creeks – all in the middle of town – make Hot Springs National Park a unique and beautiful destination.", 
+    "designation": "National Park", 
+    "directionsInfo": "From Little Rock: Take I-30W towards Texarkana. Exit 111 for US 70W/Hot Springs. Turn Right onto Spring St. Turn Right onto Central Ave. Drive North, the Park will be on the right after Reserve St. From Texarkana: Take 1-30E. Exit 78 for AR-7 and turn left under the highway. Follow AR-7 North for 31 miles. AR-7 becomes Central Ave., the Park will be on the right after Reserve Street.", 
+    "directionsUrl": "http://www.nps.gov/hosp/planyourvisit/directions.htm", 
+    "entranceFees": [], 
+    "entrancePasses": [], 
+    "fees": null, 
+    "fullName": "Hot Springs National Park", 
+    "id": "ED9C0322-68FB-4DE1-A884-61C623281C9D", 
+    "images": [
+      {
+        "altText": "A pink sky above gentle white buildings", 
+        "caption": "Bathhouse Row as the sun sets", 
+        "credit": "Mitch Smith", 
+        "title": "Bathhouse Row Evening", 
+        "url": "https://www.nps.gov/common/uploads/structured_data/C0D8DFDD-F151-C5B0-3004B0088C98BA5A.jpg"
+      }, 
+      {
+        "altText": "Misty water evaporating from a cascade", 
+        "caption": "The Arlington Lawn holds a beautiful thermal cascade", 
+        "credit": "Mitch Smith", 
+        "title": "Hot Water Cascade", 
+        "url": "https://www.nps.gov/common/uploads/structured_data/C13C707D-B623-9D92-5CF6C917AA1B9078.jpg"
+      }, 
+      {
+        "altText": "A sky view of large bathhouse buildings", 
+        "caption": "The Waters offers a great view of bathhouse row", 
+        "credit": "Mitch Smith", 
+        "title": "Bathhouse Row From The Waters", 
+        "url": "https://www.nps.gov/common/uploads/structured_data/C11CC032-E6FC-33A3-A850BBC58A6DBD3C.jpg"
+      }, 
+      {
+        "altText": "Stone entrance pillars in front of a row of four bathouses", 
+        "caption": "Visitors and patients come to take the thermal waters", 
+        "credit": "NPS photo", 
+        "title": "Bathhouse Row", 
+        "url": "https://www.nps.gov/common/uploads/structured_data/2417D601-FF9E-BFD8-5C6BD4375064FAD1.jpg"
+      }, 
+      {
+        "altText": "Close up of a hiking boot on the trail a hiker in the distance", 
+        "caption": "Hot Springs National Park has 26 miles of hiking trails to explore.", 
+        "credit": "NPS Photo", 
+        "title": "Take A Hike!", 
+        "url": "https://www.nps.gov/common/uploads/structured_data/23BF1E9D-A964-3BFE-BDEBFB703DE79463.jpeg"
+      }, 
+      {
+        "altText": "Hiker sits at the edge of the creek, with a bridge in the background", 
+        "caption": "Visitors hike and enjoy the cool shady places in the park.", 
+        "credit": "NPS photo", 
+        "title": "Hiker at bridge Whittington Park Creek", 
+        "url": "https://www.nps.gov/common/uploads/structured_data/23D55284-B7DD-D42F-4689A73DDA1DC0B9.jpg"
+      }, 
+      {
+        "altText": "Stone bridge surrounded by brilliant yellow and green leaves", 
+        "caption": "The park is beautiful year round", 
+        "credit": "NPS photo Mark David Artist In Residence 2015", 
+        "title": "Bridge with fall colors", 
+        "url": "https://www.nps.gov/common/uploads/structured_data/243E69E8-B5AB-6E14-DDD7BF3A6FEFE437.jpg"
+      }, 
+      {
+        "altText": "A stone tough in a green forest with water flowing down", 
+        "caption": "Along the hiking trails of Hot Springs Mountain are active troughs for directing the thermal water", 
+        "credit": "Mitch Smith", 
+        "title": "Thermal Water Trough", 
+        "url": "https://www.nps.gov/common/uploads/structured_data/C14F1D4A-FAF7-A20F-163F60EBF0B127F9.jpg"
+      }, 
+      {
+        "altText": "women sitting on the stone wall at the hot water cascade as the vapor rises", 
+        "caption": "The natural curiosity of the thermal water can be seen and experienced", 
+        "credit": "NPS photo", 
+        "title": "Visitor at the edge of the pools of the hot water cascade", 
+        "url": "https://www.nps.gov/common/uploads/structured_data/245F811B-A97D-0C77-41A3D373703FB1FB.jpg"
+      }, 
+      {
+        "altText": "Sun setting over rolling hills", 
+        "caption": "Along Sunset Trail is the spectacular view over Balanced Rock", 
+        "credit": "Mitch Smith", 
+        "title": "Balanced Rock Overlook", 
+        "url": "https://www.nps.gov/common/uploads/structured_data/C189E13D-FC70-0C3B-AFE8915E5B27F434.jpg"
+      }, 
+      {
+        "altText": "A tower and pagoda on the side of a mountain", 
+        "caption": "For the best views of the Ouachita mountains, the tower and pagoda offer amazing and different sights", 
+        "credit": "Mitch Smith", 
+        "title": "Mountain Tower and Pagoda", 
+        "url": "https://www.nps.gov/common/uploads/structured_data/C1A14390-C25E-5A82-BA89C2004C3A526B.jpg"
+      }
+    ], 
+    "latLong": "lat:34.52414366, long:-93.06332936", 
+    "latitude": "34.52414366", 
+    "longitude": "-93.06332936", 
+    "multimedia": [], 
+    "name": "Hot Springs", 
+    "operatingHours": [
+      {
+        "description": "Arlington Lawn, Grand Promenade, sidewalks on Bathhouse Row, Reserve Street, and Fountain Street, except for walk through traffic, are open from to 5:00 am to 10:00 pm, daily. \n\nRoads to Hot Springs Mountain, North Mountain and West Mountain Summit are open to vehicle traffic from 8:00 am to 10:00 pm.", 
+        "exceptions": [], 
+        "name": "Public Areas and Park Roads", 
+        "standardHours": {
+          "friday": "5:00AM - 10:00PM", 
+          "monday": "5:00AM - 10:00PM", 
+          "saturday": "5:00AM - 10:00PM", 
+          "sunday": "5:00AM - 10:00PM", 
+          "thursday": "5:00AM - 10:00PM", 
+          "tuesday": "5:00AM - 10:00PM", 
+          "wednesday": "5:00AM - 10:00PM"
+        }
+      }
+    ], 
+    "parkCode": "hosp", 
+    "relevanceScore": "1.0", 
+    "states": "AR", 
+    "topics": [
+      {
+        "id": "69693007-2DF2-4EDE-BB3B-A25EBA72BDF5", 
+        "name": "Architecture and Building"
+      }, 
+      {
+        "id": "7F81A0CB-B91F-4896-B9A5-41BE9A54A27B", 
+        "name": "Archeology"
+      }, 
+      {
+        "id": "00F3C3F9-2D67-4802-81AE-CCEA5D3BA370", 
+        "name": "Arts"
+      }, 
+      {
+        "id": "9BD60DC0-C82B-42BA-A170-456B7423429D", 
+        "name": "Photography"
+      }, 
+      {
+        "id": "12EA2B56-17EC-410A-A10D-BFBA87A0669B", 
+        "name": "Explorers and Expeditions"
+      }, 
+      {
+        "id": "AF4F1CDF-E6C4-4886-BA91-8BC887DC2793", 
+        "name": "Landscape Design"
+      }, 
+      {
+        "id": "4B3CD083-7500-434B-A8C2-D355925E0245", 
+        "name": "Medicine"
+      }, 
+      {
+        "id": "A1BAF33E-EA84-4608-A888-4CEE9541F027", 
+        "name": "Native American Heritage"
+      }, 
+      {
+        "id": "D1CF31DE-AFED-412B-9425-DD1FD4CBB5C7", 
+        "name": "Science, Technology and Innovation"
+      }, 
+      {
+        "id": "A160B3D9-1603-4D89-B82F-21FCAF9EEE3B", 
+        "name": "Tragic Events"
+      }, 
+      {
+        "id": "C373F02B-7335-4F8A-A3ED-3E2E37CD4085", 
+        "name": "Catastrophic Fires"
+      }, 
+      {
+        "id": "D91B6F1A-FED8-490D-B181-9940474CD67C", 
+        "name": "Floods"
+      }, 
+      {
+        "id": "846E5C56-E5AC-489C-B3BF-11F4C73F12C2", 
+        "name": "Urban America"
+      }, 
+      {
+        "id": "0D00073E-18C3-46E5-8727-2F87B112DDC6", 
+        "name": "Animals"
+      }, 
+      {
+        "id": "957EF2BD-AC6C-4B7B-BD9A-87593ADC6691", 
+        "name": "Birds"
+      }, 
+      {
+        "id": "393F60FB-80D6-46F7-B0FB-BBF3C90F59FD", 
+        "name": "Tortoises and Turtles"
+      }, 
+      {
+        "id": "41B1A0A3-11FF-4F55-9CB9-034A7E28B087", 
+        "name": "Forests and Woodlands"
+      }, 
+      {
+        "id": "762170E5-0747-4836-B837-7F2547D3F733", 
+        "name": "Coniferous Forests"
+      }, 
+      {
+        "id": "DE2F0F3C-C0C4-410F-90D3-97EEC33D348E", 
+        "name": "Deciduous Forests"
+      }, 
+      {
+        "id": "F0F97E32-2F29-41B4-AF98-9FBE8DAB36B1", 
+        "name": "Geology"
+      }, 
+      {
+        "id": "087E5290-E130-49C1-ADFB-DAFB0644DBE4", 
+        "name": "Mineral Deposits"
+      }, 
+      {
+        "id": "4BE01DC5-52E6-4F18-8C9A-B22D65965F6D", 
+        "name": "Groundwater"
+      }, 
+      {
+        "id": "0E1A04CC-EB51-4F18-93D4-EC0B0B4EC1E3", 
+        "name": "Freshwater Springs"
+      }, 
+      {
+        "id": "F16A7A2C-174D-4FD8-9203-8D8D8EAD644B", 
+        "name": "Geothermal"
+      }, 
+      {
+        "id": "2FC0C556-5B92-4217-AF03-AA395A207D7D", 
+        "name": "Hot Springs"
+      }, 
+      {
+        "id": "101F4D51-F99D-45A6-BBB6-CD481E5FACED", 
+        "name": "Mountains"
+      }, 
+      {
+        "id": "9C9FCBB6-360B-4743-8155-6F9341CBE01B", 
+        "name": "Scenic Views"
+      }, 
+      {
+        "id": "5BE55D7F-BDB6-4E3D-AC35-2D8EBB974417", 
+        "name": "Trails"
+      }, 
+      {
+        "id": "BA12B386-49EA-46B0-9121-FCACACC47538", 
+        "name": "Watersheds"
+      }
+    ], 
+    "url": "https://www.nps.gov/hosp/index.htm", 
+    "weatherInfo": "Average temperatures in Hot Springs can range from about 90°F (32°C) to less than 27°F (-2.7°C). Summer days can be hot and humid, with heat index values up to 110ºF (43ºC). Winter wind chills can make temperatures feel much colder, as low as 15ºF (-9.4ºC). Spring and fall typically have the most rainfall. Generally, Hot Springs experiences mild weather throughout the year."
+  }
+]

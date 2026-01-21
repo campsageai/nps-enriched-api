@@ -1,0 +1,225 @@
+[
+  {
+    "accessibility": {
+      "accessRoads": [
+        "Paved Roads - All vehicles OK"
+      ], 
+      "adaInfo": "Gulpha Gorge Campground is fully accessible. The campground is mostly flat, with paved surfaces throughout. Sidewalks are available and lead from campsites to the restrooms and the amphitheater. One campsite is designated as ADA compliant and several are located near the campgrounds amenities. Campground hosts are available at the campground.", 
+      "additionalInfo": "", 
+      "cellPhoneInfo": "There is cell coverage available at the campground.", 
+      "classifications": [
+        "Developed Campground"
+      ], 
+      "fireStovePolicy": "• Fires are permitted in fire grills provided at each camp site and at designated sites the picnic area. • Self-contained portable stoves or grills may be used when off the ground and away from overhanging vegetation. • Ground fires are prohibited throughout the park, except in fire rings provided at camp sites in the campground. • Fires in the group fire ring at the Gulpha Gorge Campground Amphitheater require a valid permit.", 
+      "internetInfo": "There is no public wi-fi available at the campground.", 
+      "rvAllowed": "1", 
+      "rvInfo": "RV's and trailers are both allowed at all of the campsites at Gulpha Gorge. The maximum allowed length is 60 feet, and includes vehicle length. Each campsite has full hook ups for electricity, water, and waste.", 
+      "rvMaxLength": "60", 
+      "trailerAllowed": "1", 
+      "trailerMaxLength": "60", 
+      "wheelchairAccess": "Restrooms and campsites are ADA accessible. One campsite is designated as ADA compliant."
+    }, 
+    "addresses": [
+      {
+        "city": "Hot Springs", 
+        "countryCode": "US", 
+        "line1": "305 Gulpha Gorge Road", 
+        "line2": "", 
+        "line3": "", 
+        "postalCode": "71901", 
+        "provinceTerritoryCode": "", 
+        "stateCode": "AR", 
+        "type": "Physical"
+      }, 
+      {
+        "city": "Hot Springs", 
+        "countryCode": "US", 
+        "line1": "101 Reserve Steet", 
+        "line2": "", 
+        "line3": "", 
+        "postalCode": "71901", 
+        "provinceTerritoryCode": "", 
+        "stateCode": "AR", 
+        "type": "Mailing"
+      }
+    ], 
+    "amenities": {
+      "amphitheater": "Yes - year round", 
+      "campStore": "No", 
+      "cellPhoneReception": "Yes - year round", 
+      "dumpStation": "Yes - year round", 
+      "firewoodForSale": "No", 
+      "foodStorageLockers": "No", 
+      "iceAvailableForSale": "No", 
+      "internetConnectivity": "No", 
+      "laundry": "No", 
+      "potableWater": [
+        "Yes - year round"
+      ], 
+      "showers": [
+        "None"
+      ], 
+      "staffOrVolunteerHostOnsite": "Yes - year round", 
+      "toilets": [
+        "Flush Toilets - year round"
+      ], 
+      "trashRecyclingCollection": "Yes - year round"
+    }, 
+    "audioDescription": "The Gulpha Gorge campground is located between Gulpha Creek and Highway 7-South. The campground road is essentially a big loop connecting all the amenities and facilities of the campground together. There are tall trees that fill the spaces between the campgrounds and create a remote-feeling atmosphere. As you enter, the picnic area is immediately available on the left. There are stone tables/benches with free standing grills available. The picnic area overlooks Gulpha Creek and is very shady. Driving through the campground, you'll first see the dump station, the campground hosts campsites, and then will drive through several campsites on the loop. At the end of the loop is the campground's amphitheater. The amphitheater is sloped downward, with a stage and A-frame structure at the bottom. There are many rows with benches, separated by wide-aisles leading down to the stage. Behind the amphitheater is Gulpha Creek and the access point for Gulpha Gorge trail. Leaving the amphitheater, you'll drive by more campsites, Gulpha Creek is now on the right hand side, and eventually will come to the fee station. This is a ranch style building, with ornamental bushes in front, that has maps, brochures, park information, and the fee station to pay for your campsite. Continuing down the road, you'll drive through the rest of the campsites, and eventually will reconnect with the entrance road, passing the picnic area on the right-hand side before getting to Highway 7 South.", 
+    "campsites": {
+      "electricalHookups": "40", 
+      "group": "0", 
+      "horse": "0", 
+      "other": "0", 
+      "rvOnly": "0", 
+      "tentOnly": "0", 
+      "totalSites": "40", 
+      "walkBoatTo": "0"
+    }, 
+    "contacts": {
+      "emailAddresses": [
+        {
+          "description": "", 
+          "emailAddress": "hosp_park_information@nps.gov"
+        }
+      ], 
+      "phoneNumbers": [
+        {
+          "description": "", 
+          "extension": null, 
+          "phoneNumber": "501-620-6715", 
+          "type": "Voice"
+        }
+      ]
+    }, 
+    "description": "Camping at Gulpha Gorge Campground costs $34 per night for all sites. All sites have full hookups: 30 and 50 amp electric, water and sewer connections. Sites are not pull-through. Each campsite has a picnic table, pedestal grill, and water. Camping in Gulpha Gorge Campground is limited to a total of 14 consecutive days and a cumulative total of 30 days in any calendar year. Each 14 day consecutive stay must be followed by a minimum of a 7 day break.", 
+    "directionsOverview": "Gulpha Gorge Campground is off US Hwy 70B on the east side of Hot Springs. For GPS directions, the physical address is 305 Gorge Road, Hot Springs AR 71901. (There is no mail delivery at this address.)", 
+    "directionsUrl": "", 
+    "fees": [
+      {
+        "cost": "34.0", 
+        "description": "Camping is $34 per night.* \n\nAs of February 1st, all campsites must be paid for by making a reservation on Recreation.gov\n\n*Owners of the America the Beautiful: The National Parks and Federal Recreational Lands Senior or Access Pass may receive a 50% discount. This discount only applies to the fee for the campsite physically occupied by the pass owner.", 
+        "title": "All Camp Sites"
+      }
+    ], 
+    "geometryPoiId": "2584634B-D45F-559D-8213-61216C77605C", 
+    "id": "B09710B2-3D0B-47B0-B15E-ABAFC4243F75", 
+    "images": [
+      {
+        "altText": "Lawn chairs posted beside a calming creek", 
+        "caption": "Many campsites are located along Gulpha Creek", 
+        "credit": "Mitch Smith", 
+        "crops": null, 
+        "title": "Relax by the Creek", 
+        "url": "https://www.nps.gov/common/uploads/structured_data/C0B675AC-AF5E-C3FC-A9297D17D5A4743D.jpg"
+      }, 
+      {
+        "altText": "Fall trees showing color", 
+        "caption": "Gulpha Creek during the start of fall", 
+        "credit": "Mitch Smith", 
+        "crops": null, 
+        "title": "Gulpha Creek Fall Colors", 
+        "url": "https://www.nps.gov/common/uploads/structured_data/C083E7EB-92AA-3408-CB5D352CF6AA89A4.jpg"
+      }, 
+      {
+        "altText": "Two people stand on the banks of Gulpha Creek. An arched bridge is reflected in the water.", 
+        "caption": "Gulpha Creek runs right by the campground and is a perfect place to relax.", 
+        "credit": "NPS Photo/Lissa Allen", 
+        "crops": null, 
+        "title": "Gulpha Creek", 
+        "url": "https://www.nps.gov/common/uploads/structured_data/02044FF8-DB98-639D-4AA31E694FBA49A6.jpg"
+      }, 
+      {
+        "altText": "An amphitheater with rows of seating on a lawn within the trees", 
+        "caption": "The amphitheater is a great place to host events and bring campers together", 
+        "credit": "Mitch Smith", 
+        "crops": null, 
+        "title": "Amphitheater", 
+        "url": "https://www.nps.gov/common/uploads/structured_data/F333E437-9939-A019-8FD9A1F4781D1F86.jpg"
+      }, 
+      {
+        "altText": "A stone walkway bridging the gab across a creek", 
+        "caption": "Stones built to bridge the gab across the creek", 
+        "credit": "Mitch Smith", 
+        "crops": null, 
+        "title": "Creek Crossing", 
+        "url": "https://www.nps.gov/common/uploads/structured_data/C0A7FAAD-ADD5-EB4F-45EC5F87323A565E.jpg"
+      }, 
+      {
+        "altText": "Amber brown water flowing between a forest of fall trees", 
+        "caption": "Gulpha Creek", 
+        "credit": "Mitch Smith", 
+        "crops": null, 
+        "title": "Gulpha Creek", 
+        "url": "https://www.nps.gov/common/uploads/structured_data/C074747E-0F76-A12B-2E0EE3A70EAE337B.jpg"
+      }, 
+      {
+        "altText": "A silver RV camper parked on a lot and hooked up to power", 
+        "caption": "All sites come with full RV hookups for electric and water.", 
+        "credit": "Mitch Smith", 
+        "crops": null, 
+        "title": "RV Camping", 
+        "url": "https://www.nps.gov/common/uploads/structured_data/F3721318-0D72-B25F-4E112BA70ECF22D5.jpg"
+      }, 
+      {
+        "altText": "Several colorful tents are set up underneath the canopy of the trees at the campground.", 
+        "caption": "There are opportunities for tent camping at Gulpha Gorge.", 
+        "credit": "NPS Photo/Lissa Allen", 
+        "crops": null, 
+        "title": "Tent Camping", 
+        "url": "https://www.nps.gov/common/uploads/structured_data/01C1DC43-B2A3-D34D-88AF608CD034AE0A.jpg"
+      }, 
+      {
+        "altText": "The tan brick, ranch style building houses the campground's fee station and community bulletin board", 
+        "caption": "The fee station for campground reservations is located within this building.", 
+        "credit": "NPS Photo/Lissa Allen", 
+        "crops": null, 
+        "title": "Pay Station", 
+        "url": "https://www.nps.gov/common/uploads/structured_data/01ADC229-BEFB-9189-76FFDABA44E4C0F8.jpg"
+      }, 
+      {
+        "altText": "RV's lined up on the campground", 
+        "caption": "Park your RV next to the river", 
+        "credit": "Mitch Smith", 
+        "crops": null, 
+        "title": "Campers", 
+        "url": "https://www.nps.gov/common/uploads/structured_data/2DF51207-0EED-8906-282E18DF0F1404E7.jpg"
+      }
+    ], 
+    "isPassportStampLocation": "0", 
+    "lastIndexedDate": "", 
+    "latLong": "{lat:34.524356814, lng:-93.0360411649}", 
+    "latitude": "34.524356814", 
+    "longitude": "-93.0360411649", 
+    "multimedia": [], 
+    "name": "Gulpha Gorge Campground", 
+    "numberOfSitesFirstComeFirstServe": "0", 
+    "numberOfSitesReservable": "40", 
+    "operatingHours": [
+      {
+        "description": "The campground is open year around. Gulpha Gorge Picnic Area, Gulpha Gorge Campground, and Gulpha Gorge Amphitheater are open to the public from Sunrise to Sunset daily.  Registered campers can access the campground 24 hours a day.", 
+        "exceptions": [], 
+        "name": "Gulpha Gorge Campground", 
+        "standardHours": {
+          "friday": "All Day", 
+          "monday": "All Day", 
+          "saturday": "All Day", 
+          "sunday": "All Day", 
+          "thursday": "All Day", 
+          "tuesday": "All Day", 
+          "wednesday": "All Day"
+        }
+      }
+    ], 
+    "parkCode": "hosp", 
+    "passportStampImages": [], 
+    "passportStampLocationDescription": "", 
+    "regulationsOverview": "• Camping or staying overnight is permitted only in designated sites in Gulpha Gorge Campground. • Camping is limited to a total of 14 consecutive days and cumulative total of 30 days in any calendar year. Each 14 day consecutive stay must be followed by a minimum of a 7 day break. • Each camping group must register and pay a fee on Recreation.gov for all days that a campsite is occupied. Camping groups must register prior to site occupancy. • Checkout time is 12:00 p.m. • Check in time is 2:00 p.m. • Quiet hours are 8 pm to 9 am. (No generator use, loud music, etc.) • Maximum occupancy is limited to eight people/two vehicles (one RV and one tent OR two tents) per site. • Trailers and other vehicles must remain on the pavement. • Livestock are prohibited in the campground. • Pets on a leash of 6 feet (1.8 meters) or less are permitted. Immediate clean up and disposal of pet waste is required.", 
+    "regulationsurl": "https://www.nps.gov/hosp/learn/management/superintendents-compendium.htm", 
+    "relevanceScore": "1.0", 
+    "reservationInfo": "All sites are now available to reserve up to 6 months in advance. Please follow the instructions on Recreation.gov to obtain a campsite.", 
+    "reservationUrl": "https://www.recreation.gov/camping/campgrounds/247559", 
+    "url": "https://www.nps.gov/hosp/planyourvisit/campground.htm", 
+    "weatherOverview": "http://forecast.weather.gov/MapClick.php?lat=34.5341&lon=-93.0356#.Vo2DsU3UhaR"
+  }
+]

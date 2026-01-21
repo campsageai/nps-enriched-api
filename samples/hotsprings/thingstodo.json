@@ -1,0 +1,3509 @@
+[
+  {
+    "accessibilityInformation": "The Junior Ranger program is open and accessible to everyone. If you need assistance filling out a booklet, please notify a ranger. Most of the activities can be filled out by exploring Bathhouse Row, which features a 6 foot wide, paved sidewalk with a 0.6% incline. The third floor of the Fordyce is also needed to fill out the activities, and is accessible via elevator. ", 
+    "activities": [
+      {
+        "id": "DF4A35E0-7983-4A3E-BC47-F37B872B0F25", 
+        "name": "Junior Ranger Program"
+      }
+    ], 
+    "activityDescription": "Kids visiting Hot Springs National Park may earn a Junior Ranger badge by completing a number of activities as they explore the park.", 
+    "age": "5-13", 
+    "ageDescription": "People of all ages are encouraged to participate in the park's Junior Ranger program, however the activities are best suited for those between the ages of 5 and 13. ", 
+    "amenities": null, 
+    "arePetsPermitted": "true", 
+    "arePetsPermittedWithRestrictions": "true", 
+    "credit": "", 
+    "designation": "National Park", 
+    "doFeesApply": "false", 
+    "duration": "30-60 Minutes", 
+    "durationDescription": "", 
+    "feeDescription": "", 
+    "fullName": "Hot Springs National Park", 
+    "geometryPoiId": "", 
+    "id": "B6760C6C-3B89-4965-97D2-9E0012E8E2FA", 
+    "images": [
+      {
+        "altText": "Two children in long sleeved shirts and hats hold up a magnifying lens", 
+        "caption": "Junior Ranger Day, 2019", 
+        "credit": "NPS Photo", 
+        "crops": [
+          {
+            "aspectRatio": "1.78", 
+            "url": "https://www.nps.gov/common/uploads/cropped_image/primary/CA6E2514-E5F3-5611-B46A8F897DA9C267.jpg"
+          }, 
+          {
+            "aspectRatio": "1.0", 
+            "url": "https://www.nps.gov/common/uploads/cropped_image/secondary/CA6E2514-E5F3-5611-B46A8F897DA9C267.jpg"
+          }
+        ], 
+        "description": "", 
+        "title": "Magnifying lens", 
+        "url": "https://www.nps.gov/common/uploads/cropped_image/CA6E2514-E5F3-5611-B46A8F897DA9C267.jpg"
+      }
+    ], 
+    "isReservationRequired": "false", 
+    "latitude": "34.51377529373812", 
+    "location": "The Fordyce Bathhouse", 
+    "locationDescription": "Junior Ranger booklets can be picked up at the Fordyce Bathhouse and Visitor Center.", 
+    "longDescription": "<p><strong>\"Explore, Learn, Protect!\"</strong> The Junior Ranger motto is recited by children around the country—each taking an oath of their own to protect parks, continue to learn about parks, and share their own ranger story with friends and family.<br /> <br /> Like many other national parks, Hot Springs offers young visitors the opportunity to join the National Park Service \"family\" as Junior Rangers. Interested youth complete a series of activities during a park visit, share their answers with a park ranger, and receive an official Junior Ranger badge. Junior Rangers are typically between the ages of 5 to 13, although people of all ages can participate.<br /> <br /> Kids visiting Hot Springs National Park may earn a Junior Ranger badge by completing a number of activities as they explore the park. The Junior Ranger booklet is available at the Fordyce Bathhouse Visitor Center.</p>", 
+    "longitude": "-93.05354682209014", 
+    "name": "Hot Springs", 
+    "parkCode": "hosp", 
+    "petsDescription": "Pets are allowed in the park and on the trails, but not inside federal buildings, including the Fordyce Bathhouse Visitor Center. Pets must be kept on a leash while in the park.", 
+    "relatedOrganizations": [], 
+    "relatedParks": [
+      {
+        "designation": "National Park", 
+        "fullName": "Hot Springs National Park", 
+        "name": "Hot Springs", 
+        "parkCode": "hosp", 
+        "states": "AR", 
+        "url": "https://www.nps.gov/hosp/index.htm"
+      }
+    ], 
+    "relevanceScore": "1.0", 
+    "reservationDescription": "", 
+    "season": [
+      "Winter", 
+      "Spring", 
+      "Summer", 
+      "Fall"
+    ], 
+    "seasonDescription": "", 
+    "shortDescription": "Kids visiting Hot Springs National Park may earn a Junior Ranger badge by completing a number of activities as they explore the park. The Junior Ranger booklet is available at the Fordyce Bathhouse Visitor Center.", 
+    "states": "AR", 
+    "tags": [
+      "Junior Ranger"
+    ], 
+    "timeOfDay": [
+      "Day"
+    ], 
+    "timeOfDayDescription": "You may pick up activity booklets and be sworn in as a Junior Ranger while the Fordyce Visitor Center is open, between 9:00-5:00pm CST.", 
+    "title": "Become a Hot Springs Junior Ranger", 
+    "topics": [
+      {
+        "id": "0D00073E-18C3-46E5-8727-2F87B112DDC6", 
+        "name": "Animals"
+      }, 
+      {
+        "id": "69693007-2DF2-4EDE-BB3B-A25EBA72BDF5", 
+        "name": "Architecture and Building"
+      }, 
+      {
+        "id": "00F3C3F9-2D67-4802-81AE-CCEA5D3BA370", 
+        "name": "Arts"
+      }, 
+      {
+        "id": "12EA2B56-17EC-410A-A10D-BFBA87A0669B", 
+        "name": "Explorers and Expeditions"
+      }, 
+      {
+        "id": "41B1A0A3-11FF-4F55-9CB9-034A7E28B087", 
+        "name": "Forests and Woodlands"
+      }, 
+      {
+        "id": "F0F97E32-2F29-41B4-AF98-9FBE8DAB36B1", 
+        "name": "Geology"
+      }, 
+      {
+        "id": "2FC0C556-5B92-4217-AF03-AA395A207D7D", 
+        "name": "Hot Springs"
+      }, 
+      {
+        "id": "4B3CD083-7500-434B-A8C2-D355925E0245", 
+        "name": "Medicine"
+      }, 
+      {
+        "id": "3CDB67A9-1EAC-408D-88EC-F26FA35E90AF", 
+        "name": "Schools and Education"
+      }, 
+      {
+        "id": "78E4F4AC-AF97-435A-8C2C-7FB8D67516ED", 
+        "name": "Unique Species"
+      }, 
+      {
+        "id": "846E5C56-E5AC-489C-B3BF-11F4C73F12C2", 
+        "name": "Urban America"
+      }
+    ], 
+    "url": "https://www.nps.gov/thingstodo/junior-ranger-activities.htm", 
+    "url_1": "https://www.nps.gov/hosp/index.htm"
+  }, 
+  {
+    "accessibilityInformation": "Accessibility Information <p>ADA Information - Gulpha Gorge Campground is fully accessible. The campground is mostly flat, with paved surfaces throughout. Sidewalks are available and lead from campsites to the restrooms and the amphitheater. One campsite is designated as ADA compliant and several are located near the campgrounds amenities. Campground hosts are available at the campground.</p> <p>Wheelchair Access - Restrooms and campsites are ADA accessible. One campsite is designated as ADA compliant.</p> <p>RV & Trailer Information - RV's and trailers are both allowed at all of the campsites at Gulpha Gorge. The maximum allowed length is 60 feet, and includes vehicle length. Each campsite has full hook ups for electricity, water, and waste.</p> <p>RV Allowed - Yes</p> <p>RV Max Length in Feet - 60</p> <p>Trailer Allowed - Yes</p> <p>Trailer Max Length in Feet - 60</p> <p>Classification - This campground is a developed campground.</p>", 
+    "activities": [
+      {
+        "id": "A59947B7-3376-49B4-AD02-C0423E08C5F7", 
+        "name": "Camping"
+      }
+    ], 
+    "activityDescription": "", 
+    "age": "", 
+    "ageDescription": "", 
+    "amenities": null, 
+    "arePetsPermitted": "true", 
+    "arePetsPermittedWithRestrictions": "false", 
+    "credit": "", 
+    "designation": "National Park", 
+    "doFeesApply": "true", 
+    "duration": "1-14 Days", 
+    "durationDescription": "", 
+    "feeDescription": "<strong>All Camp Sites</strong><br /> Camping is $34 per night. All campsites must be reserved on Recreation.gov or by calling 1-877-444-6777.<br /> <br /> *Owners of the America the Beautiful: The National Parks and Federal Recreational Lands Senior or Access Pass may receive a 50% discount. This discount only applies to the fee for the campsite physically occupied by the pass owner.<br />  ", 
+    "fullName": "Hot Springs National Park", 
+    "geometryPoiId": "", 
+    "id": "FC6BDB69-712E-4DCE-AB57-2FED485F2307", 
+    "images": [
+      {
+        "altText": "RV parked at campsite in the woods.", 
+        "caption": "RV at Gulpha Gorge Campground.", 
+        "credit": "NPS Photo/Mitch Smith", 
+        "crops": [
+          {
+            "aspectRatio": "1.78", 
+            "url": "https://www.nps.gov/common/uploads/cropped_image/primary/6898C33E-9DC1-0BB5-B9789B631939B7D0.jpg"
+          }, 
+          {
+            "aspectRatio": "1.0", 
+            "url": "https://www.nps.gov/common/uploads/cropped_image/secondary/6898C33E-9DC1-0BB5-B9789B631939B7D0.jpg"
+          }
+        ], 
+        "description": "", 
+        "title": "Camping at Gulpha Gorge Campground", 
+        "url": "https://www.nps.gov/common/uploads/cropped_image/6898C33E-9DC1-0BB5-B9789B631939B7D0.jpg"
+      }
+    ], 
+    "isReservationRequired": "false", 
+    "latitude": null, 
+    "location": "Gulpha Gorge Campground", 
+    "locationDescription": "<h2>Physical Address</h2> <p>305 Gulpha Gorge Road<br /> Hot Springs , AR<br /> 71901</p> <h2>Directions</h2> <p>Gulpha Gorge Campground is off US Hwy 70B on the east side of Hot Springs. For GPS directions, the physical address is 305 Gorge Road, Hot Springs AR 71901. (There is no mail delivery at this address.)</p>", 
+    "longDescription": "<h2>Campground Overview</h2> <p>Campsites at Gulpha Gorge Campground vary in size and can accommodate both <strong>tents</strong> and<strong> recreational vehicles</strong> (RV's).</p> <h2>Site Amenities</h2> <p>All sites have full hookups: 30 and 50 amp electric, water and sewer connections. Sites are not pull-through. Each campsite has a picnic table, pedestal grill, and water. There are modern restrooms but <em>no showers</em>. Maximum occupancy is limited to eight people/two vehicles (one RV and one tent OR two tents) per site. Check in time is at 2:00 pm, and check out time is 12:00 pm.</p> <h2>Fees & Reservations</h2> <p>All 40 campsites at Gulpha Gorge Campground require prior reservation on <a href=\"https://www.recreation.gov/\">www.Recreation.gov</a>, and will cost $34 per night.</p> <h2>Limitations</h2> <p>Camping in Gulpha Gorge Campground is limited to a total of 14 consecutive days and a cumulative total of 30 days in any calendar year. Each 14-day consecutive stay must be followed by a minimum of a 7-day break.</p> <h2> </h2>", 
+    "longitude": null, 
+    "name": "Hot Springs", 
+    "parkCode": "hosp", 
+    "petsDescription": "", 
+    "relatedOrganizations": [], 
+    "relatedParks": [
+      {
+        "designation": "National Park", 
+        "fullName": "Hot Springs National Park", 
+        "name": "Hot Springs", 
+        "parkCode": "hosp", 
+        "states": "AR", 
+        "url": "https://www.nps.gov/hosp/index.htm"
+      }
+    ], 
+    "relevanceScore": "1.0", 
+    "reservationDescription": "<strong>PLEASE NOTE: As of February 1, 2022, all 40 campsites at Gulpha Gorge Campground will require prior reservation on </strong><a href=\"https://www.recreation.gov/\">www.Recreation.gov</a><strong>, and will cost $34 per night.</strong>", 
+    "season": [
+      "Winter", 
+      "Spring", 
+      "Summer", 
+      "Fall"
+    ], 
+    "seasonDescription": "", 
+    "shortDescription": "BASIC INFORMATION Camping at Gulpha Gorge Campground costs $34 per night for all sites. All sites have full hookups: 30 and 50 amp electric, water and sewer connections. Sites are not pull-through. Each campsite has a picnic table, pedestal grill, and water.", 
+    "states": "AR", 
+    "tags": [
+      "Hot Springs National Park", 
+      "camping"
+    ], 
+    "timeOfDay": [
+      "Day", 
+      "Night", 
+      "Dawn", 
+      "Dusk"
+    ], 
+    "timeOfDayDescription": "The campground is open year around. Gulpha Gorge Picnic Area, Gulpha Gorge Campground, and Gulpha Gorge Amphitheater are open to the public from Sunrise to Sunset daily. Registered campers can access the campground 24 hours a day.", 
+    "title": "Camp at the Gulpha Gorge Campground", 
+    "topics": [
+      {
+        "id": "2FC0C556-5B92-4217-AF03-AA395A207D7D", 
+        "name": "Hot Springs"
+      }, 
+      {
+        "id": "101F4D51-F99D-45A6-BBB6-CD481E5FACED", 
+        "name": "Mountains"
+      }
+    ], 
+    "url": "https://www.nps.gov/thingstodo/camp-at-the-gulpha-gorge-campground.htm", 
+    "url_1": "https://www.nps.gov/hosp/index.htm"
+  }, 
+  {
+    "accessibilityInformation": "<p>This is a packed dirt, often steep trail. It is not ADA compliant.</p>", 
+    "activities": [
+      {
+        "id": "BFF8C027-7C8F-480B-A5F8-CD8CE490BFBA", 
+        "name": "Hiking"
+      }
+    ], 
+    "activityDescription": "", 
+    "age": "", 
+    "ageDescription": "", 
+    "amenities": null, 
+    "arePetsPermitted": "true", 
+    "arePetsPermittedWithRestrictions": "false", 
+    "credit": "", 
+    "designation": "National Park", 
+    "doFeesApply": "false", 
+    "duration": "25-45 Minutes", 
+    "durationDescription": "", 
+    "feeDescription": "", 
+    "fullName": "Hot Springs National Park", 
+    "geometryPoiId": "", 
+    "id": "BDF37594-4876-4791-B195-22FD3FAF9D5F", 
+    "images": [
+      {
+        "altText": "A mossy stone wall lines a paved dirt pathway through the woods.", 
+        "caption": "The Oak Trail where it meets the Canyon Trail.", 
+        "credit": "NPS Photo/Mitch Smith", 
+        "crops": [
+          {
+            "aspectRatio": "1.78", 
+            "url": "https://www.nps.gov/common/uploads/cropped_image/primary/CE564EA0-ED7D-184E-DD19E2C00C3893D7.jpg"
+          }, 
+          {
+            "aspectRatio": "1.0", 
+            "url": "https://www.nps.gov/common/uploads/cropped_image/secondary/CE564EA0-ED7D-184E-DD19E2C00C3893D7.jpg"
+          }
+        ], 
+        "description": "", 
+        "title": "Oak Trail", 
+        "url": "https://www.nps.gov/common/uploads/cropped_image/CE564EA0-ED7D-184E-DD19E2C00C3893D7.jpg"
+      }
+    ], 
+    "isReservationRequired": "false", 
+    "latitude": "34.514562", 
+    "location": "Trail head", 
+    "locationDescription": "", 
+    "longDescription": "<p>The northeastern end of Oak Trail is mostly flat. The trail is fairly steep for a short distance between West Mountain Trail and West Mountain Drive.<br /> <br /> Distance (one way): 1.0mi (1.6km)<br /> Elevation: 698 - 922ft (213 - 281m)<br /> Typical grade: 4.2%</p>", 
+    "longitude": "-93.0545335", 
+    "name": "Hot Springs", 
+    "parkCode": "hosp", 
+    "petsDescription": "<p>Pets must be kept on a leash. Please clean up after your pets.</p>", 
+    "relatedOrganizations": [], 
+    "relatedParks": [
+      {
+        "designation": "National Park", 
+        "fullName": "Hot Springs National Park", 
+        "name": "Hot Springs", 
+        "parkCode": "hosp", 
+        "states": "AR", 
+        "url": "https://www.nps.gov/hosp/index.htm"
+      }
+    ], 
+    "relevanceScore": "1.0", 
+    "reservationDescription": "", 
+    "season": [
+      "Winter", 
+      "Spring", 
+      "Summer", 
+      "Fall"
+    ], 
+    "seasonDescription": "", 
+    "shortDescription": "The northeastern end of Oak Trail is mostly flat. The trail is fairly steep for a short distance between West Mountain Trail and West Mountain Drive.", 
+    "states": "AR", 
+    "tags": [], 
+    "timeOfDay": [
+      "Day", 
+      "Dawn", 
+      "Dusk"
+    ], 
+    "timeOfDayDescription": "<p>The trails are open from 5:00am - 10:00pm.</p>", 
+    "title": "Oak Trail", 
+    "topics": [
+      {
+        "id": "5BE55D7F-BDB6-4E3D-AC35-2D8EBB974417", 
+        "name": "Trails"
+      }
+    ], 
+    "url": "https://www.nps.gov/thingstodo/oak-trail.htm", 
+    "url_1": "https://www.nps.gov/hosp/index.htm"
+  }, 
+  {
+    "accessibilityInformation": "<p>Accessibility information will vary by trail location. Please check with the individual trail for more specific information. Service animals are allowed at all locations.</p>", 
+    "activities": [
+      {
+        "id": "BFF8C027-7C8F-480B-A5F8-CD8CE490BFBA", 
+        "name": "Hiking"
+      }
+    ], 
+    "activityDescription": "", 
+    "age": "", 
+    "ageDescription": "<p>The Grand Promenade is the easiest and most accessible trail for all ages. All the others will depend on activity level, endurance, and comfort with uneven trails. </p>", 
+    "amenities": null, 
+    "arePetsPermitted": "true", 
+    "arePetsPermittedWithRestrictions": "false", 
+    "credit": "", 
+    "designation": "National Park", 
+    "doFeesApply": "false", 
+    "duration": "30-300 Minutes", 
+    "durationDescription": "<p>All of the trails on Hot Springs and North Mountain are interconnected. Depending on the trail, if done singularly, it could be done in as little as 30 minutes (the Grand Promenade) or they could be combined for a 4 to 5 hour adventure. </p>", 
+    "feeDescription": "", 
+    "fullName": "Hot Springs National Park", 
+    "geometryPoiId": "", 
+    "id": "0545E4A7-AD2C-4BE4-97E4-1F706177D342", 
+    "images": [
+      {
+        "altText": "Gravel hiking trail surrounded by a dense forrest.", 
+        "caption": "Hot Springs Mountain Trail", 
+        "credit": "NPS Photo/Mitch Smith", 
+        "crops": [
+          {
+            "aspectRatio": "1.78", 
+            "url": "https://www.nps.gov/common/uploads/cropped_image/primary/9D8518C2-D29C-1121-E9922F0BB6DD049E.jpg"
+          }, 
+          {
+            "aspectRatio": "1.0", 
+            "url": "https://www.nps.gov/common/uploads/cropped_image/secondary/9D8518C2-D29C-1121-E9922F0BB6DD049E.jpg"
+          }
+        ], 
+        "description": "", 
+        "title": "Hot Springs Mountain Trail", 
+        "url": "https://www.nps.gov/common/uploads/cropped_image/9D8518C2-D29C-1121-E9922F0BB6DD049E.jpg"
+      }
+    ], 
+    "isReservationRequired": "false", 
+    "latitude": "34.522630391281986", 
+    "location": "Hot Springs Mountain", 
+    "locationDescription": "<p>The Hot Springs and North Mountain Trails are accessible via Bathhouse Row, in downtown Hot Springs or the top of Hot Springs Mountain via Fountain Street. </p>", 
+    "longDescription": "<p>The Hot Springs and North Mountain trails are popular since they are easy to reach and provide scenic views. You can get to these trails via Stephen’s Balustrade (grand staircase) behind the Fordyce Bathhouse, Hot Springs Mountain Drive, and the Gulpha Gorge Campground. See the <a href=\"https://www.nps.gov/hosp/planyourvisit/images/Hot-Springs-and-North-Mountain-Trails-Map-Web-Resized_1.jpg\">Hot Springs and North </a><a href=\"https://www.nps.gov/hosp/planyourvisit/images/Hot-Springs-and-North-Mountain-Trails-Map-Web-Resized_1.jpg\">Mountain trail map</a> for more information. <br /> <br /> <u><strong>Easy:</strong></u><br /> <strong>Grand Promenade</strong> - This National Recreation Trail is the entry point for many of the Hot Springs and North Mountain trails from downtown. Oertel, Peak, and Tufa Terrace trails all branch off from the Grand Promenade and lead to other trails. The Grand Promenade has four entry points: Reserve Street (stairs), Fountain Street (ramp), Stephen’s Balustrade (grand staircase), and an access ramp behind the Fordyce Bathhouse.</p> <p style=\"margin-left: 40px;\">Distance (one way): 0.5mi (0.8km)<br /> Elevation gain: 619-717ft (188-218m)<br /> Grade: 3.7% </p> <p><strong>Tufa Terrace Trail </strong>- This paved trail can be reached from the Grand Promenade or Arlington Lawn. The lower portion of the Tufa Terrace Trail is near the Hot Water Cascade.</p> <p style=\"margin-left: 40px;\">Distance (one way): 0.3mi (0.5km)<br /> Elevation gain: 650-745ft (198-227m)<br /> Grade: 6%</p> <p><strong>Reserve Trail</strong> - Reserve Trail connects Oertel Trail with Spring Street and Reserve Street at a \"Y\" intersection.</p> <p style=\"margin-left: 40px;\">Distance (one way): 0.3mi (0.5km)<br /> Elevation gain: 622-713ft (190-217m)<br /> Grade: 5.7%</p> <p><strong>Grand Avenue Trail</strong> - Grand Avenue Trail connects Oertel Trail with Grand Avenue. A local motel lies just south of the trailhead.</p> <p style=\"margin-left: 40px;\">Distance (one way): 0.2mi (0.3km)<br /> Elevation gain: 581-631ft (177-192m)<br /> Grade: 4.7%</p> <p><strong>Arlington Trail </strong>- Ask for directions to the trailhead from staff at the Arlington Hotel lobby. Arlington Trail will connect with Lower Dogwood Trail.</p> <p style=\"margin-left: 40px;\">Distance (one way): 0.1mi (0.2km)<br /> Elevation gain: 718-731ft (219-223m)<br /> Grade: 2.5%</p> <p><br /> <strong><u>Moderate:</u></strong><br /> <strong>Peak Trail</strong> - The beginning of Peak Trail is paved then turns to gravel. Peak Trail leads to the Hot Springs Mountain Tower.</p> <p style=\"margin-left: 40px;\">Distance (one way): 0.6mi (1.0km)<br /> Elevation gain: 644-1044ft (196-318m)<br /> Grade: 12.6%</p> <p><strong>Hot Springs Mountain Trail</strong> - Hot Springs Mountain Trail is a moderate stroll around the top of the mountain with several scenic overlooks.</p> <p style=\"margin-left: 40px;\">Distance (one way): 1.7mi (2.7km)<br /> Elevation gain: 952-994ft (290-303m)<br /> Grade: 0.5%</p> <p><strong>Honeysuckle Trail</strong> - Honeysuckle Trail connects Peak Trail with Hot Springs Mountain Trail.</p> <p style=\"margin-left: 40px;\">Distance (one way): 0.5mi (0.8km)<br /> Elevation gain: 727-870ft (222-265m)<br /> Grade: 5.4%</p> <p><strong>Fountain Trail</strong> - This short trail begins on Fountain Street below the entrance to Hot Springs Mountain Drive. Use it to reach Honeysuckle Trail by crossing the road.</p> <p style=\"margin-left: 40px;\">Distance (one way): 0.2mi (0.3km)<br /> Elevation gain: 657-760ft (200-232m)<br /> Grade: 9.8%</p> <p><strong>Goat Rock Trail </strong>- Limited parking is available at the overlook on North Mountain. The trailhead starts south of the parking area.</p> <p style=\"margin-left: 40px;\">Distance (one way): 1.1mi (1.8km)<br /> Elevation gain: 886-1067ft (270-325m)<br /> Grade: 3.2%</p> <p><strong>Floral Trail</strong> - Floral Trail connects Lower Dogwood Trail and Honeysuckle Trail. From either trailhead you will descend into a valley and climb the other side.</p> <p style=\"margin-left: 40px;\">Distance (one way): 0.7mi (1.1km)<br /> Elevation gain: 690-840ft (210-256m)<br /> Grade: 4.1%</p> <p><strong>Lower Dogwood Trail</strong> - Lower Dogwood Trail climbs North Mountain. Near the top, boulders mark the westernmost tip of the trail. From there, the trail drops downhill.</p> <p style=\"margin-left: 40px;\">Distance (one way): 0.7mi (1.1km)<br /> Elevation gain: 784-953ft (239-290m)<br /> Grade: 4.6%</p> <p><strong>Upper Dogwood Trail</strong> - Upper Dogwood trail has short rises and long stretches of flat trail.</p> <p style=\"margin-left: 40px;\">Distance (one way): 1.0mi (1.6km)<br /> Elevation gain: 880-1131ft (268-345m)<br /> Grade: 4.8%</p> <p> </p> <p><strong><u>Strenuous:</u><br /> Oertel Trail</strong> (formerly Dead Chief Trail) - From downtown, ascend the Stephen's Balustrade (grand staircase) behind the Fordyce Visitor Center to the Grand Promenade and climb the next two sets of steps until you reach the gravel road. Take the road right until you reach an iron gate; the trailhead begins here. Oertel Trail ranges from moderate to very steep grade.</p> <p style=\"margin-left: 40px;\">Distance (one way): 1.4mi (2.3km)<br /> Elevation gain: 670-863ft (204-263m)<br /> Grade: 2.6%</p> <p><strong>Shortcut Trail </strong>- Short Cut Trail connects Oertel Trail with Hot Springs Mountain Trail near a picnic area.</p> <p style=\"margin-left: 40px;\">Distance: 0.2mi (0.3km)<br /> Elevation gain: 813-1036ft (247-316m)<br /> Grade: 21.1%</p> <p><strong>Gulpha Gorge Trail</strong> - Gulpha Gorge Trail connects the Gulpha Gorge Campground to many of the park's trails. The trail going west from the campground is steep.</p> <p style=\"margin-left: 40px;\">Distance (one way): 0.6mi (1.0km)<br /> Elevation gain: 530-968ft (162-295m)<br /> Grade: 13.8%</p> <table align=\"left\" border=\"1\" cellpadding=\"1\" cellspacing=\"1\"> <thead> </thead> <tbody> </tbody> </table>", 
+    "longitude": "-93.04203510328078", 
+    "name": "Hot Springs", 
+    "parkCode": "hosp", 
+    "petsDescription": "Pets on leashes are allowed. Owners must clean up after thier pets.", 
+    "relatedOrganizations": [], 
+    "relatedParks": [
+      {
+        "designation": "National Park", 
+        "fullName": "Hot Springs National Park", 
+        "name": "Hot Springs", 
+        "parkCode": "hosp", 
+        "states": "AR", 
+        "url": "https://www.nps.gov/hosp/index.htm"
+      }
+    ], 
+    "relevanceScore": "1.0", 
+    "reservationDescription": "", 
+    "season": [
+      "Winter", 
+      "Spring", 
+      "Summer", 
+      "Fall"
+    ], 
+    "seasonDescription": "Trails are accessible and enjoyable all year long.", 
+    "shortDescription": "The Hot Springs and North Mountain trails are popular since they are easy to reach and provide scenic views. You can get to these trails via Stephen’s Balustrade (grand staircase) behind the Fordyce Bathhouse, Hot Springs Mountain Drive, and the Gulpha Gorge Campground. See the Hot Springs and North Mountain trail map for more information. ", 
+    "states": "AR", 
+    "tags": [
+      "Hot Springs National Park", 
+      "hiking", 
+      "hot springs mountain", 
+      "north mountain"
+    ], 
+    "timeOfDay": [
+      "Day", 
+      "Dawn", 
+      "Dusk"
+    ], 
+    "timeOfDayDescription": "Trails are closed from 10 pm - 5 am, every day.", 
+    "title": "An Overview: Hot Springs and North Mountain Trails", 
+    "topics": [
+      {
+        "id": "101F4D51-F99D-45A6-BBB6-CD481E5FACED", 
+        "name": "Mountains"
+      }
+    ], 
+    "url": "https://www.nps.gov/thingstodo/hike-the-hot-springs-and-north-mountain-trails.htm", 
+    "url_1": "https://www.nps.gov/hosp/index.htm"
+  }, 
+  {
+    "accessibilityInformation": "This trail is narrow, steep, rocky, and made primarily of packed gravel. It is not an ADA compliant trail.", 
+    "activities": [
+      {
+        "id": "BFF8C027-7C8F-480B-A5F8-CD8CE490BFBA", 
+        "name": "Hiking"
+      }
+    ], 
+    "activityDescription": "", 
+    "age": "", 
+    "ageDescription": "", 
+    "amenities": null, 
+    "arePetsPermitted": "true", 
+    "arePetsPermittedWithRestrictions": "false", 
+    "credit": "", 
+    "designation": "National Park", 
+    "doFeesApply": "false", 
+    "duration": "20-45 Minutes", 
+    "durationDescription": "", 
+    "feeDescription": "", 
+    "fullName": "Hot Springs National Park", 
+    "geometryPoiId": "", 
+    "id": "0D27B013-F5EE-4C88-BB9B-C2EF9F292D3C", 
+    "images": [
+      {
+        "altText": "A stone shelter built in a 1930s style sits alongside a gravel trail.", 
+        "caption": "Shelter at the intersection of the Honeysuckle and Floral Trail.", 
+        "credit": "NPS Photo/Mitch Smith", 
+        "crops": [
+          {
+            "aspectRatio": "1.78", 
+            "url": "https://www.nps.gov/common/uploads/cropped_image/primary/BE709303-BA24-6E70-4662E0E8966ED9BE.jpg"
+          }, 
+          {
+            "aspectRatio": "1.0", 
+            "url": "https://www.nps.gov/common/uploads/cropped_image/secondary/BE709303-BA24-6E70-4662E0E8966ED9BE.jpg"
+          }
+        ], 
+        "description": "", 
+        "title": "Honeysuckle Shelter", 
+        "url": "https://www.nps.gov/common/uploads/cropped_image/BE709303-BA24-6E70-4662E0E8966ED9BE.jpg"
+      }
+    ], 
+    "isReservationRequired": "false", 
+    "latitude": "34.51527", 
+    "location": "", 
+    "locationDescription": "", 
+    "longDescription": "Honeysuckle Trail connects Peak Trail with Hot Springs Mountain Trail.<br /> <br /> Distance (one way): 0.5mi (0.8km)<br /> Elevation: 727 - 870ft. (222 - 265m)<br /> Typical grade: 5.4%<br />  ", 
+    "longitude": "-93.05096", 
+    "name": "Hot Springs", 
+    "parkCode": "hosp", 
+    "petsDescription": "", 
+    "relatedOrganizations": [], 
+    "relatedParks": [
+      {
+        "designation": "National Park", 
+        "fullName": "Hot Springs National Park", 
+        "name": "Hot Springs", 
+        "parkCode": "hosp", 
+        "states": "AR", 
+        "url": "https://www.nps.gov/hosp/index.htm"
+      }
+    ], 
+    "relevanceScore": "1.0", 
+    "reservationDescription": "", 
+    "season": [
+      "Winter", 
+      "Spring", 
+      "Summer", 
+      "Fall"
+    ], 
+    "seasonDescription": "", 
+    "shortDescription": "Honeysuckle Trail connects Peak Trail with Hot Springs Mountain Trail.", 
+    "states": "AR", 
+    "tags": [], 
+    "timeOfDay": [
+      "Day", 
+      "Dawn", 
+      "Dusk"
+    ], 
+    "timeOfDayDescription": "", 
+    "title": "Honeysuckle Trail", 
+    "topics": [
+      {
+        "id": "5BE55D7F-BDB6-4E3D-AC35-2D8EBB974417", 
+        "name": "Trails"
+      }
+    ], 
+    "url": "https://www.nps.gov/thingstodo/honeysuckle-trail.htm", 
+    "url_1": "https://www.nps.gov/hosp/index.htm"
+  }, 
+  {
+    "accessibilityInformation": "This trail is made of loose rocky, gravel. This trail is not ADA compliant.", 
+    "activities": [
+      {
+        "id": "BFF8C027-7C8F-480B-A5F8-CD8CE490BFBA", 
+        "name": "Hiking"
+      }
+    ], 
+    "activityDescription": "", 
+    "age": "", 
+    "ageDescription": "This is one the steepest and loosest trails in the park. All ages are welcome, but please excercise caution. ", 
+    "amenities": null, 
+    "arePetsPermitted": "true", 
+    "arePetsPermittedWithRestrictions": "false", 
+    "credit": "", 
+    "designation": "National Park", 
+    "doFeesApply": "false", 
+    "duration": "10-25 Minutes", 
+    "durationDescription": "", 
+    "feeDescription": "", 
+    "fullName": "Hot Springs National Park", 
+    "geometryPoiId": "", 
+    "id": "EFE2C867-5217-4C9E-92FD-C0CA0E9A1602", 
+    "images": [
+      {
+        "altText": "A picnic area with many tables sit beneath the shade of the trees.", 
+        "caption": "View from the Short Cut trailhead", 
+        "credit": "NPS Photo/Mitch Smith", 
+        "crops": [
+          {
+            "aspectRatio": "1.78", 
+            "url": "https://www.nps.gov/common/uploads/cropped_image/primary/996F7416-F328-5F71-5B12C05E67AD1266.jpg"
+          }, 
+          {
+            "aspectRatio": "1.0", 
+            "url": "https://www.nps.gov/common/uploads/cropped_image/secondary/996F7416-F328-5F71-5B12C05E67AD1266.jpg"
+          }
+        ], 
+        "description": "", 
+        "title": "Short Cut Trail", 
+        "url": "https://www.nps.gov/common/uploads/cropped_image/996F7416-F328-5F71-5B12C05E67AD1266.jpg"
+      }
+    ], 
+    "isReservationRequired": "false", 
+    "latitude": "34.5159612", 
+    "location": "", 
+    "locationDescription": "<p>This point is for accessing the trailhead at the edge of the picnic area atop Hot Springs Mountain. </p>", 
+    "longDescription": "<p>Short Cut Trail connects Oertel Trail with Hot Springs Mountain Trail near the picnic area atop Hot Springs Mountain.<br /> <br /> Distance (one way): 0.2 mi (0.3km)<br /> Elevation: 813 - 1036ft. (247 - 316m)<br /> Typical grade: 21.1%</p>", 
+    "longitude": "-93.0471242", 
+    "name": "Hot Springs", 
+    "parkCode": "hosp", 
+    "petsDescription": "Pets must be kept on a leash while in the park. Please clean up after your pet.", 
+    "relatedOrganizations": [], 
+    "relatedParks": [
+      {
+        "designation": "National Park", 
+        "fullName": "Hot Springs National Park", 
+        "name": "Hot Springs", 
+        "parkCode": "hosp", 
+        "states": "AR", 
+        "url": "https://www.nps.gov/hosp/index.htm"
+      }
+    ], 
+    "relevanceScore": "1.0", 
+    "reservationDescription": "", 
+    "season": [
+      "Winter", 
+      "Spring", 
+      "Summer", 
+      "Fall"
+    ], 
+    "seasonDescription": "", 
+    "shortDescription": "Short Cut Trail connects Oertel Trail with Hot Springs Mountain Trail near the picnic area atop Hot Springs Mountain.", 
+    "states": "AR", 
+    "tags": [], 
+    "timeOfDay": [
+      "Day", 
+      "Dawn", 
+      "Dusk"
+    ], 
+    "timeOfDayDescription": "The trails are open from 5:00am - 10:00pm daily.", 
+    "title": "Short Cut Trail", 
+    "topics": [
+      {
+        "id": "9C9FCBB6-360B-4743-8155-6F9341CBE01B", 
+        "name": "Scenic Views"
+      }, 
+      {
+        "id": "5BE55D7F-BDB6-4E3D-AC35-2D8EBB974417", 
+        "name": "Trails"
+      }
+    ], 
+    "url": "https://www.nps.gov/thingstodo/short-cut-trail.htm", 
+    "url_1": "https://www.nps.gov/hosp/index.htm"
+  }, 
+  {
+    "accessibilityInformation": "This is packed gravel trail. It is not ADA compliant.", 
+    "activities": [
+      {
+        "id": "BFF8C027-7C8F-480B-A5F8-CD8CE490BFBA", 
+        "name": "Hiking"
+      }
+    ], 
+    "activityDescription": "", 
+    "age": "", 
+    "ageDescription": "", 
+    "amenities": null, 
+    "arePetsPermitted": "true", 
+    "arePetsPermittedWithRestrictions": "false", 
+    "credit": "", 
+    "designation": "National Park", 
+    "doFeesApply": "false", 
+    "duration": "30-60 Minutes", 
+    "durationDescription": "", 
+    "feeDescription": "", 
+    "fullName": "Hot Springs National Park", 
+    "geometryPoiId": "", 
+    "id": "617BCE93-A1D9-479A-9876-483FEC585982", 
+    "images": [
+      {
+        "altText": "A stone shelter sits on a hillside overlooking a rolling landscape.", 
+        "caption": "Shelter near the West Mountain Trail.", 
+        "credit": "NPS Photo/Mitch Smith", 
+        "crops": [
+          {
+            "aspectRatio": "1.78", 
+            "url": "https://www.nps.gov/common/uploads/cropped_image/primary/CE13268B-9861-AACD-5048CBD07CF6938F.jpg"
+          }, 
+          {
+            "aspectRatio": "1.0", 
+            "url": "https://www.nps.gov/common/uploads/cropped_image/secondary/CE13268B-9861-AACD-5048CBD07CF6938F.jpg"
+          }
+        ], 
+        "description": "", 
+        "title": "West Mountain Trail", 
+        "url": "https://www.nps.gov/common/uploads/cropped_image/CE13268B-9861-AACD-5048CBD07CF6938F.jpg"
+      }
+    ], 
+    "isReservationRequired": "false", 
+    "latitude": "34.5127", 
+    "location": "Trail head", 
+    "locationDescription": "", 
+    "longDescription": "<p>Both sections of West Mountain Trail have gradual change in elevation. Note: West Mountain Trail can be made into a loop by using Mountain Top Trail (elevation change: 400 feet in this section).<br /> <br /> Distance (one way): 1.2mi (1.9km)<br /> Elevation: 926 - 992ft (282 - 302m)<br /> Typical grade: 1.1%</p>", 
+    "longitude": "-93.0585", 
+    "name": "Hot Springs", 
+    "parkCode": "hosp", 
+    "petsDescription": "<p>Pets must be kept on a leash. Please clean up after your pet.</p>", 
+    "relatedOrganizations": [], 
+    "relatedParks": [
+      {
+        "designation": "National Park", 
+        "fullName": "Hot Springs National Park", 
+        "name": "Hot Springs", 
+        "parkCode": "hosp", 
+        "states": "AR", 
+        "url": "https://www.nps.gov/hosp/index.htm"
+      }
+    ], 
+    "relevanceScore": "1.0", 
+    "reservationDescription": "", 
+    "season": [
+      "Winter", 
+      "Spring", 
+      "Summer", 
+      "Fall"
+    ], 
+    "seasonDescription": "", 
+    "shortDescription": "Both sections of West Mountain Trail have gradual change in elevation. Note: West Mountain Trail can be made into a loop by using Mountain Top Trail (elevation change: 400 feet in this section).", 
+    "states": "AR", 
+    "tags": [], 
+    "timeOfDay": [
+      "Day", 
+      "Dawn", 
+      "Dusk"
+    ], 
+    "timeOfDayDescription": "<p>The trails are open from 5:00am - 10:00pm.</p>", 
+    "title": "West Mountain Trail", 
+    "topics": [
+      {
+        "id": "5BE55D7F-BDB6-4E3D-AC35-2D8EBB974417", 
+        "name": "Trails"
+      }
+    ], 
+    "url": "https://www.nps.gov/thingstodo/west-mountain-trail.htm", 
+    "url_1": "https://www.nps.gov/hosp/index.htm"
+  }, 
+  {
+    "accessibilityInformation": "This is a mostly flat, packed gravel trail. It is ADA compliant. ", 
+    "activities": [
+      {
+        "id": "BFF8C027-7C8F-480B-A5F8-CD8CE490BFBA", 
+        "name": "Hiking"
+      }
+    ], 
+    "activityDescription": "", 
+    "age": "", 
+    "ageDescription": "", 
+    "amenities": null, 
+    "arePetsPermitted": "true", 
+    "arePetsPermittedWithRestrictions": "false", 
+    "credit": "", 
+    "designation": "National Park", 
+    "doFeesApply": "false", 
+    "duration": "20-45 Minutes", 
+    "durationDescription": "", 
+    "feeDescription": "", 
+    "fullName": "Hot Springs National Park", 
+    "geometryPoiId": "", 
+    "id": "1E5A82D8-BF91-4CB4-852F-BF74CFA991BD", 
+    "images": [
+      {
+        "altText": "A white foot bridge crosses over a small creek amidst a vibrant open park with tall trees.", 
+        "caption": "Whittington Park", 
+        "credit": "NPS Photo/Mitch Smith", 
+        "crops": [
+          {
+            "aspectRatio": "1.78", 
+            "url": "https://www.nps.gov/common/uploads/cropped_image/primary/CC755809-FDAD-3DFE-7C8CDEAA77601D21.jpg"
+          }, 
+          {
+            "aspectRatio": "1.0", 
+            "url": "https://www.nps.gov/common/uploads/cropped_image/secondary/CC755809-FDAD-3DFE-7C8CDEAA77601D21.jpg"
+          }
+        ], 
+        "description": "", 
+        "title": "Whittington Park", 
+        "url": "https://www.nps.gov/common/uploads/cropped_image/CC755809-FDAD-3DFE-7C8CDEAA77601D21.jpg"
+      }
+    ], 
+    "isReservationRequired": "false", 
+    "latitude": "34.51649559230136", 
+    "location": "Trail head", 
+    "locationDescription": "", 
+    "longDescription": "<p>The flat, gravel trail is popular with joggers and walkers. Whittington Trail loops around Whittington Park.<br /> <br /> Distance (one way): 1.2mi (1.9km)<br /> Elevation: 647 - 685ft (197 - 209m)<br /> Typical grade: 0.6%</p>", 
+    "longitude": "-93.0619126133955", 
+    "name": "Hot Springs", 
+    "parkCode": "hosp", 
+    "petsDescription": "<p>Pets must be kept on a leash. Please clean up after your pet.</p>", 
+    "relatedOrganizations": [], 
+    "relatedParks": [
+      {
+        "designation": "National Park", 
+        "fullName": "Hot Springs National Park", 
+        "name": "Hot Springs", 
+        "parkCode": "hosp", 
+        "states": "AR", 
+        "url": "https://www.nps.gov/hosp/index.htm"
+      }
+    ], 
+    "relevanceScore": "1.0", 
+    "reservationDescription": "", 
+    "season": [
+      "Winter", 
+      "Spring", 
+      "Summer", 
+      "Fall"
+    ], 
+    "seasonDescription": "", 
+    "shortDescription": "The flat, gravel trail is popular with joggers and walkers. Whittington Trail loops around Whittington Park.", 
+    "states": "AR", 
+    "tags": [], 
+    "timeOfDay": [
+      "Day", 
+      "Dawn", 
+      "Dusk"
+    ], 
+    "timeOfDayDescription": "<p>The trails are open from 5:00am - 10:00pm.</p>", 
+    "title": "Whittington Trail", 
+    "topics": [
+      {
+        "id": "5BE55D7F-BDB6-4E3D-AC35-2D8EBB974417", 
+        "name": "Trails"
+      }
+    ], 
+    "url": "https://www.nps.gov/thingstodo/whittington-trail.htm", 
+    "url_1": "https://www.nps.gov/hosp/index.htm"
+  }, 
+  {
+    "accessibilityInformation": "<p>This is a rocky, packed gravel, steep trail. It is not ADA compliant.</p>", 
+    "activities": [
+      {
+        "id": "BFF8C027-7C8F-480B-A5F8-CD8CE490BFBA", 
+        "name": "Hiking"
+      }
+    ], 
+    "activityDescription": "", 
+    "age": "", 
+    "ageDescription": "", 
+    "amenities": null, 
+    "arePetsPermitted": "true", 
+    "arePetsPermittedWithRestrictions": "false", 
+    "credit": "", 
+    "designation": "National Park", 
+    "doFeesApply": "false", 
+    "duration": "45-75 Minutes", 
+    "durationDescription": "", 
+    "feeDescription": "", 
+    "fullName": "Hot Springs National Park", 
+    "geometryPoiId": "", 
+    "id": "2E300659-D148-4C82-B922-BDE324BA330C", 
+    "images": [
+      {
+        "altText": "A rocky trail curves through the trees on a hillside.", 
+        "caption": "A view of a trail on West Mountain.", 
+        "credit": "NPS Photo/Mitch Smith", 
+        "crops": [
+          {
+            "aspectRatio": "1.78", 
+            "url": "https://www.nps.gov/common/uploads/cropped_image/primary/CC039173-FE3A-9931-6FB9BD1C84CDCD3C.jpg"
+          }, 
+          {
+            "aspectRatio": "1.0", 
+            "url": "https://www.nps.gov/common/uploads/cropped_image/secondary/CC039173-FE3A-9931-6FB9BD1C84CDCD3C.jpg"
+          }
+        ], 
+        "description": "", 
+        "title": "Mountain Top Trail", 
+        "url": "https://www.nps.gov/common/uploads/cropped_image/CC039173-FE3A-9931-6FB9BD1C84CDCD3C.jpg"
+      }
+    ], 
+    "isReservationRequired": "false", 
+    "latitude": "34.51572", 
+    "location": "Trail head", 
+    "locationDescription": "", 
+    "longDescription": "<p>Mountaintop trail can be linked with Canyon Trail and West Mountain trail to complete a loop around West Mountain. If hiking southward, the trail is strenuous, as it gains elevation quickly. If hiking northward, there is a steady rise in elevation until you cross Sunset Trail; the trail descends steeply to the trailhead at Whittington Park.<br /> <br /> Distance (one way): 1.5mi (2.4km)<br /> Elevation: 675 - 1100ft (206 - 335m)<br /> Typical grade: 5.4%</p>", 
+    "longitude": "-93.0666", 
+    "name": "Hot Springs", 
+    "parkCode": "hosp", 
+    "petsDescription": "<p>Pets must be kept on a leash. Please clean up after your pets.</p>", 
+    "relatedOrganizations": [], 
+    "relatedParks": [
+      {
+        "designation": "National Park", 
+        "fullName": "Hot Springs National Park", 
+        "name": "Hot Springs", 
+        "parkCode": "hosp", 
+        "states": "AR", 
+        "url": "https://www.nps.gov/hosp/index.htm"
+      }
+    ], 
+    "relevanceScore": "1.0", 
+    "reservationDescription": "", 
+    "season": [
+      "Winter", 
+      "Spring", 
+      "Summer", 
+      "Fall"
+    ], 
+    "seasonDescription": "", 
+    "shortDescription": "Mountaintop trail can be linked with Canyon Trail and West Mountain trail to complete a loop around West Mountain. If hiking southward, the trail is strenuous, as it gains elevation quickly. If hiking northward, there is a steady rise in elevation until you cross Sunset Trail; the trail descends steeply to the trailhead at Whittington Park.", 
+    "states": "AR", 
+    "tags": [], 
+    "timeOfDay": [
+      "Day", 
+      "Dawn", 
+      "Dusk"
+    ], 
+    "timeOfDayDescription": "<p>The trails are open from 5:00am - 10:00pm.</p>", 
+    "title": "Mountain Top Trail", 
+    "topics": [
+      {
+        "id": "5BE55D7F-BDB6-4E3D-AC35-2D8EBB974417", 
+        "name": "Trails"
+      }
+    ], 
+    "url": "https://www.nps.gov/thingstodo/mountain-top-trail.htm", 
+    "url_1": "https://www.nps.gov/hosp/index.htm"
+  }, 
+  {
+    "accessibilityInformation": "<p>This is a steep, packed gravel trail. It is not ADA compliant.</p>", 
+    "activities": [
+      {
+        "id": "BFF8C027-7C8F-480B-A5F8-CD8CE490BFBA", 
+        "name": "Hiking"
+      }
+    ], 
+    "activityDescription": "", 
+    "age": "", 
+    "ageDescription": "", 
+    "amenities": null, 
+    "arePetsPermitted": "true", 
+    "arePetsPermittedWithRestrictions": "false", 
+    "credit": "", 
+    "designation": "National Park", 
+    "doFeesApply": "false", 
+    "duration": "25-45 Minutes", 
+    "durationDescription": "", 
+    "feeDescription": "", 
+    "fullName": "Hot Springs National Park", 
+    "geometryPoiId": "", 
+    "id": "71E04C28-DFE8-4A36-AEFB-3CDAB051A0D5", 
+    "images": [
+      {
+        "altText": "A ranger in uniform walks up the curved trail through the forest.", 
+        "caption": "A ranger walks up the Canyon Trail.", 
+        "credit": "NPS Photo/Mitch Smith", 
+        "crops": [
+          {
+            "aspectRatio": "1.78", 
+            "url": "https://www.nps.gov/common/uploads/cropped_image/primary/CBB6BC1D-0B98-6A9F-EED0753EA668C63B.jpg"
+          }, 
+          {
+            "aspectRatio": "1.0", 
+            "url": "https://www.nps.gov/common/uploads/cropped_image/secondary/CBB6BC1D-0B98-6A9F-EED0753EA668C63B.jpg"
+          }
+        ], 
+        "description": "", 
+        "title": "Canyon Trail", 
+        "url": "https://www.nps.gov/common/uploads/cropped_image/CBB6BC1D-0B98-6A9F-EED0753EA668C63B.jpg"
+      }
+    ], 
+    "isReservationRequired": "false", 
+    "latitude": "34.51735", 
+    "location": "Trail head", 
+    "locationDescription": "", 
+    "longDescription": "<p>The West Mountain trails can be reached from downtown via Canyon Trail. The trailhead is behind the Mountain Valley Water building. The section between West Mountain Drive and West Mountain Trail is very steep.<br /> <br /> Distance (one way): 0.7mi (1.1km)<br /> Elevation: 626 - 933ft (191 - 303m)<br /> Typical grade: 10%</p>", 
+    "longitude": "-93.0546", 
+    "name": "Hot Springs", 
+    "parkCode": "hosp", 
+    "petsDescription": "<p>Pets must be kept on a leash. Please clean up after your pet.</p>", 
+    "relatedOrganizations": [], 
+    "relatedParks": [
+      {
+        "designation": "National Park", 
+        "fullName": "Hot Springs National Park", 
+        "name": "Hot Springs", 
+        "parkCode": "hosp", 
+        "states": "AR", 
+        "url": "https://www.nps.gov/hosp/index.htm"
+      }
+    ], 
+    "relevanceScore": "1.0", 
+    "reservationDescription": "", 
+    "season": [
+      "Winter", 
+      "Spring", 
+      "Summer", 
+      "Fall"
+    ], 
+    "seasonDescription": "", 
+    "shortDescription": "The West Mountain trails can be reached from downtown via Canyon Trail. The trailhead is behind the Mountain Valley Water building. The section between West Mountain Drive and West Mountain Trail is very steep.", 
+    "states": "AR", 
+    "tags": [], 
+    "timeOfDay": [
+      "Day", 
+      "Dawn", 
+      "Dusk"
+    ], 
+    "timeOfDayDescription": "<p>The trails are open from 5:00am - 10:00pm.</p>", 
+    "title": "Canyon Trail", 
+    "topics": [
+      {
+        "id": "5BE55D7F-BDB6-4E3D-AC35-2D8EBB974417", 
+        "name": "Trails"
+      }
+    ], 
+    "url": "https://www.nps.gov/thingstodo/canyon-trail.htm", 
+    "url_1": "https://www.nps.gov/hosp/index.htm"
+  }, 
+  {
+    "accessibilityInformation": "<p>This is a packed gravel and rocky trail. There are frequently mountain bikes on this trail. It is not ADA compliant.</p>", 
+    "activities": [
+      {
+        "id": "BFF8C027-7C8F-480B-A5F8-CD8CE490BFBA", 
+        "name": "Hiking"
+      }
+    ], 
+    "activityDescription": "", 
+    "age": "", 
+    "ageDescription": "", 
+    "amenities": null, 
+    "arePetsPermitted": "true", 
+    "arePetsPermittedWithRestrictions": "false", 
+    "credit": "", 
+    "designation": "National Park", 
+    "doFeesApply": "false", 
+    "duration": "25-45 Minutes", 
+    "durationDescription": "", 
+    "feeDescription": "", 
+    "fullName": "Hot Springs National Park", 
+    "geometryPoiId": "", 
+    "id": "08E40738-66D5-4331-B9CD-56A3F0803F15", 
+    "images": [
+      {
+        "altText": "Three trail head signs line the front of a trailhead that leads into the forest.", 
+        "caption": "Pullman trailhead signage", 
+        "credit": "NPS Photo/Tom Hill", 
+        "crops": [
+          {
+            "aspectRatio": "1.78", 
+            "url": "https://www.nps.gov/common/uploads/cropped_image/primary/CB12B101-BD24-F70C-2AC3C5E4914007F0.jpg"
+          }, 
+          {
+            "aspectRatio": "1.0", 
+            "url": "https://www.nps.gov/common/uploads/cropped_image/secondary/CB12B101-BD24-F70C-2AC3C5E4914007F0.jpg"
+          }
+        ], 
+        "description": "", 
+        "title": "Pullman Trailhead Sign", 
+        "url": "https://www.nps.gov/common/uploads/cropped_image/CB12B101-BD24-F70C-2AC3C5E4914007F0.jpg"
+      }
+    ], 
+    "isReservationRequired": "false", 
+    "latitude": "34.5385438", 
+    "location": "Trail head", 
+    "locationDescription": "", 
+    "longDescription": "<p>The Pullman Trail is the only trail in the park that allows bicycles. This moderate trail passes an archeological site and connects with the city's Northwoods Trails. <br /> <br /> Distance (one way): 0.8mi (1.2km)<br /> Elevation: 717 - 850ft (218 - 259m)<br /> Typical grade: 24.4%</p>", 
+    "longitude": "-93.0514694", 
+    "name": "Hot Springs", 
+    "parkCode": "hosp", 
+    "petsDescription": "<p>Pets must be kept on a leash. Please clean up after your pet. </p>", 
+    "relatedOrganizations": [], 
+    "relatedParks": [
+      {
+        "designation": "National Park", 
+        "fullName": "Hot Springs National Park", 
+        "name": "Hot Springs", 
+        "parkCode": "hosp", 
+        "states": "AR", 
+        "url": "https://www.nps.gov/hosp/index.htm"
+      }
+    ], 
+    "relevanceScore": "1.0", 
+    "reservationDescription": "", 
+    "season": [
+      "Winter", 
+      "Spring", 
+      "Summer", 
+      "Fall"
+    ], 
+    "seasonDescription": "", 
+    "shortDescription": "The Pullman Trail is the only trail in the park that allows bicycles. This moderate trail passes an archeological site and connects with the city's Northwoods Trails. ", 
+    "states": "AR", 
+    "tags": [], 
+    "timeOfDay": [
+      "Day", 
+      "Dawn", 
+      "Dusk"
+    ], 
+    "timeOfDayDescription": "<p>The trails are open from 5:00am - 10:00pm.</p>", 
+    "title": "Pullman Trail", 
+    "topics": [
+      {
+        "id": "5BE55D7F-BDB6-4E3D-AC35-2D8EBB974417", 
+        "name": "Trails"
+      }
+    ], 
+    "url": "https://www.nps.gov/thingstodo/pullman-trail.htm", 
+    "url_1": "https://www.nps.gov/hosp/index.htm"
+  }, 
+  {
+    "accessibilityInformation": "<p>The trail is compacted dirt and uneven in certain locations. It is not ADA compliant.</p>", 
+    "activities": [
+      {
+        "id": "BFF8C027-7C8F-480B-A5F8-CD8CE490BFBA", 
+        "name": "Hiking"
+      }
+    ], 
+    "activityDescription": "", 
+    "age": "", 
+    "ageDescription": "", 
+    "amenities": null, 
+    "arePetsPermitted": "true", 
+    "arePetsPermittedWithRestrictions": "false", 
+    "credit": "", 
+    "designation": "National Park", 
+    "doFeesApply": "false", 
+    "duration": "25-45 Minutes", 
+    "durationDescription": "", 
+    "feeDescription": "", 
+    "fullName": "Hot Springs National Park", 
+    "geometryPoiId": "", 
+    "id": "0E7AAC9E-09D6-42C4-BD12-3FD3D3649531", 
+    "images": [
+      {
+        "altText": "Rolling hills and forested hillsides extend towards the horizon.", 
+        "caption": "View from the North Mountain overlook.", 
+        "credit": "NPS Photo/Mitch Smith", 
+        "crops": [
+          {
+            "aspectRatio": "1.78", 
+            "url": "https://www.nps.gov/common/uploads/cropped_image/primary/C93884D1-B579-BAF9-4AFF8ECCE3EAB0FB.jpg"
+          }, 
+          {
+            "aspectRatio": "1.0", 
+            "url": "https://www.nps.gov/common/uploads/cropped_image/secondary/C93884D1-B579-BAF9-4AFF8ECCE3EAB0FB.jpg"
+          }
+        ], 
+        "description": "", 
+        "title": "North Mountain Overlook", 
+        "url": "https://www.nps.gov/common/uploads/cropped_image/C93884D1-B579-BAF9-4AFF8ECCE3EAB0FB.jpg"
+      }
+    ], 
+    "isReservationRequired": "false", 
+    "latitude": "34.52708", 
+    "location": "Trail head", 
+    "locationDescription": "The trail head can be accessed from just below the North Mountain overlook or along the Hot Springs Mountain trail. ", 
+    "longDescription": "<p>Upper Dogwood trail has short rises and long stretches of flat trail. It can be combined with the Lower Dogwood Trail or the Goat Rock Trail to create a longer hike.<br /> <br /> Distance (one way): 1.0mi (1.6km)<br /> Elevation: 880 - 1131ft (268 - 345m)<br /> Typical grade: 4.8%</p>", 
+    "longitude": "-93.0405", 
+    "name": "Hot Springs", 
+    "parkCode": "hosp", 
+    "petsDescription": "<p>Pets must be kept on a leash. Please clean up after your pet.</p>", 
+    "relatedOrganizations": [], 
+    "relatedParks": [
+      {
+        "designation": "National Park", 
+        "fullName": "Hot Springs National Park", 
+        "name": "Hot Springs", 
+        "parkCode": "hosp", 
+        "states": "AR", 
+        "url": "https://www.nps.gov/hosp/index.htm"
+      }
+    ], 
+    "relevanceScore": "1.0", 
+    "reservationDescription": "", 
+    "season": [
+      "Winter", 
+      "Spring", 
+      "Summer", 
+      "Fall"
+    ], 
+    "seasonDescription": "", 
+    "shortDescription": "Upper Dogwood trail has short rises and long stretches of flat trail. It can be combined with the Lower Dogwood Trail or the Goat Rock Trail to create a longer hike.", 
+    "states": "AR", 
+    "tags": [], 
+    "timeOfDay": [
+      "Day", 
+      "Dawn", 
+      "Dusk"
+    ], 
+    "timeOfDayDescription": "<p>The trails are open from 5:00am - 10:00pm.</p>", 
+    "title": "Upper Dogwood Trail", 
+    "topics": [
+      {
+        "id": "5BE55D7F-BDB6-4E3D-AC35-2D8EBB974417", 
+        "name": "Trails"
+      }
+    ], 
+    "url": "https://www.nps.gov/thingstodo/upper-dogwood-trail.htm", 
+    "url_1": "https://www.nps.gov/hosp/index.htm"
+  }, 
+  {
+    "accessibilityInformation": "<p>This is a packed dirt trail. It is not ADA compliant.</p>", 
+    "activities": [
+      {
+        "id": "BFF8C027-7C8F-480B-A5F8-CD8CE490BFBA", 
+        "name": "Hiking"
+      }
+    ], 
+    "activityDescription": "", 
+    "age": "", 
+    "ageDescription": "", 
+    "amenities": null, 
+    "arePetsPermitted": "true", 
+    "arePetsPermittedWithRestrictions": "false", 
+    "credit": "", 
+    "designation": "National Park", 
+    "doFeesApply": "false", 
+    "duration": "15-40 Minutes", 
+    "durationDescription": "", 
+    "feeDescription": "", 
+    "fullName": "Hot Springs National Park", 
+    "geometryPoiId": "", 
+    "id": "E0C952E8-F534-489E-9358-E4A381927A2D", 
+    "images": [
+      {
+        "altText": "Two people hike along a rocky trail.", 
+        "caption": "Hiking around North Mountain", 
+        "credit": "NPS Photo/Mitch Smith", 
+        "crops": [
+          {
+            "aspectRatio": "1.78", 
+            "url": "https://www.nps.gov/common/uploads/cropped_image/primary/C7626F2C-E58C-5EEB-A6777CD1EFBDD02B.jpg"
+          }, 
+          {
+            "aspectRatio": "1.0", 
+            "url": "https://www.nps.gov/common/uploads/cropped_image/secondary/C7626F2C-E58C-5EEB-A6777CD1EFBDD02B.jpg"
+          }
+        ], 
+        "description": "", 
+        "title": "Hiking along a Trail", 
+        "url": "https://www.nps.gov/common/uploads/cropped_image/C7626F2C-E58C-5EEB-A6777CD1EFBDD02B.jpg"
+      }
+    ], 
+    "isReservationRequired": "false", 
+    "latitude": "34.518082361436676", 
+    "location": "Trail head", 
+    "locationDescription": "The Lower Dogwood trail can be reached via the Arlington Trail, the Floral Trail, or the Upper Dogwood Trail.", 
+    "longDescription": "<p>Lower Dogwood Trail climbs North Mountain. Near the top, boulders mark the westernmost tip of the trail. From there, the trail drops downhill.<br /> <br /> Distance (one way): 0.7mi (1.1km)<br /> Elevation: 784 - 953ft (239 - 290m)<br /> Typical grade: 4.6%</p>", 
+    "longitude": "-93.05256387629838", 
+    "name": "Hot Springs", 
+    "parkCode": "hosp", 
+    "petsDescription": "<p>Pets must be kept on a leash. Please clean up after your pet.</p>", 
+    "relatedOrganizations": [], 
+    "relatedParks": [
+      {
+        "designation": "National Park", 
+        "fullName": "Hot Springs National Park", 
+        "name": "Hot Springs", 
+        "parkCode": "hosp", 
+        "states": "AR", 
+        "url": "https://www.nps.gov/hosp/index.htm"
+      }
+    ], 
+    "relevanceScore": "1.0", 
+    "reservationDescription": "", 
+    "season": [
+      "Winter", 
+      "Spring", 
+      "Summer", 
+      "Fall"
+    ], 
+    "seasonDescription": "", 
+    "shortDescription": "Lower Dogwood Trail climbs North Mountain. Near the top, boulders mark the westernmost tip of the trail. From there, the trail drops downhill.", 
+    "states": "AR", 
+    "tags": [], 
+    "timeOfDay": [
+      "Day", 
+      "Dawn", 
+      "Dusk"
+    ], 
+    "timeOfDayDescription": "<p>The trails are open from 5:00am - 10:00pm.</p>", 
+    "title": "Lower Dogwood Trail", 
+    "topics": [
+      {
+        "id": "5BE55D7F-BDB6-4E3D-AC35-2D8EBB974417", 
+        "name": "Trails"
+      }
+    ], 
+    "url": "https://www.nps.gov/thingstodo/lower-dogwood-trail.htm", 
+    "url_1": "https://www.nps.gov/hosp/index.htm"
+  }, 
+  {
+    "accessibilityInformation": "<p>This is a packed dirt trail with a few concrete steps to reach the trail itself. It is not ADA compliant.</p>", 
+    "activities": [
+      {
+        "id": "BFF8C027-7C8F-480B-A5F8-CD8CE490BFBA", 
+        "name": "Hiking"
+      }
+    ], 
+    "activityDescription": "", 
+    "age": "", 
+    "ageDescription": "", 
+    "amenities": null, 
+    "arePetsPermitted": "true", 
+    "arePetsPermittedWithRestrictions": "false", 
+    "credit": "", 
+    "designation": "National Park", 
+    "doFeesApply": "false", 
+    "duration": "5-10 Minutes", 
+    "durationDescription": "", 
+    "feeDescription": "", 
+    "fullName": "Hot Springs National Park", 
+    "geometryPoiId": "", 
+    "id": "382D76DA-DEAC-42F2-8991-DEB4E6127EAE", 
+    "images": [
+      {
+        "altText": "A lush, green lawn lays before a tall, wide, tan hotel building.", 
+        "caption": "Arlington Lawn", 
+        "credit": "NPS Photo/Mitch Smith", 
+        "crops": [
+          {
+            "aspectRatio": "1.78", 
+            "url": "https://www.nps.gov/common/uploads/cropped_image/primary/C71D3ED9-B0BA-779F-6D69FD7892FEB947.jpg"
+          }, 
+          {
+            "aspectRatio": "1.0", 
+            "url": "https://www.nps.gov/common/uploads/cropped_image/secondary/C71D3ED9-B0BA-779F-6D69FD7892FEB947.jpg"
+          }
+        ], 
+        "description": "", 
+        "title": "Arlington Lawn", 
+        "url": "https://www.nps.gov/common/uploads/cropped_image/C71D3ED9-B0BA-779F-6D69FD7892FEB947.jpg"
+      }
+    ], 
+    "isReservationRequired": "false", 
+    "latitude": "34.51746", 
+    "location": "Trail head", 
+    "locationDescription": "", 
+    "longDescription": "<p>Ask for directions to the trailhead from staff at the Arlington Hotel lobby. Arlington Trail will connect with Lower Dogwood Trail.<br /> <br /> Distance (one way): 0.1mi (0.2km)<br /> Elevation: 718 - 731ft (219 - 223m)<br /> Typical grade: 2.5%</p>", 
+    "longitude": "-93.0527", 
+    "name": "Hot Springs", 
+    "parkCode": "hosp", 
+    "petsDescription": "<p>Pets must be on a leash. Please clean up after your pet.</p>", 
+    "relatedOrganizations": [], 
+    "relatedParks": [
+      {
+        "designation": "National Park", 
+        "fullName": "Hot Springs National Park", 
+        "name": "Hot Springs", 
+        "parkCode": "hosp", 
+        "states": "AR", 
+        "url": "https://www.nps.gov/hosp/index.htm"
+      }
+    ], 
+    "relevanceScore": "1.0", 
+    "reservationDescription": "", 
+    "season": [
+      "Winter", 
+      "Spring", 
+      "Summer", 
+      "Fall"
+    ], 
+    "seasonDescription": "", 
+    "shortDescription": "Ask for directions to the trailhead from staff at the Arlington Hotel lobby. Arlington Trail will connect with Lower Dogwood Trail.", 
+    "states": "AR", 
+    "tags": [], 
+    "timeOfDay": [
+      "Day", 
+      "Dawn", 
+      "Dusk"
+    ], 
+    "timeOfDayDescription": "<p>The trails are open from 5:00am - 10:00pm.</p>", 
+    "title": "Arlington Trail", 
+    "topics": [
+      {
+        "id": "5BE55D7F-BDB6-4E3D-AC35-2D8EBB974417", 
+        "name": "Trails"
+      }
+    ], 
+    "url": "https://www.nps.gov/thingstodo/arlington-trail.htm", 
+    "url_1": "https://www.nps.gov/hosp/index.htm"
+  }, 
+  {
+    "accessibilityInformation": "This is a rocky, packed gravel trail. It is not ADA complaint. ", 
+    "activities": [
+      {
+        "id": "BFF8C027-7C8F-480B-A5F8-CD8CE490BFBA", 
+        "name": "Hiking"
+      }
+    ], 
+    "activityDescription": "", 
+    "age": "", 
+    "ageDescription": "", 
+    "amenities": null, 
+    "arePetsPermitted": "true", 
+    "arePetsPermittedWithRestrictions": "false", 
+    "credit": "", 
+    "designation": "National Park", 
+    "doFeesApply": "false", 
+    "duration": "20-40 Minutes", 
+    "durationDescription": "", 
+    "feeDescription": "", 
+    "fullName": "Hot Springs National Park", 
+    "geometryPoiId": "", 
+    "id": "48F9B8F4-013A-4A32-9071-A168D882C50A", 
+    "images": [
+      {
+        "altText": "A packed gravel path leads through a forested hillside.", 
+        "caption": "A view of a trail on Hot Springs Mountain.", 
+        "credit": "NPS Photo/Mitch Smith", 
+        "crops": [
+          {
+            "aspectRatio": "1.78", 
+            "url": "https://www.nps.gov/common/uploads/cropped_image/primary/C6D4AD7F-D65B-AF59-F98F821F566DBF7B.jpg"
+          }, 
+          {
+            "aspectRatio": "1.0", 
+            "url": "https://www.nps.gov/common/uploads/cropped_image/secondary/C6D4AD7F-D65B-AF59-F98F821F566DBF7B.jpg"
+          }
+        ], 
+        "description": "", 
+        "title": "Floral Trail", 
+        "url": "https://www.nps.gov/common/uploads/cropped_image/C6D4AD7F-D65B-AF59-F98F821F566DBF7B.jpg"
+      }
+    ], 
+    "isReservationRequired": "false", 
+    "latitude": "34.5195", 
+    "location": "Trail head", 
+    "locationDescription": "", 
+    "longDescription": "<p>Floral Trail connects Lower Dogwood Trail and Honeysuckle Trail. From either trailhead you will descend into a valley and climb the other side.<br /> <br /> Distance (one way): 0.7mi (1.1km)<br /> Elevation: 690 - 840ft (210 - 256km)<br /> Typical grade: 4.1%</p>", 
+    "longitude": "-93.048", 
+    "name": "Hot Springs", 
+    "parkCode": "hosp", 
+    "petsDescription": "<p>Pets must be kept on a leash. Please clean up after your pet.</p>", 
+    "relatedOrganizations": [], 
+    "relatedParks": [
+      {
+        "designation": "National Park", 
+        "fullName": "Hot Springs National Park", 
+        "name": "Hot Springs", 
+        "parkCode": "hosp", 
+        "states": "AR", 
+        "url": "https://www.nps.gov/hosp/index.htm"
+      }
+    ], 
+    "relevanceScore": "1.0", 
+    "reservationDescription": "", 
+    "season": [
+      "Winter", 
+      "Spring", 
+      "Summer", 
+      "Fall"
+    ], 
+    "seasonDescription": "", 
+    "shortDescription": "Floral Trail connects Lower Dogwood Trail and Honeysuckle Trail. From either trailhead you will descend into a valley and climb the other side.", 
+    "states": "AR", 
+    "tags": [], 
+    "timeOfDay": [
+      "Day", 
+      "Dawn", 
+      "Dusk"
+    ], 
+    "timeOfDayDescription": "<p>The trails are open from 5:00am - 10:00pm.</p>", 
+    "title": "Floral Trail", 
+    "topics": [
+      {
+        "id": "5BE55D7F-BDB6-4E3D-AC35-2D8EBB974417", 
+        "name": "Trails"
+      }
+    ], 
+    "url": "https://www.nps.gov/thingstodo/floral-trail.htm", 
+    "url_1": "https://www.nps.gov/hosp/index.htm"
+  }, 
+  {
+    "accessibilityInformation": "This is a steep, packed dirt trail. It is not ADA compliant.", 
+    "activities": [
+      {
+        "id": "BFF8C027-7C8F-480B-A5F8-CD8CE490BFBA", 
+        "name": "Hiking"
+      }
+    ], 
+    "activityDescription": "", 
+    "age": "", 
+    "ageDescription": "", 
+    "amenities": null, 
+    "arePetsPermitted": "true", 
+    "arePetsPermittedWithRestrictions": "false", 
+    "credit": "", 
+    "designation": "National Park", 
+    "doFeesApply": "false", 
+    "duration": "30-60 Minutes", 
+    "durationDescription": "", 
+    "feeDescription": "", 
+    "fullName": "Hot Springs National Park", 
+    "geometryPoiId": "", 
+    "id": "8039629A-DD5A-4055-8B5A-5CA4CD26682F", 
+    "images": [
+      {
+        "altText": "A stone pathway crossed a flowing river with tall trees in the background.", 
+        "caption": "Gulpha Gorge trail crosses Gulpha Creek before heading up the mountain.", 
+        "credit": "NPS Photo/Mitch Smith", 
+        "crops": [
+          {
+            "aspectRatio": "1.78", 
+            "url": "https://www.nps.gov/common/uploads/cropped_image/primary/C392E04A-0D62-3E34-92A2573934E6CEA2.jpg"
+          }, 
+          {
+            "aspectRatio": "1.0", 
+            "url": "https://www.nps.gov/common/uploads/cropped_image/secondary/C392E04A-0D62-3E34-92A2573934E6CEA2.jpg"
+          }
+        ], 
+        "description": "", 
+        "title": "Gulpha Trail", 
+        "url": "https://www.nps.gov/common/uploads/cropped_image/C392E04A-0D62-3E34-92A2573934E6CEA2.jpg"
+      }
+    ], 
+    "isReservationRequired": "false", 
+    "latitude": "34.52363", 
+    "location": "Trail head", 
+    "locationDescription": "This is the trail head location from the top of North Mountain, near the shelter. There is another entrance at the Gulpha Gorge campground across the creek.", 
+    "longDescription": "<p>Gulpha Gorge Trail connects the Gulpha Gorge Campground to many of the park's trails. The trail going west from the campground is steep.<br /> <br /> Distance (one way): 0.6mi (1.0km)<br /> Elevation: 530 - 968ft (162 - 295m)<br /> Typical grade: 13.8%</p>", 
+    "longitude": "-93.0415", 
+    "name": "Hot Springs", 
+    "parkCode": "hosp", 
+    "petsDescription": "Pets must be kept on a leash. Please clean up after your pet.", 
+    "relatedOrganizations": [], 
+    "relatedParks": [
+      {
+        "designation": "National Park", 
+        "fullName": "Hot Springs National Park", 
+        "name": "Hot Springs", 
+        "parkCode": "hosp", 
+        "states": "AR", 
+        "url": "https://www.nps.gov/hosp/index.htm"
+      }
+    ], 
+    "relevanceScore": "1.0", 
+    "reservationDescription": "", 
+    "season": [
+      "Winter", 
+      "Spring", 
+      "Summer", 
+      "Fall"
+    ], 
+    "seasonDescription": "", 
+    "shortDescription": "Gulpha Gorge Trail connects the Gulpha Gorge Campground to many of the park's trails. The trail going west from the campground is steep.", 
+    "states": "AR", 
+    "tags": [], 
+    "timeOfDay": [
+      "Day", 
+      "Dawn", 
+      "Dusk"
+    ], 
+    "timeOfDayDescription": "<p>The trails are open from 5:00am - 10:00pm.</p>", 
+    "title": "Gulpha Gorge Trail", 
+    "topics": [
+      {
+        "id": "5BE55D7F-BDB6-4E3D-AC35-2D8EBB974417", 
+        "name": "Trails"
+      }
+    ], 
+    "url": "https://www.nps.gov/thingstodo/gulpha-gorge-trail.htm", 
+    "url_1": "https://www.nps.gov/hosp/index.htm"
+  }, 
+  {
+    "accessibilityInformation": "This is a rocky, packed gravel and packed dirt trail. It is not ADA compliant.", 
+    "activities": [
+      {
+        "id": "BFF8C027-7C8F-480B-A5F8-CD8CE490BFBA", 
+        "name": "Hiking"
+      }
+    ], 
+    "activityDescription": "", 
+    "age": "", 
+    "ageDescription": "", 
+    "amenities": null, 
+    "arePetsPermitted": "true", 
+    "arePetsPermittedWithRestrictions": "false", 
+    "credit": "", 
+    "designation": "National Park", 
+    "doFeesApply": "false", 
+    "duration": "30-75 Minutes", 
+    "durationDescription": "", 
+    "feeDescription": "", 
+    "fullName": "Hot Springs National Park", 
+    "geometryPoiId": "", 
+    "id": "EDF8C7CB-B15A-4985-86DC-309A32A4402F", 
+    "images": [
+      {
+        "altText": "A black metal rail surrounds an outcropping overlooking rolling, forested hills.", 
+        "caption": "The Goat Rock viewpoint", 
+        "credit": "NPS Photo/Mitch Smith", 
+        "crops": [
+          {
+            "aspectRatio": "1.78", 
+            "url": "https://www.nps.gov/common/uploads/cropped_image/primary/C27BDE37-0DE4-F1DA-42DB8A5E67A1816F.jpg"
+          }, 
+          {
+            "aspectRatio": "1.0", 
+            "url": "https://www.nps.gov/common/uploads/cropped_image/secondary/C27BDE37-0DE4-F1DA-42DB8A5E67A1816F.jpg"
+          }
+        ], 
+        "description": "", 
+        "title": "Goat Rock Viewpoint", 
+        "url": "https://www.nps.gov/common/uploads/cropped_image/C27BDE37-0DE4-F1DA-42DB8A5E67A1816F.jpg"
+      }
+    ], 
+    "isReservationRequired": "false", 
+    "latitude": "34.52708", 
+    "location": "Trail head", 
+    "locationDescription": "", 
+    "longDescription": "<p>The Goat Rock trail offers stunning views of the Ouachita Mountains and the recharge zone for the thermal springs. Limited parking is available at the overlook on North Mountain. The trailhead starts south of the parking area.<br /> <br /> Distance (one way): 1.1mi (1.8km)<br /> Elevation: 886 - 1067ft (270 - 325m)<br /> Typical grade: 3.2%</p>", 
+    "longitude": "-93.0405", 
+    "name": "Hot Springs", 
+    "parkCode": "hosp", 
+    "petsDescription": "<p>Pets must be kept on a leash. Please clean up after your pet.</p>", 
+    "relatedOrganizations": [], 
+    "relatedParks": [
+      {
+        "designation": "National Park", 
+        "fullName": "Hot Springs National Park", 
+        "name": "Hot Springs", 
+        "parkCode": "hosp", 
+        "states": "AR", 
+        "url": "https://www.nps.gov/hosp/index.htm"
+      }
+    ], 
+    "relevanceScore": "1.0", 
+    "reservationDescription": "", 
+    "season": [
+      "Winter", 
+      "Spring", 
+      "Summer", 
+      "Fall"
+    ], 
+    "seasonDescription": "", 
+    "shortDescription": "The Goat Rock trail offers stunning views of the Ouachita Mountains and the recharge zone for the thermal springs. Limited parking is available at the overlook on North Mountain. The trailhead starts south of the parking area.", 
+    "states": "AR", 
+    "tags": [], 
+    "timeOfDay": [
+      "Day", 
+      "Dawn", 
+      "Dusk"
+    ], 
+    "timeOfDayDescription": "<p>The trails are open from 5:00am - 10:00pm.</p>", 
+    "title": "Goat Rock Trail", 
+    "topics": [
+      {
+        "id": "F0F97E32-2F29-41B4-AF98-9FBE8DAB36B1", 
+        "name": "Geology"
+      }, 
+      {
+        "id": "9C9FCBB6-360B-4743-8155-6F9341CBE01B", 
+        "name": "Scenic Views"
+      }, 
+      {
+        "id": "5BE55D7F-BDB6-4E3D-AC35-2D8EBB974417", 
+        "name": "Trails"
+      }
+    ], 
+    "url": "https://www.nps.gov/thingstodo/goat-rock-trail.htm", 
+    "url_1": "https://www.nps.gov/hosp/index.htm"
+  }, 
+  {
+    "accessibilityInformation": "The Tufa Terrace is not consdiered to be ADA compliant, as there are stairs at various places throughout the trail. ", 
+    "activities": [
+      {
+        "id": "BFF8C027-7C8F-480B-A5F8-CD8CE490BFBA", 
+        "name": "Hiking"
+      }
+    ], 
+    "activityDescription": "", 
+    "age": "", 
+    "ageDescription": "<p>This is an appropriate hike for children of all ages.</p>", 
+    "amenities": null, 
+    "arePetsPermitted": "true", 
+    "arePetsPermittedWithRestrictions": "false", 
+    "credit": "", 
+    "designation": "National Park", 
+    "doFeesApply": "false", 
+    "duration": "15-30 Minutes", 
+    "durationDescription": "", 
+    "feeDescription": "", 
+    "fullName": "Hot Springs National Park", 
+    "geometryPoiId": "", 
+    "id": "384EA941-CCC6-465A-9DE3-0FB918614E0B", 
+    "images": [
+      {
+        "altText": "A railed, thin pathway leads through bright green trees and brush.", 
+        "caption": "Lower Tufa Terrace Trail", 
+        "credit": "NPS Photo/Mitch Smith", 
+        "crops": [
+          {
+            "aspectRatio": "1.78", 
+            "url": "https://www.nps.gov/common/uploads/cropped_image/primary/98C5A0A7-E205-595D-04500EFFAF2EFE47.jpg"
+          }, 
+          {
+            "aspectRatio": "1.0", 
+            "url": "https://www.nps.gov/common/uploads/cropped_image/secondary/98C5A0A7-E205-595D-04500EFFAF2EFE47.jpg"
+          }
+        ], 
+        "description": "", 
+        "title": "Tufa Terrace Trail", 
+        "url": "https://www.nps.gov/common/uploads/cropped_image/98C5A0A7-E205-595D-04500EFFAF2EFE47.jpg"
+      }
+    ], 
+    "isReservationRequired": "false", 
+    "latitude": "34.5160143", 
+    "location": "Lower Tufa Terrace Trailhead", 
+    "locationDescription": "<p>The Tufa Terrace can be accessed from the Grand Promenade, behind the Bathhouses; it can also be accessed from the Hot Water Cascade.</p>", 
+    "longDescription": "<p>This paved trail can be reached from the Grand Promenade or Arlington Lawn. The lower portion of the Tufa Terrace Trail is near the Hot Water Cascade.<br /> <br /> Distance (one way): 0.3 mi (0.5km)<br /> Elevation: 650ft - 745ft (198 - 227m)<br /> Typical Grade: 6%</p>", 
+    "longitude": "-93.0529275", 
+    "name": "Hot Springs", 
+    "parkCode": "hosp", 
+    "petsDescription": "<p>Pets must be kept on a leash. Please clean up after your pet.</p>", 
+    "relatedOrganizations": [], 
+    "relatedParks": [
+      {
+        "designation": "National Park", 
+        "fullName": "Hot Springs National Park", 
+        "name": "Hot Springs", 
+        "parkCode": "hosp", 
+        "states": "AR", 
+        "url": "https://www.nps.gov/hosp/index.htm"
+      }
+    ], 
+    "relevanceScore": "1.0", 
+    "reservationDescription": "", 
+    "season": [
+      "Winter", 
+      "Spring", 
+      "Summer", 
+      "Fall"
+    ], 
+    "seasonDescription": "", 
+    "shortDescription": "This paved trail can be reached from the Grand Promenade or Arlington Lawn. The lower portion of the Tufa Terrace Trail is near the Hot Water Cascade.", 
+    "states": "AR", 
+    "tags": [], 
+    "timeOfDay": [
+      "Day", 
+      "Dawn", 
+      "Dusk"
+    ], 
+    "timeOfDayDescription": "<p>The park's trails are open from 5:00am - 10:00pm. </p>", 
+    "title": "Tufa Terrace Trail", 
+    "topics": [
+      {
+        "id": "F0F97E32-2F29-41B4-AF98-9FBE8DAB36B1", 
+        "name": "Geology"
+      }, 
+      {
+        "id": "2FC0C556-5B92-4217-AF03-AA395A207D7D", 
+        "name": "Hot Springs"
+      }, 
+      {
+        "id": "9C9FCBB6-360B-4743-8155-6F9341CBE01B", 
+        "name": "Scenic Views"
+      }, 
+      {
+        "id": "5BE55D7F-BDB6-4E3D-AC35-2D8EBB974417", 
+        "name": "Trails"
+      }
+    ], 
+    "url": "https://www.nps.gov/thingstodo/tufa-terrace-trail.htm", 
+    "url_1": "https://www.nps.gov/hosp/index.htm"
+  }, 
+  {
+    "accessibilityInformation": "This is a packed gravel trail. It is not ADA compliant.", 
+    "activities": [
+      {
+        "id": "BFF8C027-7C8F-480B-A5F8-CD8CE490BFBA", 
+        "name": "Hiking"
+      }
+    ], 
+    "activityDescription": "", 
+    "age": "", 
+    "ageDescription": "", 
+    "amenities": null, 
+    "arePetsPermitted": "true", 
+    "arePetsPermittedWithRestrictions": "false", 
+    "credit": "", 
+    "designation": "National Park", 
+    "doFeesApply": "false", 
+    "duration": "10-20 Minutes", 
+    "durationDescription": "", 
+    "feeDescription": "", 
+    "fullName": "Hot Springs National Park", 
+    "geometryPoiId": "", 
+    "id": "97001BF6-4DFD-4B02-95CF-43D145B170C6", 
+    "images": [
+      {
+        "altText": "A young man stands in the middle of a packed gravel trail looking up to the lush green trees.", 
+        "caption": "Looking up on the trail", 
+        "credit": "NPS Photo/Mitch Smith", 
+        "crops": [
+          {
+            "aspectRatio": "1.78", 
+            "url": "https://www.nps.gov/common/uploads/cropped_image/primary/C19261D1-0856-6DCC-E17514744D599116.jpg"
+          }, 
+          {
+            "aspectRatio": "1.0", 
+            "url": "https://www.nps.gov/common/uploads/cropped_image/secondary/C19261D1-0856-6DCC-E17514744D599116.jpg"
+          }
+        ], 
+        "description": "", 
+        "title": "Looking Up", 
+        "url": "https://www.nps.gov/common/uploads/cropped_image/C19261D1-0856-6DCC-E17514744D599116.jpg"
+      }
+    ], 
+    "isReservationRequired": "false", 
+    "latitude": "34.518095", 
+    "location": "Trail head", 
+    "locationDescription": "The trail head can be accessed from Grand Ave., behind the Red Roof Inn; or it can be accessed from the Oertel Trail.", 
+    "longDescription": "<p>Grand Avenue Trail connects Oertel Trail with Grand Avenue. A local motel lies just south of the trailhead.<br /> <br /> Distance (one way): 0.2mi (0.3km)<br /> Elevation: 581 - 631ft (177 - 192m)<br /> Typical grade: 4.7%</p>", 
+    "longitude": "-93.0390501", 
+    "name": "Hot Springs", 
+    "parkCode": "hosp", 
+    "petsDescription": "<p>Pets must be kept on a leash. Please clean up after your pet.</p>", 
+    "relatedOrganizations": [], 
+    "relatedParks": [
+      {
+        "designation": "National Park", 
+        "fullName": "Hot Springs National Park", 
+        "name": "Hot Springs", 
+        "parkCode": "hosp", 
+        "states": "AR", 
+        "url": "https://www.nps.gov/hosp/index.htm"
+      }
+    ], 
+    "relevanceScore": "1.0", 
+    "reservationDescription": "", 
+    "season": [
+      "Winter", 
+      "Spring", 
+      "Summer", 
+      "Fall"
+    ], 
+    "seasonDescription": "", 
+    "shortDescription": "Grand Avenue Trail connects Oertel Trail with Grand Avenue. A local motel lies just south of the trailhead.", 
+    "states": "AR", 
+    "tags": [], 
+    "timeOfDay": [
+      "Day", 
+      "Dawn", 
+      "Dusk"
+    ], 
+    "timeOfDayDescription": "<p>The trails are open from 5:00am - 10:00pm.</p>", 
+    "title": "Grand Avenue Trail", 
+    "topics": [
+      {
+        "id": "5BE55D7F-BDB6-4E3D-AC35-2D8EBB974417", 
+        "name": "Trails"
+      }
+    ], 
+    "url": "https://www.nps.gov/thingstodo/grand-avenue-trail.htm", 
+    "url_1": "https://www.nps.gov/hosp/index.htm"
+  }, 
+  {
+    "accessibilityInformation": "This is a packed gravel, steep trail. It is not ADA compliant.", 
+    "activities": [
+      {
+        "id": "BFF8C027-7C8F-480B-A5F8-CD8CE490BFBA", 
+        "name": "Hiking"
+      }
+    ], 
+    "activityDescription": "", 
+    "age": "", 
+    "ageDescription": "", 
+    "amenities": null, 
+    "arePetsPermitted": "true", 
+    "arePetsPermittedWithRestrictions": "false", 
+    "credit": "", 
+    "designation": "National Park", 
+    "doFeesApply": "false", 
+    "duration": "10-25 Minutes", 
+    "durationDescription": "", 
+    "feeDescription": "", 
+    "fullName": "Hot Springs National Park", 
+    "geometryPoiId": "", 
+    "id": "AC09DB99-C0E7-4B8A-8BC6-E7B03296F38D", 
+    "images": [
+      {
+        "altText": "A gravel path leads through an a hillside forest.", 
+        "caption": "A view from Hot Springs Mountain.", 
+        "credit": "NPS Photo/Mitch Smith", 
+        "crops": [
+          {
+            "aspectRatio": "1.78", 
+            "url": "https://www.nps.gov/common/uploads/cropped_image/primary/C01AE074-A986-498A-533142CD10031855.jpg"
+          }, 
+          {
+            "aspectRatio": "1.0", 
+            "url": "https://www.nps.gov/common/uploads/cropped_image/secondary/C01AE074-A986-498A-533142CD10031855.jpg"
+          }
+        ], 
+        "description": "", 
+        "title": "Fountain Trail", 
+        "url": "https://www.nps.gov/common/uploads/cropped_image/C01AE074-A986-498A-533142CD10031855.jpg"
+      }
+    ], 
+    "isReservationRequired": "false", 
+    "latitude": "34.51805", 
+    "location": "Trail head", 
+    "locationDescription": "", 
+    "longDescription": "<p>This short trail begins on Fountain Street below the entrance to Hot Springs Mountain Drive. Use it to reach Honeysuckle Trail by crossing the road.<br /> <br /> Distance (one way): 0.2mi (0.3km)<br /> Elevation: 657 - 760ft (200 - 232km)<br /> Typical grade: 9.8%</p>", 
+    "longitude": "-93.0501", 
+    "name": "Hot Springs", 
+    "parkCode": "hosp", 
+    "petsDescription": "Pets must be kept on a leash. Please clean up after your pet.", 
+    "relatedOrganizations": [], 
+    "relatedParks": [
+      {
+        "designation": "National Park", 
+        "fullName": "Hot Springs National Park", 
+        "name": "Hot Springs", 
+        "parkCode": "hosp", 
+        "states": "AR", 
+        "url": "https://www.nps.gov/hosp/index.htm"
+      }
+    ], 
+    "relevanceScore": "1.0", 
+    "reservationDescription": "", 
+    "season": [
+      "Winter", 
+      "Spring", 
+      "Summer", 
+      "Fall"
+    ], 
+    "seasonDescription": "", 
+    "shortDescription": "This short trail begins on Fountain Street below the entrance to Hot Springs Mountain Drive. Use it to reach Honeysuckle Trail by crossing the road.", 
+    "states": "AR", 
+    "tags": [], 
+    "timeOfDay": [
+      "Day", 
+      "Dawn", 
+      "Dusk"
+    ], 
+    "timeOfDayDescription": "The trails are open from 5:00am - 10:00pm.", 
+    "title": "Fountain Trail", 
+    "topics": [
+      {
+        "id": "5BE55D7F-BDB6-4E3D-AC35-2D8EBB974417", 
+        "name": "Trails"
+      }
+    ], 
+    "url": "https://www.nps.gov/thingstodo/fountain-trail.htm", 
+    "url_1": "https://www.nps.gov/hosp/index.htm"
+  }, 
+  {
+    "accessibilityInformation": "This trail is not ADA compliant.", 
+    "activities": [
+      {
+        "id": "BFF8C027-7C8F-480B-A5F8-CD8CE490BFBA", 
+        "name": "Hiking"
+      }
+    ], 
+    "activityDescription": "", 
+    "age": "", 
+    "ageDescription": "", 
+    "amenities": null, 
+    "arePetsPermitted": "true", 
+    "arePetsPermittedWithRestrictions": "false", 
+    "credit": "", 
+    "designation": "National Park", 
+    "doFeesApply": "false", 
+    "duration": "10-25 Minutes", 
+    "durationDescription": "", 
+    "feeDescription": "", 
+    "fullName": "Hot Springs National Park", 
+    "geometryPoiId": "", 
+    "id": "C15CBAD7-8111-4899-9494-15FE9BCDF9E4", 
+    "images": [
+      {
+        "altText": "A shaded, highly vegetated piece of the forest with knobby, thin trees.", 
+        "caption": "A glimpse of the forests in Hot Springs.", 
+        "credit": "NPS Photo/Mitch Smith", 
+        "crops": [
+          {
+            "aspectRatio": "1.78", 
+            "url": "https://www.nps.gov/common/uploads/cropped_image/primary/BD7A4294-DA82-0E6A-192CC1406A650EE7.jpg"
+          }, 
+          {
+            "aspectRatio": "1.0", 
+            "url": "https://www.nps.gov/common/uploads/cropped_image/secondary/BD7A4294-DA82-0E6A-192CC1406A650EE7.jpg"
+          }
+        ], 
+        "description": "", 
+        "title": "Reserve Trail", 
+        "url": "https://www.nps.gov/common/uploads/cropped_image/BD7A4294-DA82-0E6A-192CC1406A650EE7.jpg"
+      }
+    ], 
+    "isReservationRequired": "false", 
+    "latitude": "34.51316", 
+    "location": "Trail head", 
+    "locationDescription": "Trail head location from Reserve St.", 
+    "longDescription": "<p>Reserve Trail connects Oertel Trail with Spring Street and Reserve Street at a \"Y\" intersection.<br /> <br /> Distance (one way): 0.3mi (0.5km)<br /> Elevation: 622 - 713ft (190 - 217m)<br /> Typical grade: 5.7%</p>", 
+    "longitude": "-93.0466", 
+    "name": "Hot Springs", 
+    "parkCode": "hosp", 
+    "petsDescription": "Pets must be kept on a leash. Please clean up after your pet. ", 
+    "relatedOrganizations": [], 
+    "relatedParks": [
+      {
+        "designation": "National Park", 
+        "fullName": "Hot Springs National Park", 
+        "name": "Hot Springs", 
+        "parkCode": "hosp", 
+        "states": "AR", 
+        "url": "https://www.nps.gov/hosp/index.htm"
+      }
+    ], 
+    "relevanceScore": "1.0", 
+    "reservationDescription": "", 
+    "season": [
+      "Winter", 
+      "Spring", 
+      "Summer", 
+      "Fall"
+    ], 
+    "seasonDescription": "", 
+    "shortDescription": "Reserve Trail connects Oertel Trail with Spring Street and Reserve Street at a \"Y\" intersection.", 
+    "states": "AR", 
+    "tags": [], 
+    "timeOfDay": [
+      "Day", 
+      "Dawn", 
+      "Dusk"
+    ], 
+    "timeOfDayDescription": "The trails are open from 5:00am - 10:00pm.", 
+    "title": "Reserve Trail", 
+    "topics": [
+      {
+        "id": "5BE55D7F-BDB6-4E3D-AC35-2D8EBB974417", 
+        "name": "Trails"
+      }
+    ], 
+    "url": "https://www.nps.gov/thingstodo/reserve-trail.htm", 
+    "url_1": "https://www.nps.gov/hosp/index.htm"
+  }, 
+  {
+    "accessibilityInformation": "This is not an ADA compliant trail.", 
+    "activities": [
+      {
+        "id": "BFF8C027-7C8F-480B-A5F8-CD8CE490BFBA", 
+        "name": "Hiking"
+      }
+    ], 
+    "activityDescription": "", 
+    "age": "", 
+    "ageDescription": "", 
+    "amenities": null, 
+    "arePetsPermitted": "true", 
+    "arePetsPermittedWithRestrictions": "false", 
+    "credit": "", 
+    "designation": "National Park", 
+    "doFeesApply": "false", 
+    "duration": "45-75 Minutes", 
+    "durationDescription": "", 
+    "feeDescription": "", 
+    "fullName": "Hot Springs National Park", 
+    "geometryPoiId": "", 
+    "id": "D0090BBA-7C0B-44CB-AD0C-D1FA97EC647D", 
+    "images": [
+      {
+        "altText": "A white pagoda with a red roof sits on the edge of a hillside.", 
+        "caption": "Hot Springs Mountain pagoda", 
+        "credit": "NPS Photo/Mitch Smith", 
+        "crops": [
+          {
+            "aspectRatio": "1.78", 
+            "url": "https://www.nps.gov/common/uploads/cropped_image/primary/BDAADDE9-AEAA-5E74-396708EBC5EB60B0.jpg"
+          }, 
+          {
+            "aspectRatio": "1.0", 
+            "url": "https://www.nps.gov/common/uploads/cropped_image/secondary/BDAADDE9-AEAA-5E74-396708EBC5EB60B0.jpg"
+          }
+        ], 
+        "description": "", 
+        "title": "Pagoda on Hot Springs Mountain", 
+        "url": "https://www.nps.gov/common/uploads/cropped_image/BDAADDE9-AEAA-5E74-396708EBC5EB60B0.jpg"
+      }
+    ], 
+    "isReservationRequired": "false", 
+    "latitude": "34.516", 
+    "location": "Trail head", 
+    "locationDescription": "", 
+    "longDescription": "<p>Hot Springs Mountain Trail is an easy stroll around the top of the mountain with several scenic overlooks.<br /> <br /> Distance (one way): 1.7mi (2.7km)<br /> Elevation: 952 - 994ft (290 - 303m)<br /> Typical grade: 0.5%</p>", 
+    "longitude": "-93.0479", 
+    "name": "Hot Springs", 
+    "parkCode": "hosp", 
+    "petsDescription": "Pets must be kept on a leash. Please clean up after your pet.", 
+    "relatedOrganizations": [], 
+    "relatedParks": [
+      {
+        "designation": "National Park", 
+        "fullName": "Hot Springs National Park", 
+        "name": "Hot Springs", 
+        "parkCode": "hosp", 
+        "states": "AR", 
+        "url": "https://www.nps.gov/hosp/index.htm"
+      }
+    ], 
+    "relevanceScore": "1.0", 
+    "reservationDescription": "", 
+    "season": [
+      "Winter", 
+      "Spring", 
+      "Summer", 
+      "Fall"
+    ], 
+    "seasonDescription": "", 
+    "shortDescription": "Hot Springs Mountain Trail is an easy stroll around the top of the mountain with several scenic overlooks.", 
+    "states": "AR", 
+    "tags": [], 
+    "timeOfDay": [
+      "Day", 
+      "Dawn", 
+      "Dusk"
+    ], 
+    "timeOfDayDescription": "The trails are open from 5:00am - 10:00pm.", 
+    "title": "Hot Springs Mountain Trail", 
+    "topics": [
+      {
+        "id": "5BE55D7F-BDB6-4E3D-AC35-2D8EBB974417", 
+        "name": "Trails"
+      }
+    ], 
+    "url": "https://www.nps.gov/thingstodo/hot-springs-mountain-trail.htm", 
+    "url_1": "https://www.nps.gov/hosp/index.htm"
+  }, 
+  {
+    "accessibilityInformation": "The Oertel Trail is a steep, bumpy gravel trail and is not ADA accessible.", 
+    "activities": [
+      {
+        "id": "BFF8C027-7C8F-480B-A5F8-CD8CE490BFBA", 
+        "name": "Hiking"
+      }
+    ], 
+    "activityDescription": "", 
+    "age": "", 
+    "ageDescription": "The Oertel is open to all ages;", 
+    "amenities": null, 
+    "arePetsPermitted": "true", 
+    "arePetsPermittedWithRestrictions": "false", 
+    "credit": "", 
+    "designation": "National Park", 
+    "doFeesApply": "false", 
+    "duration": "30-60 Minutes", 
+    "durationDescription": "", 
+    "feeDescription": "", 
+    "fullName": "Hot Springs National Park", 
+    "geometryPoiId": "", 
+    "id": "37D51840-8B9B-4ED1-9EDB-6577B8F6F372", 
+    "images": [
+      {
+        "altText": "Gravel paths converge on the grass.", 
+        "caption": "The path to the Oertel Trail", 
+        "credit": "NPS Photo/Mitch Smith", 
+        "crops": [
+          {
+            "aspectRatio": "1.78", 
+            "url": "https://www.nps.gov/common/uploads/cropped_image/primary/CC4B1ADA-E14E-A2EB-7965B9CD87AE9637.jpg"
+          }, 
+          {
+            "aspectRatio": "1.0", 
+            "url": "https://www.nps.gov/common/uploads/cropped_image/secondary/CC4B1ADA-E14E-A2EB-7965B9CD87AE9637.jpg"
+          }
+        ], 
+        "description": "", 
+        "title": "Oertel Trail", 
+        "url": "https://www.nps.gov/common/uploads/cropped_image/CC4B1ADA-E14E-A2EB-7965B9CD87AE9637.jpg"
+      }
+    ], 
+    "isReservationRequired": "false", 
+    "latitude": "34.5135503", 
+    "location": "Trailhead", 
+    "locationDescription": "<p>From downtown, ascend the Stephen's Balustrade (grand staircase) behind the Fordyce Visitor Center to the Grand Promenade and climb the next two sets of steps until you reach the gravel road. Take the road right until you reach an iron gate; the trailhead begins here.</p>", 
+    "longDescription": "<p>The Oertel Trail is formerly known as the Dead Chief Trail.<br /> From downtown, ascend the Stephen's Balustrade (grand staircase) behind the Fordyce Visitor Center to the Grand Promenade and climb the next two sets of steps until you reach the gravel road. Take the road right until you reach an iron gate; the trailhead begins here. Oertel Trail ranges from moderate to very steep grade.<br /> <br /> Distance (one way): 1.4mi (2.3km)<br /> Elevation: 670 - 863ft. (204 - 263m)<br /> Typical grade: 2.6%</p>", 
+    "longitude": "-93.0527284", 
+    "name": "Hot Springs", 
+    "parkCode": "hosp", 
+    "petsDescription": "Pets must be kept on a leash. Please clean up after your pet. ", 
+    "relatedOrganizations": [], 
+    "relatedParks": [
+      {
+        "designation": "National Park", 
+        "fullName": "Hot Springs National Park", 
+        "name": "Hot Springs", 
+        "parkCode": "hosp", 
+        "states": "AR", 
+        "url": "https://www.nps.gov/hosp/index.htm"
+      }
+    ], 
+    "relevanceScore": "1.0", 
+    "reservationDescription": "", 
+    "season": [
+      "Winter", 
+      "Spring", 
+      "Summer", 
+      "Fall"
+    ], 
+    "seasonDescription": "", 
+    "shortDescription": "From downtown, ascend the Stephen's Balustrade (grand staircase) behind the Fordyce Visitor Center to the Grand Promenade and climb the next two sets of steps until you reach the gravel road. Take the road right until you reach an iron gate; the trailhead begins here. Oertel Trail ranges from moderate to very steep grade.", 
+    "states": "AR", 
+    "tags": [], 
+    "timeOfDay": [
+      "Day"
+    ], 
+    "timeOfDayDescription": "", 
+    "title": "Oertel Trail", 
+    "topics": [
+      {
+        "id": "9C9FCBB6-360B-4743-8155-6F9341CBE01B", 
+        "name": "Scenic Views"
+      }
+    ], 
+    "url": "https://www.nps.gov/thingstodo/oertel-trail.htm", 
+    "url_1": "https://www.nps.gov/hosp/index.htm"
+  }, 
+  {
+    "accessibilityInformation": "The beginning of Peak Trail is paved then turns to gravel. It is a moderate trail: 0.6 mi (1.0 km), 644-1044 ft (196-318 m) elevation, and typical grade of 12.6%.", 
+    "activities": [
+      {
+        "id": "BFF8C027-7C8F-480B-A5F8-CD8CE490BFBA", 
+        "name": "Hiking"
+      }
+    ], 
+    "activityDescription": "", 
+    "age": "", 
+    "ageDescription": "All ages, but the trail is at a moderate grade (12.6%) and can be challenging for those are unaccustomed to steeper inclines.", 
+    "amenities": null, 
+    "arePetsPermitted": "true", 
+    "arePetsPermittedWithRestrictions": "false", 
+    "credit": "", 
+    "designation": "National Park", 
+    "doFeesApply": "false", 
+    "duration": "40 Minutes", 
+    "durationDescription": "The length of time is largely dependent upon your hiking speed. On average, the roundtrip takes about 40 minutes without any stops. However, it can take longer depending on how often you stop, or if you choose to hop on another trail while at the top of the mountain. ", 
+    "feeDescription": "The Mountain Tower has a fee if you would like to take an elevator up to the observation deck.", 
+    "fullName": "Hot Springs National Park", 
+    "geometryPoiId": "", 
+    "id": "85C59C68-AF8A-47CB-A3B4-42246B7C33C0", 
+    "images": [
+      {
+        "altText": "Dense wooded area with a tall mountain observation tower at the peak of the mountain.", 
+        "caption": "Peak Trail to Mountain Tower", 
+        "credit": "NPS Photo/Mitch Smith", 
+        "crops": [
+          {
+            "aspectRatio": "1.78", 
+            "url": "https://www.nps.gov/common/uploads/cropped_image/primary/3BB698DE-092E-FCD7-16AC949C378B4E64.jpg"
+          }, 
+          {
+            "aspectRatio": "1.0", 
+            "url": "https://www.nps.gov/common/uploads/cropped_image/secondary/3BB698DE-092E-FCD7-16AC949C378B4E64.jpg"
+          }
+        ], 
+        "description": "", 
+        "title": "Peak Trail to Mountain Tower", 
+        "url": "https://www.nps.gov/common/uploads/cropped_image/3BB698DE-092E-FCD7-16AC949C378B4E64.jpg"
+      }
+    ], 
+    "isReservationRequired": "false", 
+    "latitude": "34.5146528", 
+    "location": "Peak Trail", 
+    "locationDescription": "<p>The trailhead is located near the center of the Grand Promenade. From the Fordyce Bathhouse, follow the stairs up behind the Shell Fountain, follow the Grand Promenade to the left, and you'll see the trailhead on the right-hand side.</p>", 
+    "longDescription": "<p>The Peak Trail leads directly to the Hot Springs Mountain Tower and the top of Hot Springs Mountain. Visitors can choose to explore the Mountain Tower, take in views from the overlooks, or enjoy a picnic from the top of Hot Springs Mountain. The Peak Trail is a great connector to a lot of the other hiking trails around Hot Springs Mountain for those looking to explore a bit further. <br /> <br /> The trailhead is located near the center of the Grand Promenade. From the Fordyce Bathhouse, follow the stairs up behind the Shell Fountain, follow the Grand Promenade to the left, and you'll see the trailhead on the right-hand side. The trail is 0.6 mi (1.0 km) long with an elevation gain of roughly 400 feet (644 - 1044 ft/196-318 m). It has a 12.6% grade and is initially paved before turning to gravel.<br /> <br /> See the <a href=\"https://www.nps.gov/hosp/planyourvisit/images/Hot-Springs-and-North-Mountain-Trails-Map-Web-Resized_1.jpg\">Hot Springs and North Mountain trail map</a> for more information. </p>", 
+    "longitude": "-93.05275", 
+    "name": "Hot Springs", 
+    "parkCode": "hosp", 
+    "petsDescription": "Dogs must be kept on a leash while in Hot Springs National Park. Please pick up after your pet. Dog bags are available on Arlington Lawn.", 
+    "relatedOrganizations": [], 
+    "relatedParks": [
+      {
+        "designation": "National Park", 
+        "fullName": "Hot Springs National Park", 
+        "name": "Hot Springs", 
+        "parkCode": "hosp", 
+        "states": "AR", 
+        "url": "https://www.nps.gov/hosp/index.htm"
+      }
+    ], 
+    "relevanceScore": "1.0", 
+    "reservationDescription": "", 
+    "season": [
+      "Winter", 
+      "Spring", 
+      "Summer", 
+      "Fall"
+    ], 
+    "seasonDescription": "The Peak Trail is accessible and enjoyable all year long. ", 
+    "shortDescription": "Peak Trail leads to the Hot Springs Mountain Tower. The Trail is 0.6 mi (1.0 km) long with an elevation gain of 644 - 1044 ft (196-318 m). It has a 12.6% grade. The trailhead is located near the center of the Grand Promenade. Peak Trail is paved then turns to gravel and connects to many other hiking trails around Hot Springs Mountain.", 
+    "states": "AR", 
+    "tags": [
+      "hiking", 
+      "Hot Springs National Park", 
+      "hot springs mountain tower"
+    ], 
+    "timeOfDay": [
+      "Day"
+    ], 
+    "timeOfDayDescription": "The park's trails are closed from 10pm - 5am every day. ", 
+    "title": "Peak Trail", 
+    "topics": [
+      {
+        "id": "101F4D51-F99D-45A6-BBB6-CD481E5FACED", 
+        "name": "Mountains"
+      }, 
+      {
+        "id": "5BE55D7F-BDB6-4E3D-AC35-2D8EBB974417", 
+        "name": "Trails"
+      }
+    ], 
+    "url": "https://www.nps.gov/thingstodo/hike-the-peak-trail-to-the-hot-springs-mountain-tower.htm", 
+    "url_1": "https://www.nps.gov/hosp/index.htm"
+  }, 
+  {
+    "accessibilityInformation": "The Grand Promenade is an 8 foot wide paved, brick pathway with a grade of 3.7%.", 
+    "activities": [
+      {
+        "id": "BFF8C027-7C8F-480B-A5F8-CD8CE490BFBA", 
+        "name": "Hiking"
+      }
+    ], 
+    "activityDescription": "", 
+    "age": "", 
+    "ageDescription": "All ages are welcome on the Grand Promenade.", 
+    "amenities": null, 
+    "arePetsPermitted": "true", 
+    "arePetsPermittedWithRestrictions": "false", 
+    "credit": "", 
+    "designation": "National Park", 
+    "doFeesApply": "false", 
+    "duration": "30-60 Minutes", 
+    "durationDescription": "", 
+    "feeDescription": "", 
+    "fullName": "Hot Springs National Park", 
+    "geometryPoiId": "", 
+    "id": "F96E5811-1F5B-4BCB-AC56-3B342F800863", 
+    "images": [
+      {
+        "altText": "A man walks with his dog down a red brick path surrounded by bright green trees.", 
+        "caption": "The Grand Promenade", 
+        "credit": "NPS Photo/Mitch Smith", 
+        "crops": [
+          {
+            "aspectRatio": "1.78", 
+            "url": "https://www.nps.gov/common/uploads/cropped_image/primary/CB779C4E-F61A-3CDB-A25F4A1D3522EFE1.jpg"
+          }, 
+          {
+            "aspectRatio": "1.0", 
+            "url": "https://www.nps.gov/common/uploads/cropped_image/secondary/CB779C4E-F61A-3CDB-A25F4A1D3522EFE1.jpg"
+          }
+        ], 
+        "description": "", 
+        "title": "The Grand Promenade Afternoon Walk", 
+        "url": "https://www.nps.gov/common/uploads/cropped_image/CB779C4E-F61A-3CDB-A25F4A1D3522EFE1.jpg"
+      }
+    ], 
+    "isReservationRequired": "false", 
+    "latitude": "34.51176510349741", 
+    "location": "South Entrance", 
+    "locationDescription": "The Grand Promenade has three entrances. One at the southern end of Bathhouse Row, near 101 Reserve St.; One at the northern end of Bathhouse Row, along Fountain Street; and another in-between the Fordyce and Maurice Bathhouses near 369 Central Ave. ", 
+    "longDescription": "<p>This National Recreation Trail is the entry point for many of the Hot Springs and North Mountain trails from downtown. Oertel, Peak, and Tufa Terrace trails all branch off from the Grand Promenade and lead to other trails. The Grand Promenade has four entry points: Reserve Street (stairs), Fountain Street (ramp), Stephen’s Balustrade (grand staircase), and an access ramp behind the Fordyce Bathhouse.<br /> <br /> Distance (one way): 0.5 mi (0.8km)<br /> Elevation: 619 - 717 ft. (188 - 218m)<br /> Typical grade: 3.7%</p>", 
+    "longitude": "-93.0530910330658", 
+    "name": "Hot Springs", 
+    "parkCode": "hosp", 
+    "petsDescription": "Pets must be kept on a leash while in the park. Please clean up after your pet. ", 
+    "relatedOrganizations": [], 
+    "relatedParks": [
+      {
+        "designation": "National Park", 
+        "fullName": "Hot Springs National Park", 
+        "name": "Hot Springs", 
+        "parkCode": "hosp", 
+        "states": "AR", 
+        "url": "https://www.nps.gov/hosp/index.htm"
+      }
+    ], 
+    "relevanceScore": "1.0", 
+    "reservationDescription": "", 
+    "season": [
+      "Winter", 
+      "Spring", 
+      "Summer", 
+      "Fall"
+    ], 
+    "seasonDescription": "", 
+    "shortDescription": "This National Recreation Trail is the entry point for many of the Hot Springs and North Mountain trails from downtown.", 
+    "states": "AR", 
+    "tags": [
+      "Grand Promenade"
+    ], 
+    "timeOfDay": [
+      "Day", 
+      "Dawn", 
+      "Dusk"
+    ], 
+    "timeOfDayDescription": "The trails are open from 5:00am - 10:00pm CST.", 
+    "title": "Grand Promenade National Recreation Trail", 
+    "topics": [
+      {
+        "id": "9C9FCBB6-360B-4743-8155-6F9341CBE01B", 
+        "name": "Scenic Views"
+      }
+    ], 
+    "url": "https://www.nps.gov/thingstodo/grand-promenade-national-recreation-trail.htm", 
+    "url_1": "https://www.nps.gov/hosp/index.htm"
+  }, 
+  {
+    "accessibilityInformation": "With the right equipment, such as adaptive bicycles, the Pullman Trail and paved roads remain accessible for cycling. The paved roads are wide, but maintain a successive incline all the way to the top for at least a mile. Always use caution when cycling near traffic. ", 
+    "activities": [
+      {
+        "id": "7CE6E935-F839-4FEC-A63E-052B1DEF39D2", 
+        "name": "Biking"
+      }
+    ], 
+    "activityDescription": "", 
+    "age": "12", 
+    "ageDescription": "Biking is open to all ages, but given the difficulty of the terrain on the Pullman Trail and the hgh traffic use of the paved roads around the park, we suggest those only 12 and older, or those who are comfortable under those conditions ride their bikes in the park.", 
+    "amenities": null, 
+    "arePetsPermitted": "false", 
+    "arePetsPermittedWithRestrictions": "false", 
+    "credit": "", 
+    "designation": "National Park", 
+    "doFeesApply": "false", 
+    "duration": "", 
+    "durationDescription": "", 
+    "feeDescription": "", 
+    "fullName": "Hot Springs National Park", 
+    "geometryPoiId": "", 
+    "id": "909BEE77-8431-471A-80F3-F2A39CF359CC", 
+    "images": [
+      {
+        "altText": "A lone bicycle rider wearing a blue jersey rides up an open mountain road.", 
+        "caption": "Biking in the Park", 
+        "credit": "NPS Photo/Mitch Smith", 
+        "crops": [
+          {
+            "aspectRatio": "1.78", 
+            "url": "https://www.nps.gov/common/uploads/cropped_image/primary/C9A7E3A2-A572-7724-6DB09DC27CA7985A.jpg"
+          }, 
+          {
+            "aspectRatio": "1.0", 
+            "url": "https://www.nps.gov/common/uploads/cropped_image/secondary/C9A7E3A2-A572-7724-6DB09DC27CA7985A.jpg"
+          }
+        ], 
+        "description": "", 
+        "title": "Biking West Mountain", 
+        "url": "https://www.nps.gov/common/uploads/cropped_image/C9A7E3A2-A572-7724-6DB09DC27CA7985A.jpg"
+      }
+    ], 
+    "isReservationRequired": "false", 
+    "latitude": null, 
+    "location": "Paved Roads & the Pullman Trail", 
+    "locationDescription": "Cyclists are allowed and welcome to ride on any of the paved roads in the park. The roads up to North Mountain and West Mountain maintain a progressive incline with moderate traffic, so please use caution and plan accordingly.<br /> <br /> Bicycles are not allowed on the Grand Promenade or on the sidewalk in front of Bathhouse Row. <h2>Bike Trails</h2> <p>The following trails have been authorized for bicycle and e-bike use:</p> <ul> <li><strong>Pullman Trail</strong></li> </ul> <h3>Directions to the trailhead:</h3> <p>From the Visitor Center head north on Central Ave toward the Arlington Hotel. Stay on Central Ave following the curve to the right onto Park Ave. Stay on Park Ave for 1.3 miles. When you will see a Shell Gas Station on your right, turn left onto Pullman Ave. Stay left at the fork to stay on Pullman Ave. The Bike park is at the end of Pullman Ave.</p>", 
+    "longDescription": "<p>Biking through national parks is a great way to see beautiful scenery and discover new places. Cyclists are allowed and welcome to ride on any of the paved roads in the park. The roads up to North Mountain and West Mountain maintain a progressive incline with moderate traffic, so please use caution and plan accordingly.<br /> <br /> Bicycles are not allowed on the Grand Promenade or on the sidewalk in front of Bathhouse Row.</p> <h2>Bike Trails</h2> <p>The following trails have been authorized for bicycle and e-bike use:</p> <ul> <li><strong>Pullman Trail</strong></li> </ul>   <h2>E-Bikes in the Park</h2> <p>E-bikes are allowed in Hot Springs National Park where traditional bicycles are allowed. E-bikes are prohibited where traditional bicycles are prohibited. Except where use of motor vehicles by the public is allowed, using the electric motor to move an e-bike without pedaling is prohibited.</p> <h2>Biking in Hot Springs</h2> <p>The City of Hot Springs provides ample opportunities for bikers of all levels. Visit <a href=\"https://www.hotsprings.org/pages/bike-hot-springs/\">Bike Hot Springs</a> for more detailed information including maps, trail lengths, and other tips.</p>", 
+    "longitude": null, 
+    "name": "Hot Springs", 
+    "parkCode": "hosp", 
+    "petsDescription": "Pets must be kept on a leash; with the high traffic conditions of the roads and the bumpy nature of the Pullman Trail, pets accompanying their owners on bike rides not recommended, although it is allowed.", 
+    "relatedOrganizations": [], 
+    "relatedParks": [
+      {
+        "designation": "National Park", 
+        "fullName": "Hot Springs National Park", 
+        "name": "Hot Springs", 
+        "parkCode": "hosp", 
+        "states": "AR", 
+        "url": "https://www.nps.gov/hosp/index.htm"
+      }
+    ], 
+    "relevanceScore": "1.0", 
+    "reservationDescription": "", 
+    "season": [
+      "Winter", 
+      "Spring"
+    ], 
+    "seasonDescription": "", 
+    "shortDescription": "Biking through national parks is a great way to see beautiful scenery and discover new places. Cyclists are allowed and welcome to ride on any of the paved roads in the park. The roads up to North Mountain and West Mountain maintain a progressive incline with moderate traffic, so please use caution and plan accordingly. *Bicycles are not allowed on the Grand Promenade or on the sidewalk in front of Bathhouse Row.", 
+    "states": "AR", 
+    "tags": [], 
+    "timeOfDay": [
+      "Day"
+    ], 
+    "timeOfDayDescription": "", 
+    "title": "Bicycle Riding", 
+    "topics": [
+      {
+        "id": "9C9FCBB6-360B-4743-8155-6F9341CBE01B", 
+        "name": "Scenic Views"
+      }, 
+      {
+        "id": "5BE55D7F-BDB6-4E3D-AC35-2D8EBB974417", 
+        "name": "Trails"
+      }, 
+      {
+        "id": "FE2C2613-B41E-4531-BC43-03EB6E45CBCF", 
+        "name": "Transportation"
+      }, 
+      {
+        "id": "0BBD4A42-2B3D-4E82-B5C4-1A3874C8682E", 
+        "name": "Roads, Routes and Highways"
+      }
+    ], 
+    "url": "https://www.nps.gov/thingstodo/bicycle-riding.htm", 
+    "url_1": "https://www.nps.gov/hosp/index.htm"
+  }, 
+  {
+    "accessibilityInformation": "Photography locations are available all throughout the park. The most accessible locations, located in downtown Hot Springs are along Bathhouse Row and at Whittington Park. Bathhouse Row has a paved, 6 foot wide side walk that cirlces the Bathhouses, with a maximum grade of 3.7%. Whittington Park has a flat, gravel pathhway that is 1.2 miles long with a 0.6% grade.", 
+    "activities": [
+      {
+        "id": "42FD78B9-2B90-4AA9-BC43-F10E9FEA8B5A", 
+        "name": "Hands-On"
+      }
+    ], 
+    "activityDescription": "Exploring the park through the lens of a camera is a great way to become more intimate with the park. This is a free form expression of art, so explore, wander, and get creative! Be sure to stay on trails and park in assigned spaces. ", 
+    "age": "", 
+    "ageDescription": "Photography is great for anyone, as long as they can hold a camera!", 
+    "amenities": null, 
+    "arePetsPermitted": "true", 
+    "arePetsPermittedWithRestrictions": "false", 
+    "credit": "", 
+    "designation": "National Park", 
+    "doFeesApply": "false", 
+    "duration": "", 
+    "durationDescription": "This activity can take as long, or be as short as you'd like it to be.", 
+    "feeDescription": "", 
+    "fullName": "Hot Springs National Park", 
+    "geometryPoiId": "", 
+    "id": "ECB1A175-AB25-499C-A916-20EF48A4F97B", 
+    "images": [
+      {
+        "altText": "Water flows through a rocky creek bed, surrounded by lush greenery.", 
+        "caption": "Gulpha Creek at the Gulpha Gorge Campground", 
+        "credit": "NPS Photo/ Mitch Smith", 
+        "crops": [
+          {
+            "aspectRatio": "1.78", 
+            "url": "https://www.nps.gov/common/uploads/cropped_image/primary/F5071D0A-08AD-54CA-F1CA14414484985D.jpg"
+          }, 
+          {
+            "aspectRatio": "1.0", 
+            "url": "https://www.nps.gov/common/uploads/cropped_image/secondary/F5071D0A-08AD-54CA-F1CA14414484985D.jpg"
+          }
+        ], 
+        "description": "", 
+        "title": "Gulpha Creek", 
+        "url": "https://www.nps.gov/common/uploads/cropped_image/F5071D0A-08AD-54CA-F1CA14414484985D.jpg"
+      }
+    ], 
+    "isReservationRequired": "false", 
+    "latitude": null, 
+    "location": "", 
+    "locationDescription": "<p>Hot Springs National Park has many locations to capture a unique and picturesque photograph. A few of our favorites include:</p> <ul> <li>Bathhouse Row</li> <li>Gulpha Gorge Campground</li> <li>Rick's Pond and the Stonebridge</li> <li>Goat Rock Overlook</li> <li>Balanced Rock </li> <li>Pagoda atop Hot Springs Mountain</li> </ul>", 
+    "longDescription": "<p>Photography is an important part of national park history. Photographers took pictures to show why special places needed protection. People were able to see how beautiful and unique park landscapes were even if they could not visit them in person. Today, professional and amateur photographers alike travel from around the world to capture scenic and historic vistas.</p> <h2>Iconic Locations</h2> <p>Hot Springs National Park has many locations to capture a unique and picturesque photograph. A few of our favorites include:</p> <ul> <li>Bathhouse Row</li> <li>Gulpha Gorge Campground</li> <li>Rick's Pond and the Stonebridge</li> <li>Goat Rock Overlook</li> <li>Balanced Rock </li> <li>Pagoda atop Hot Springs Mountain</li> </ul> <h2>Safety First!</h2> <h3>Zoom with your lens.</h3> <p>Never approach or pursue animals to take their picture. Wild animals can become aggressive without warning or carry infectous diseases.</p> <h3>Park in roadside pullouts.</h3> <p>Don't block traffic to take pictures. Keep roads clear and stay with your vehicle if you encounter heavy traffic. Don’t drive or park on roadside vegetation.</p> <h3>Leave the drone at home.</h3> <p>The launching, landing, or operation of unmanned aircraft is prohibited in Hot Springs National Park.</p>", 
+    "longitude": null, 
+    "name": "Hot Springs", 
+    "parkCode": "hosp", 
+    "petsDescription": "<p>Pets must be kept on a leash while in the park.</p>", 
+    "relatedOrganizations": [], 
+    "relatedParks": [
+      {
+        "designation": "National Park", 
+        "fullName": "Hot Springs National Park", 
+        "name": "Hot Springs", 
+        "parkCode": "hosp", 
+        "states": "AR", 
+        "url": "https://www.nps.gov/hosp/index.htm"
+      }
+    ], 
+    "relevanceScore": "1.0", 
+    "reservationDescription": "", 
+    "season": [
+      "Winter", 
+      "Spring", 
+      "Summer", 
+      "Fall"
+    ], 
+    "seasonDescription": "", 
+    "shortDescription": "Photography is an important part of national park history. Photographers took pictures to show why special places needed protection. People were able to see how beautiful and unique park landscapes were even if they could not visit them in person. Today, professional and amateur photographers alike travel from around the world to capture scenic and historic vistas.", 
+    "states": "AR", 
+    "tags": [], 
+    "timeOfDay": [
+      "Day", 
+      "Night", 
+      "Dawn", 
+      "Dusk"
+    ], 
+    "timeOfDayDescription": "", 
+    "title": "Photography in the Park", 
+    "topics": [
+      {
+        "id": "9C9FCBB6-360B-4743-8155-6F9341CBE01B", 
+        "name": "Scenic Views"
+      }
+    ], 
+    "url": "https://www.nps.gov/thingstodo/photography-in-the-park.htm", 
+    "url_1": "https://www.nps.gov/hosp/index.htm"
+  }, 
+  {
+    "accessibilityInformation": "Birdwatching often requires moments of quiet observation and keen listening. Most birders will often hear a bird before they see one. The two most accessible places for birdwatching are along the Grand Promenade, which is at least a 6 feet wide, .5 mile paved brick pathway with a grade of 3.7%; and, Whittington Park which offers a 1.2 mile flat, gravel loop trail with a grade of 0,6%, and offers many benches for sitting. ", 
+    "activities": [
+      {
+        "id": "5A2C91D1-50EC-4B24-8BED-A2E11A1892DF", 
+        "name": "Birdwatching"
+      }
+    ], 
+    "activityDescription": "", 
+    "age": "", 
+    "ageDescription": "", 
+    "amenities": null, 
+    "arePetsPermitted": "true", 
+    "arePetsPermittedWithRestrictions": "false", 
+    "credit": "", 
+    "designation": "National Park", 
+    "doFeesApply": "false", 
+    "duration": "", 
+    "durationDescription": "", 
+    "feeDescription": "", 
+    "fullName": "Hot Springs National Park", 
+    "geometryPoiId": "", 
+    "id": "C95CF0F0-C443-4909-B4AC-CC892EF34CF7", 
+    "images": [
+      {
+        "altText": "Bird with red head searches for food in tree", 
+        "caption": "", 
+        "credit": "", 
+        "crops": [
+          {
+            "aspectRatio": "3.0", 
+            "url": "https://www.nps.gov/common/uploads/cropped_image/primary/9FAEA8A3-F761-977F-D2484745B22E98CB.jpg"
+          }, 
+          {
+            "aspectRatio": "1.0", 
+            "url": "https://www.nps.gov/common/uploads/cropped_image/secondary/9FAEA8A3-F761-977F-D2484745B22E98CB.jpg"
+          }
+        ], 
+        "description": "", 
+        "title": "", 
+        "url": "https://www.nps.gov/common/uploads/cropped_image/9FAEA8A3-F761-977F-D2484745B22E98CB.jpg"
+      }
+    ], 
+    "isReservationRequired": "false", 
+    "latitude": null, 
+    "location": "", 
+    "locationDescription": "Birdwatching is possible throughout the park, all year long. Some of the more popular places to birdwatch are along the Grand Promenade (right behind Bathhouse Row), along the West Mountain Loop trail, and along the Upper Dogwood trail. ", 
+    "longDescription": "<p>Birds are everywhere. They soar overhead, flit through branches, walk on the ground, and swim in the water. From the tiny calliope hummingbird to the gigantic California condor, a great diversity of birds finds a home in the national parks. Even more species pass through during migration. Casual observers and hardcore birders alike can experience the joy of birds and birding in a national park.<br /> <br /> Hot Springs National Park supports a variety of song birds, wild turkey, raptors and other migratory birds. Birding is possible all year long, as the species often change with the spring and fall migrations.<br /> <br /> The Grand Promenade is great place to see many types of birds as it hosts both deciduous and evergreen trees and shrubs. West Mountain Loop trail and the Hot Springs Mountain Loop trail also offer great birdwatching opportunities.</p>", 
+    "longitude": null, 
+    "name": "Hot Springs", 
+    "parkCode": "hosp", 
+    "petsDescription": "All pets must be kept on a leash while in the national park.", 
+    "relatedOrganizations": [], 
+    "relatedParks": [
+      {
+        "designation": "National Park", 
+        "fullName": "Hot Springs National Park", 
+        "name": "Hot Springs", 
+        "parkCode": "hosp", 
+        "states": "AR", 
+        "url": "https://www.nps.gov/hosp/index.htm"
+      }
+    ], 
+    "relevanceScore": "1.0", 
+    "reservationDescription": "", 
+    "season": [
+      "Winter", 
+      "Spring", 
+      "Summer", 
+      "Fall"
+    ], 
+    "seasonDescription": "", 
+    "shortDescription": "Birds are everywhere. They soar overhead, flit through branches, walk on the ground, and swim in the water. From the tiny calliope hummingbird to the gigantic California condor, a great diversity of birds finds a home in the national parks. Even more species pass through during migration. Casual observers and hardcore birders alike can experience the joy of birds and birding in a national park.", 
+    "states": "AR", 
+    "tags": [], 
+    "timeOfDay": [
+      "Day", 
+      "Dawn", 
+      "Dusk"
+    ], 
+    "timeOfDayDescription": "", 
+    "title": "Birdwatching in the Park", 
+    "topics": [
+      {
+        "id": "957EF2BD-AC6C-4B7B-BD9A-87593ADC6691", 
+        "name": "Birds"
+      }
+    ], 
+    "url": "https://www.nps.gov/thingstodo/birding-in-the-park.htm", 
+    "url_1": "https://www.nps.gov/hosp/index.htm"
+  }, 
+  {
+    "accessibilityInformation": "<p>At the Lamar Bathhouse, there is an entry ramp that is wide enough to accomodate mobility devices. There are double doors, which can be opened automatically. Service animals are permitted within the building.</p>", 
+    "activities": [
+      {
+        "id": "24380E3F-AD9D-4E38-BF13-C8EEB21893E7", 
+        "name": "Shopping"
+      }
+    ], 
+    "activityDescription": "", 
+    "age": "", 
+    "ageDescription": "", 
+    "amenities": null, 
+    "arePetsPermitted": "false", 
+    "arePetsPermittedWithRestrictions": "false", 
+    "credit": "", 
+    "designation": "National Park", 
+    "doFeesApply": "false", 
+    "duration": "", 
+    "durationDescription": "", 
+    "feeDescription": "", 
+    "fullName": "Hot Springs National Park", 
+    "geometryPoiId": "", 
+    "id": "4C2DE278-819A-41A6-835E-865A6ACA007C", 
+    "images": [
+      {
+        "altText": "Large rounded windows behind display cases of souvenirs", 
+        "caption": "Bathhouse Row Emporium in the Lamar Bathhouse", 
+        "credit": "NPS Photo/Mitch Smith", 
+        "crops": [
+          {
+            "aspectRatio": "1.78", 
+            "url": "https://www.nps.gov/common/uploads/cropped_image/primary/B43C11DD-E91A-DE38-0922B8E085A0648A.jpg"
+          }, 
+          {
+            "aspectRatio": "1.0", 
+            "url": "https://www.nps.gov/common/uploads/cropped_image/secondary/B43C11DD-E91A-DE38-0922B8E085A0648A.jpg"
+          }
+        ], 
+        "description": "", 
+        "title": "Bathhouse Row Emporium", 
+        "url": "https://www.nps.gov/common/uploads/cropped_image/B43C11DD-E91A-DE38-0922B8E085A0648A.jpg"
+      }
+    ], 
+    "isReservationRequired": "false", 
+    "latitude": "34.51219221217065", 
+    "location": "", 
+    "locationDescription": "<p>The Bathhouse Row Emporium is located within the historic Lamar Bathhouse. </p>", 
+    "longDescription": "<p>Visit the America’s National Parks™ Store at Hot Springs National Park to shop a curated selection of quality educational products and books that will help extend the park experience. Explore products in person or at the <a href=\"http://www.shopanp.org/\">America’s National Parks™ Online Store</a>. Your purchases in the park and online directly support educational programs at this park.</p> <p><strong>The park store is located at </strong>The Lamar Bathhouse, 301 Central Ave, Hot Springs, AR 71901</p> <p><strong>Operating Hours:</strong> Every day, 9 am - 5 pm CST</p>", 
+    "longitude": "-93.05365070628015", 
+    "name": "Hot Springs", 
+    "parkCode": "hosp", 
+    "petsDescription": "", 
+    "relatedOrganizations": [], 
+    "relatedParks": [
+      {
+        "designation": "National Park", 
+        "fullName": "Hot Springs National Park", 
+        "name": "Hot Springs", 
+        "parkCode": "hosp", 
+        "states": "AR", 
+        "url": "https://www.nps.gov/hosp/index.htm"
+      }
+    ], 
+    "relevanceScore": "1.0", 
+    "reservationDescription": "", 
+    "season": [
+      "Winter", 
+      "Spring", 
+      "Summer", 
+      "Fall"
+    ], 
+    "seasonDescription": "", 
+    "shortDescription": "Visit the America’s National Parks™ Store at Hot Springs National Park to shop a curated selection of quality educational products and books that will help extend the park experience. Explore products in person or at the America’s National Parks™ Online Store. Your purchases in the park and online directly support educational programs at this park.", 
+    "states": "AR", 
+    "tags": [
+      "shopping", 
+      "park store", 
+      "Midwest"
+    ], 
+    "timeOfDay": [
+      "Day"
+    ], 
+    "timeOfDayDescription": "<p>The park store is open 7 days a week from 9am to 5pm CST.</p>", 
+    "title": "The Bathhouse Row Emporium", 
+    "topics": [
+      {
+        "id": "28AEAE85-9DDA-45B6-981B-1CFCDCC61E14", 
+        "name": "African American Heritage"
+      }, 
+      {
+        "id": "0D00073E-18C3-46E5-8727-2F87B112DDC6", 
+        "name": "Animals"
+      }, 
+      {
+        "id": "69693007-2DF2-4EDE-BB3B-A25EBA72BDF5", 
+        "name": "Architecture and Building"
+      }, 
+      {
+        "id": "00F3C3F9-2D67-4802-81AE-CCEA5D3BA370", 
+        "name": "Arts"
+      }, 
+      {
+        "id": "12EA2B56-17EC-410A-A10D-BFBA87A0669B", 
+        "name": "Explorers and Expeditions"
+      }, 
+      {
+        "id": "41B1A0A3-11FF-4F55-9CB9-034A7E28B087", 
+        "name": "Forests and Woodlands"
+      }, 
+      {
+        "id": "F0F97E32-2F29-41B4-AF98-9FBE8DAB36B1", 
+        "name": "Geology"
+      }, 
+      {
+        "id": "F16A7A2C-174D-4FD8-9203-8D8D8EAD644B", 
+        "name": "Geothermal"
+      }, 
+      {
+        "id": "2FC0C556-5B92-4217-AF03-AA395A207D7D", 
+        "name": "Hot Springs"
+      }, 
+      {
+        "id": "94262026-92F5-48E9-90EF-01CEAEFBA4FF", 
+        "name": "Grasslands"
+      }, 
+      {
+        "id": "4BE01DC5-52E6-4F18-8C9A-B22D65965F6D", 
+        "name": "Groundwater"
+      }, 
+      {
+        "id": "4B3CD083-7500-434B-A8C2-D355925E0245", 
+        "name": "Medicine"
+      }, 
+      {
+        "id": "101F4D51-F99D-45A6-BBB6-CD481E5FACED", 
+        "name": "Mountains"
+      }, 
+      {
+        "id": "A1BAF33E-EA84-4608-A888-4CEE9541F027", 
+        "name": "Native American Heritage"
+      }, 
+      {
+        "id": "F8C2FE93-DEB3-4B12-9A87-913E3E6B448D", 
+        "name": "Natural Sounds"
+      }, 
+      {
+        "id": "A7359FC4-DAD8-45F5-AF15-7FF62F816ED3", 
+        "name": "Night Sky"
+      }, 
+      {
+        "id": "4244F489-6813-4B7A-9D0C-20CE098C8FFF", 
+        "name": "Rock Landscapes and Features"
+      }, 
+      {
+        "id": "3CDB67A9-1EAC-408D-88EC-F26FA35E90AF", 
+        "name": "Schools and Education"
+      }, 
+      {
+        "id": "D1CF31DE-AFED-412B-9425-DD1FD4CBB5C7", 
+        "name": "Science, Technology and Innovation"
+      }, 
+      {
+        "id": "5BE55D7F-BDB6-4E3D-AC35-2D8EBB974417", 
+        "name": "Trails"
+      }, 
+      {
+        "id": "78E4F4AC-AF97-435A-8C2C-7FB8D67516ED", 
+        "name": "Unique Species"
+      }, 
+      {
+        "id": "846E5C56-E5AC-489C-B3BF-11F4C73F12C2", 
+        "name": "Urban America"
+      }, 
+      {
+        "id": "27BF8807-54EA-4A3D-B073-AA7AA361CD7E", 
+        "name": "Wars and Conflicts"
+      }, 
+      {
+        "id": "BA12B386-49EA-46B0-9121-FCACACC47538", 
+        "name": "Watersheds"
+      }
+    ], 
+    "url": "https://www.nps.gov/thingstodo/shopping-in-the-park.htm", 
+    "url_1": "https://www.nps.gov/hosp/index.htm"
+  }, 
+  {
+    "accessibilityInformation": "Whittington Trail is accessible by most mobility devices. The other trails on West Mountain are not ADA compliant. ", 
+    "activities": [
+      {
+        "id": "BFF8C027-7C8F-480B-A5F8-CD8CE490BFBA", 
+        "name": "Hiking"
+      }
+    ], 
+    "activityDescription": "<p>West Mountain is a great place to view wildlife, such as deer, squirrels, and birds. </p>", 
+    "age": "", 
+    "ageDescription": "<p>Whittington Park is the most child and stroller friendly trail on West Mountain. Age appropriateness is dependent upon stamina, comfort with uneven ground, and hiking capability. </p>", 
+    "amenities": null, 
+    "arePetsPermitted": "true", 
+    "arePetsPermittedWithRestrictions": "false", 
+    "credit": "", 
+    "designation": "National Park", 
+    "doFeesApply": "false", 
+    "duration": "40-240 Minutes", 
+    "durationDescription": "<p>The shortest trail on West Mountain is the Whittington Park Trail (1.1 miles). The other trails are interconnected and at their longest, creayote a 3.3 mile loop around the top of the mountain. The duration of your hike is largely dependent upon your hiking speed and which trails you decide to embark upon.</p>", 
+    "feeDescription": "", 
+    "fullName": "Hot Springs National Park", 
+    "geometryPoiId": "", 
+    "id": "044AFE45-A034-4A45-A1EC-74AC8D7D9173", 
+    "images": [
+      {
+        "altText": "Dirt hiking trail surrounded by dense forrest.", 
+        "caption": "People hiking on West Mountain.", 
+        "credit": "NPS Photo/Mitch Smith", 
+        "crops": [
+          {
+            "aspectRatio": "1.78", 
+            "url": "https://www.nps.gov/common/uploads/cropped_image/primary/9FDBEA41-B70C-2651-B152BA576FABF0C1.jpg"
+          }, 
+          {
+            "aspectRatio": "1.0", 
+            "url": "https://www.nps.gov/common/uploads/cropped_image/secondary/9FDBEA41-B70C-2651-B152BA576FABF0C1.jpg"
+          }
+        ], 
+        "description": "", 
+        "title": "Hiking Trail on West Mountain", 
+        "url": "https://www.nps.gov/common/uploads/cropped_image/9FDBEA41-B70C-2651-B152BA576FABF0C1.jpg"
+      }
+    ], 
+    "isReservationRequired": "false", 
+    "latitude": "34.507916520278975", 
+    "location": "Hot Springs National Park", 
+    "locationDescription": "The West Mountain trailheads are accessible via downtown Hot Springs (next to Grateful Head Pizza and Mountain Valley Water), Whittington Park, Prospect Street, or the top of West Mountain, off West Mountain Drive. ", 
+    "longDescription": "<p>The West Mountain trails are typically less traveled, providing greater opportunities for wildlife sightings. You can get to these trails via Whittington Park and the Canyon Trailhead. See the <a href=\"https://www.nps.gov/hosp/planyourvisit/images/West-Mountain-Trails-Map-Web-Resized.jpg\">West Mountain trail map</a> for more information.<br /> <br /> <strong><u>Easy:</u><br /> Whittington Trail</strong> - The flat, gravel trail is popular with joggers and walkers. Whittington Trail loops around Whittington Park.</p> <p style=\"margin-left: 40px;\">Distance (one way): 1.2 mi (1.9 km)<br /> Elevation gain: 647-685ft (197-209m)<br /> Grade: 0.6%<br />  </p> <p><strong><u>Moderate:</u></strong></p> <p><strong>Oak Trail</strong> -<strong> </strong>The northeastern end of Oak Trail is mostly flat. The trail is fairly steep for a short distance between West Mountain Trail and West Mountain Drive.</p> <p style=\"margin-left: 40px;\">Distance (one way): 1.0mi (1.6km)<br /> Elevattion gain: 698-922ft (213-281m)<br /> Grade: 4.2%</p> <p><strong>West Mountain Trail </strong>- Both sections of West Mountain Trail have gradual change in elevation. Note: West Mountain Trail can be made into a loop by using Mountian Top Trail (elevation change: 400 feet in this section).</p> <p style=\"margin-left: 40px;\">Distance (one way): 1.2mi (1.9km)<br /> Elevation gain: 926-992ft (282-302m)<br /> Grade: 1.1 %</p> <p><br /> <u><strong>Strenuous: </strong></u></p> <p><strong>Canyon Trail - </strong>The West Mountain trails can be reached from downtown via Canyon Trail. The trailhead is behind the Mountain Valley Water building. The section between West Mountain Drive and West Mountain Trail is very steep.</p> <p style=\"margin-left: 40px;\">Distance (one way): 0.7mi (1.1km)<br /> Elevation gain: 626-933ft (191-303m)<br /> Grade: 10%<br />  </p> <p><strong>Mountain Top Trail</strong> - If hiking southward, the trail is strenous, as it gains elevation quickly. If hiking northward, there is a steady rise in elevation until you cross Sunset Trail; the trail descends steeply to the trailhead at Whittington Park.</p> <p style=\"margin-left: 40px;\">Distance (one way): 1.5mi (2.4km)<br /> Elevation gain: 675-1100ft (206-335m)<br /> Grade: 5.4%</p>", 
+    "longitude": "-93.06975841565871", 
+    "name": "Hot Springs", 
+    "parkCode": "hosp", 
+    "petsDescription": "Pets on leashes are allowed. Owners must clean up after their pets.", 
+    "relatedOrganizations": [], 
+    "relatedParks": [
+      {
+        "designation": "National Park", 
+        "fullName": "Hot Springs National Park", 
+        "name": "Hot Springs", 
+        "parkCode": "hosp", 
+        "states": "AR", 
+        "url": "https://www.nps.gov/hosp/index.htm"
+      }
+    ], 
+    "relevanceScore": "1.0", 
+    "reservationDescription": "", 
+    "season": [
+      "Winter", 
+      "Spring", 
+      "Summer", 
+      "Fall"
+    ], 
+    "seasonDescription": "Trails are accessible and enjoyable all year long.", 
+    "shortDescription": "The West Mountain trails are less traveled, providing greater opportunities for wildlife sightings. You can get to these trails via Whittington Park and the Canyon Trailhead. See the West Mountain trail map for more information.", 
+    "states": "AR", 
+    "tags": [
+      "Hot Springs National Park", 
+      "hiking", 
+      "west mountain"
+    ], 
+    "timeOfDay": [
+      "Day", 
+      "Dawn", 
+      "Dusk"
+    ], 
+    "timeOfDayDescription": "West Mountain Road is open from 5 A.M. to 10 P.M.", 
+    "title": "An Overview: West Mountain Trails", 
+    "topics": [
+      {
+        "id": "101F4D51-F99D-45A6-BBB6-CD481E5FACED", 
+        "name": "Mountains"
+      }
+    ], 
+    "url": "https://www.nps.gov/thingstodo/hike-the-west-mountain-trails.htm", 
+    "url_1": "https://www.nps.gov/hosp/index.htm"
+  }, 
+  {
+    "accessibilityInformation": "Walkway around the Display Spring is accessible with a paved-flat surface. ", 
+    "activities": [
+      {
+        "id": "A0631906-9672-4583-91DE-113B93DB6B6E", 
+        "name": "Self-Guided Tours - Walking"
+      }
+    ], 
+    "activityDescription": "<p>Visit one of the display springs in Hot Springs National Park.</p>", 
+    "age": "", 
+    "ageDescription": "All ages, but minors must be with an adult, parent, or guardian as the hot spring's water is on average 143 degrees F. ", 
+    "amenities": null, 
+    "arePetsPermitted": "true", 
+    "arePetsPermittedWithRestrictions": "false", 
+    "credit": "", 
+    "designation": "National Park", 
+    "doFeesApply": "false", 
+    "duration": "", 
+    "durationDescription": "", 
+    "feeDescription": "", 
+    "fullName": "Hot Springs National Park", 
+    "geometryPoiId": "", 
+    "id": "C14E7C43-1E3B-494F-8E99-C971A84884EC", 
+    "images": [
+      {
+        "altText": "A hot spring with a rock foundation around it.", 
+        "caption": "Display Springs behind the Maurice Bathhouse.", 
+        "credit": "NPS Photo/Mitch Smith", 
+        "crops": [
+          {
+            "aspectRatio": "1.78", 
+            "url": "https://www.nps.gov/common/uploads/cropped_image/primary/3AE0876F-EC5D-C124-E025B221A3C7A0DE.jpg"
+          }, 
+          {
+            "aspectRatio": "1.0", 
+            "url": "https://www.nps.gov/common/uploads/cropped_image/secondary/3AE0876F-EC5D-C124-E025B221A3C7A0DE.jpg"
+          }
+        ], 
+        "description": "", 
+        "title": "Display Spring", 
+        "url": "https://www.nps.gov/common/uploads/cropped_image/3AE0876F-EC5D-C124-E025B221A3C7A0DE.jpg"
+      }
+    ], 
+    "isReservationRequired": "false", 
+    "latitude": "34.51368984316456", 
+    "location": "Behind the Maurice Bathhouse", 
+    "locationDescription": "The Spring is located behind the Maurice Bathhouse and to the left of Steven's Balustrade. ", 
+    "longDescription": "<p>Located directly behind the Maurice Bathhouse, this spring fissures out of a hillside and flows into a shallow pool below. Shaded by trees, surrounded by mosses and blue-green algae, this is a great place to relax and listen to the sounds of running water.</p>", 
+    "longitude": "-93.05310940762766", 
+    "name": "Hot Springs", 
+    "parkCode": "hosp", 
+    "petsDescription": "Pets must be kept on a leash. Please clean up after your pet.", 
+    "relatedOrganizations": [], 
+    "relatedParks": [
+      {
+        "designation": "National Park", 
+        "fullName": "Hot Springs National Park", 
+        "name": "Hot Springs", 
+        "parkCode": "hosp", 
+        "states": "AR", 
+        "url": "https://www.nps.gov/hosp/index.htm"
+      }
+    ], 
+    "relevanceScore": "1.0", 
+    "reservationDescription": "", 
+    "season": [
+      "Winter", 
+      "Spring", 
+      "Summer", 
+      "Fall"
+    ], 
+    "seasonDescription": "The display spring is available for viewing all year long. ", 
+    "shortDescription": "Touch the Thermal Springs", 
+    "states": "AR", 
+    "tags": [
+      "Hot Springs National Park", 
+      "thermal springs", 
+      "Bathhouse Row", 
+      "display spring"
+    ], 
+    "timeOfDay": [
+      "Day", 
+      "Dawn", 
+      "Dusk"
+    ], 
+    "timeOfDayDescription": "The park is closed from 10pm - 5 am, daily.", 
+    "title": "Visit Display Springs", 
+    "topics": [
+      {
+        "id": "087E5290-E130-49C1-ADFB-DAFB0644DBE4", 
+        "name": "Mineral Deposits"
+      }, 
+      {
+        "id": "F16A7A2C-174D-4FD8-9203-8D8D8EAD644B", 
+        "name": "Geothermal"
+      }, 
+      {
+        "id": "2FC0C556-5B92-4217-AF03-AA395A207D7D", 
+        "name": "Hot Springs"
+      }
+    ], 
+    "url": "https://www.nps.gov/thingstodo/visit-display-springs.htm", 
+    "url_1": "https://www.nps.gov/hosp/index.htm"
+  }, 
+  {
+    "accessibilityInformation": "It is ADA accessible. ", 
+    "activities": [
+      {
+        "id": "A0631906-9672-4583-91DE-113B93DB6B6E", 
+        "name": "Self-Guided Tours - Walking"
+      }
+    ], 
+    "activityDescription": "<p>Located in the Arlington Lawn, the Hot Water Cascade is a place where you can touch the thermal water. Even though the water comes out of the ground at 147 degrees F, it is cool enough to touch by the time it reaches the pools. This is the largest visible spring in the Park. Hot water emanates from the hill side near the Grand Promenade and flows under the path, down a steep cliff into two pools.</p>", 
+    "age": "", 
+    "ageDescription": "<p>All ages are encouraged to view the thermal waters. Please use caution with children as the water is very hot. </p>", 
+    "amenities": null, 
+    "arePetsPermitted": "true", 
+    "arePetsPermittedWithRestrictions": "false", 
+    "credit": "", 
+    "designation": "National Park", 
+    "doFeesApply": "false", 
+    "duration": "15-45 Minutes", 
+    "durationDescription": "", 
+    "feeDescription": "", 
+    "fullName": "Hot Springs National Park", 
+    "geometryPoiId": "", 
+    "id": "9F3EFFC2-37C4-4588-8469-1B81C3C719D9", 
+    "images": [
+      {
+        "altText": "", 
+        "caption": "", 
+        "credit": "", 
+        "crops": [
+          {
+            "aspectRatio": "1.78", 
+            "url": "https://www.nps.gov/common/uploads/cropped_image/primary/415756D3-9782-29A2-B0FD1327A2A3E4C4.jpg"
+          }, 
+          {
+            "aspectRatio": "1.0", 
+            "url": "https://www.nps.gov/common/uploads/cropped_image/secondary/415756D3-9782-29A2-B0FD1327A2A3E4C4.jpg"
+          }
+        ], 
+        "description": "", 
+        "title": "", 
+        "url": "https://www.nps.gov/common/uploads/cropped_image/415756D3-9782-29A2-B0FD1327A2A3E4C4.jpg"
+      }
+    ], 
+    "isReservationRequired": "false", 
+    "latitude": "34.51597919066721", 
+    "location": "Arlington Lawn", 
+    "locationDescription": "<p>The Hot Water Cascade is located on Arlington Lawn, against the hillside.</p>", 
+    "longDescription": "<h2>Touch the Thermal Springs</h2> <p>The Hot Water Cascade is a place where you can touch the thermal water. Even though the water comes out of the ground at 143 degrees F, it is cool enough to touch by the time it reaches the pools.</p> <p><br /> Located at Arlington Lawn, this is the largest visible spring in the Park. Hot water emanates from the hill side near the Grand Promenade and flows under the path, down a steep cliff into two pools.</p>", 
+    "longitude": "-93.05156230970168", 
+    "name": "Hot Springs", 
+    "parkCode": "hosp", 
+    "petsDescription": "Pets must be kept on a leash. Please clean up after your pet. Dog bags are available on Arlington Lawn.", 
+    "relatedOrganizations": [], 
+    "relatedParks": [
+      {
+        "designation": "National Park", 
+        "fullName": "Hot Springs National Park", 
+        "name": "Hot Springs", 
+        "parkCode": "hosp", 
+        "states": "AR", 
+        "url": "https://www.nps.gov/hosp/index.htm"
+      }
+    ], 
+    "relevanceScore": "1.0", 
+    "reservationDescription": "", 
+    "season": [
+      "Winter", 
+      "Spring", 
+      "Summer", 
+      "Fall"
+    ], 
+    "seasonDescription": "", 
+    "shortDescription": "Located at Arlington Lawn, this is the largest visible spring in the Park. Hot water emanates from the hill side near the Grand Promenade and flows under the path, down a steep cliff into two pools.", 
+    "states": "AR", 
+    "tags": [
+      "hot springs mountain", 
+      "Hot Springs National Park", 
+      "Hot springs", 
+      "Hot water cascade"
+    ], 
+    "timeOfDay": [
+      "Day", 
+      "Dawn", 
+      "Dusk"
+    ], 
+    "timeOfDayDescription": "Arlington Lawn is open from 5am - 10pm.", 
+    "title": "Visit the Hot Water Cascade", 
+    "topics": [
+      {
+        "id": "F16A7A2C-174D-4FD8-9203-8D8D8EAD644B", 
+        "name": "Geothermal"
+      }, 
+      {
+        "id": "2FC0C556-5B92-4217-AF03-AA395A207D7D", 
+        "name": "Hot Springs"
+      }
+    ], 
+    "url": "https://www.nps.gov/thingstodo/visit-the-hot-water-cascade.htm", 
+    "url_1": "https://www.nps.gov/hosp/index.htm"
+  }, 
+  {
+    "accessibilityInformation": "The trail is dirt and gravel with uneven footing. It is not ADA accessible.", 
+    "activities": [
+      {
+        "id": "BFF8C027-7C8F-480B-A5F8-CD8CE490BFBA", 
+        "name": "Hiking"
+      }
+    ], 
+    "activityDescription": "", 
+    "age": "", 
+    "ageDescription": "<p>All ages, but its is the most difficult and longest trail in Hot Springs National Park. Crossing all types of terrain, the trail is a 13-17 mile loop hike.</p>", 
+    "amenities": null, 
+    "arePetsPermitted": "true", 
+    "arePetsPermittedWithRestrictions": "false", 
+    "credit": "", 
+    "designation": "National Park", 
+    "doFeesApply": "false", 
+    "duration": "6-9 Hours", 
+    "durationDescription": "", 
+    "feeDescription": "", 
+    "fullName": "Hot Springs National Park", 
+    "geometryPoiId": "", 
+    "id": "324B5135-6780-44F6-84AC-13F5132498E1", 
+    "images": [
+      {
+        "altText": "Hiking trail through a dense forest with the sun setting through the trees.", 
+        "caption": "Sunset Trail", 
+        "credit": "NPS Photo/Mitch Smith", 
+        "crops": [
+          {
+            "aspectRatio": "1.78", 
+            "url": "https://www.nps.gov/common/uploads/cropped_image/primary/3D2699FC-94CB-BD14-0E33D7A7DE09DF01.jpg"
+          }, 
+          {
+            "aspectRatio": "1.0", 
+            "url": "https://www.nps.gov/common/uploads/cropped_image/secondary/3D2699FC-94CB-BD14-0E33D7A7DE09DF01.jpg"
+          }
+        ], 
+        "description": "", 
+        "title": "Sunset Trail", 
+        "url": "https://www.nps.gov/common/uploads/cropped_image/3D2699FC-94CB-BD14-0E33D7A7DE09DF01.jpg"
+      }
+    ], 
+    "isReservationRequired": "false", 
+    "latitude": "34.5083985217701", 
+    "location": "Sunset Trail", 
+    "locationDescription": "<p>This trail is divided into three sections: West Mountain (2.8 miles), Sugarloaf Mountain (2.6 miles), and Stonebridge Road (3.8 miles). Sunset Trail can be combined with Hot Springs and North Mountain trails and West Mountain trails to complete a strenuous 15-17-mile loop hike.<br /> <br /> There are many false trails, or trail spurs, that diverge from Sunset Trail and lead outside of the park boundary, onto private property. Stay on the maintained Sunset Trail at all times. Pay attention to signage and follow the orange blazes. Please be respectful of our neighbors and avoid trespassing on private property.</p> <p><br /> <strong>West Mountain Section</strong></p> <p>The West Mountain section of Sunset Trail runs 2.8 miles between the West Mountain Summit and Blacksnake Road. Parking is available at both ends of the trail. Views of the southern portion of Hot Springs National Park and Lake Hamilton are available along this section of the trail. The highest point in the park, Music Mountain (1405 feet), is located within the West Mountain section at the westernmost point of Sunset Trail.<br /> <br /> *Remain north of the communication towers on West Mountain at all times (keep right if hiking from West Mountain Summit to Blacksnake Road, and keep left if hiking from Blacksnake Road to West Mountain Summit).<br />  </p> <p><strong>Sugarloaf Mountain Section</strong></p> <p>The Sugarloaf Mountain section of Sunset Trail runs 2.6 miles between Blacksnake Road and Cedar Glades Road, traversing the ridge of Sugarloaf Mountain. Parking is available at both ends of the trail. Balanced Rock, an outcrop of Arkansas Novaculite, offers one of the most scenic vistas within the park. The 0.2-mile Balanced Rock trail spur branches off of Sunset Trail within a curve roughly one mile from Cedar Glades Road. The trail is very steep and rocky for a short distance near Cedar Glades Road.<br />  </p> <p><strong>Stonebridge Road Section</strong></p> <p>The Stonebridge Road section of Sunset Trail runs 3.8 miles between Cedar Glades Road and Gulpha Gorge Campground. Parking is available at both ends of the trail. This section of Sunset Trail passes through land on Stonebridge Road that was once part of the Fordyce family estate. Ricks Pond, an ideal area for aquatic wildlife viewing, is found here. Please be careful around Ricks Pond, and do not climb on or around stone structures. Although bridges lead across Ricks Pond, the land and trails on the other side of Ricks Pond are private property. Please be respectful of our neighbors and do not trespass on their land. The trail crosses Hwy 7 between Stonebridge Road and the Gulpha Gorge Campground. Near the Hwy 7 crossing, the trail runs parallel to Stonebridge Road and to Gorge Road. The 1.2-mile Fordyce Peaks Trail spur branches off of the northeastern corner of Sunset Trail, providing views of Fordyce Peaks. The trail is unmaintained beyond the national park boundary.<br /> <br /> *An old roadbed and power line near Cedar Glades Road can confuse hikers. Remain north of the water tank here (keep left if hiking from Cedar Glades Road to Gulpha Gorge Campground, and keep right if hiking from Gulpha Gorge Campground to Cedar Glades Road).</p>", 
+    "longDescription": "<p>The Sunset Trail is the longest trail in Hot Springs National Park, covering approximately 10 miles one way or complete the full 13-17 mile loop. This trail offers the most dynamic views of the park, as it crosses a variety of terrain and makes it way through more remote areas of the park following the inner edge of the park's boundary.<br /> <br /> The trail crosses three major roads, making it possible to break the entire trail up into smaller sections: West Mountain (2.8 miles), Sugarloaf Mountain (2.6 miles), and Stonebridge Road (3.8 miles).<br /> <br /> The Sunset Trail can be combined with Hot Springs Mountain trails (like the Gulpha Gorge Trail (.3 miles) and the Oertel Trail (1.4 miles) and West Mountain trails (like the Oak Trail (.7 miles), West Mountain Trail (1.6 miles), and Mountain Top Trail (.7 miles) to complete the strenuous 13 -17-mile loop hike. <br /> <br /> See the <a href=\"https://www.nps.gov/hosp/planyourvisit/images/Sunset-Trail-Map-Web-Resized.jpg\">Sunset Trail map</a> for more information.</p>", 
+    "longitude": "-93.06869109715588", 
+    "name": "Hot Springs", 
+    "parkCode": "hosp", 
+    "petsDescription": "Pets on leashes are allowed. Owners must clean up after their pets.", 
+    "relatedOrganizations": [], 
+    "relatedParks": [
+      {
+        "designation": "National Park", 
+        "fullName": "Hot Springs National Park", 
+        "name": "Hot Springs", 
+        "parkCode": "hosp", 
+        "states": "AR", 
+        "url": "https://www.nps.gov/hosp/index.htm"
+      }
+    ], 
+    "relevanceScore": "1.0", 
+    "reservationDescription": "", 
+    "season": [
+      "Winter", 
+      "Spring", 
+      "Summer", 
+      "Fall"
+    ], 
+    "seasonDescription": "The trail is accessible and enjoyable all year long.", 
+    "shortDescription": "Sunset Trail is the longest trail in Hot Springs National Park, covering approximately 10 miles one-way. Crossing all types of terrain, the trail makes its way through the most remote areas of the park. This trail is divided into three sections: West Mountain (2.8 miles), Sugarloaf Mountain (2.6 miles), and Stonebridge Road (3.8 miles). Sunset Trail can be combined with Hot Springs and North Mountain trails and West Mountain trails to complete a strenuous 15 mile loop hike.", 
+    "states": "AR", 
+    "tags": [
+      "hiking", 
+      "trails", 
+      "Hot Springs National Park"
+    ], 
+    "timeOfDay": [
+      "Day"
+    ], 
+    "timeOfDayDescription": "Trails are closed from 10pm - 5 am every day, all year long.", 
+    "title": "Sunset Trail", 
+    "topics": [
+      {
+        "id": "101F4D51-F99D-45A6-BBB6-CD481E5FACED", 
+        "name": "Mountains"
+      }
+    ], 
+    "url": "https://www.nps.gov/thingstodo/hikethe-sunset-trail.htm", 
+    "url_1": "https://www.nps.gov/hosp/index.htm"
+  }, 
+  {
+    "accessibilityInformation": "Hot Springs Mounatin Tower has an elevator to the observation decks.", 
+    "activities": [
+      {
+        "id": "A0631906-9672-4583-91DE-113B93DB6B6E", 
+        "name": "Self-Guided Tours - Walking"
+      }
+    ], 
+    "activityDescription": "The Mountain Tower allows for self-exploration at a leisurely pace. ", 
+    "age": "", 
+    "ageDescription": "All ages are welcome, but minors must be accompanied by adults while on the outdoor observation deck. ", 
+    "amenities": null, 
+    "arePetsPermitted": "false", 
+    "arePetsPermittedWithRestrictions": "false", 
+    "credit": "", 
+    "designation": "National Park", 
+    "doFeesApply": "true", 
+    "duration": "1-2 Hours", 
+    "durationDescription": "", 
+    "feeDescription": "<ul> <li> <p><strong>General Admission</strong> (12 to 54) – $10.00</p> </li> <li> <p><strong>Senior Citizens</strong> (55+) – $8.00</p> </li> <li> <p><strong>Military/Police/Firemen/First Responders</strong> – $7.00</p> </li> <li> <p><strong>Golden/Park Pass Holders</strong> – $6.00</p> </li> <li> <p><strong>Youth</strong> (5 -11) – $5.50</p> </li> <li> <p><strong>Children 4 and under</strong> – Free</p> </li> <li> <p><strong>Group rates for 15 +</strong> – Adult $4.00 | Youth $2.00</p> </li> </ul> <p>Free Parking. Handicap accessible.</p>", 
+    "fullName": "Hot Springs National Park", 
+    "geometryPoiId": "", 
+    "id": "9EC29C85-C983-409B-8C7E-A01879E2FB3C", 
+    "images": [
+      {
+        "altText": "Observation tower overlooking mountain.", 
+        "caption": "Hot Springs Mountain Tower", 
+        "credit": "NPS Photo/Mitch Smith", 
+        "crops": [
+          {
+            "aspectRatio": "1.78", 
+            "url": "https://www.nps.gov/common/uploads/cropped_image/primary/A51081BE-DD16-3249-6CDDBFAFFAF36320.jpg"
+          }, 
+          {
+            "aspectRatio": "1.0", 
+            "url": "https://www.nps.gov/common/uploads/cropped_image/secondary/A51081BE-DD16-3249-6CDDBFAFFAF36320.jpg"
+          }
+        ], 
+        "description": "", 
+        "title": "Hot Springs Mountain Tower", 
+        "url": "https://www.nps.gov/common/uploads/cropped_image/A51081BE-DD16-3249-6CDDBFAFFAF36320.jpg"
+      }
+    ], 
+    "isReservationRequired": "false", 
+    "latitude": "34.518255516877936", 
+    "location": "Hot Springs Mountain Tower", 
+    "locationDescription": "401 Hot Springs Mountain Dr, Hot Springs, AR 71901", 
+    "longDescription": "<p>The Hot Springs Mountain Tower is visible as you drive North on Central Ave., through downtown Hot Springs. Operated as a concession for the park and offers sweeping and dynamic views. There is an elevator that will take you 216 feet to the top of the Tower.<br /> <br /> The tower's upper observation deck is open-air and at an elevation of 1,256 feet above sea level. From there, visitors may overlook 140 square miles of surrounding countryside, including the entire park and a portion of the Ouachita Mountains. The lower observation deck, enclosed and air conditioned, contains exhibits highlighting park and local history. A gift shop is located at the base of the tower.<br /> <br /> Visit the <a href=\"http://www.hotspringstower.com/\">Mountain Tower's offical website</a> for operating hours, fees, and other information.</p>", 
+    "longitude": "-93.04555246473709", 
+    "name": "Hot Springs", 
+    "parkCode": "hosp", 
+    "petsDescription": "", 
+    "relatedOrganizations": [], 
+    "relatedParks": [
+      {
+        "designation": "National Park", 
+        "fullName": "Hot Springs National Park", 
+        "name": "Hot Springs", 
+        "parkCode": "hosp", 
+        "states": "AR", 
+        "url": "https://www.nps.gov/hosp/index.htm"
+      }
+    ], 
+    "relevanceScore": "1.0", 
+    "reservationDescription": "", 
+    "season": [
+      "Winter", 
+      "Spring", 
+      "Summer", 
+      "Fall"
+    ], 
+    "seasonDescription": "Seasonal hours of operation.", 
+    "shortDescription": "216 feet above Hot Springs Mountain and 1,256 feet above Sea level is the breathtaking panoramic view of the park and its surrounding countryside. Originally being made of wood in 1877, the tower was rebuilt with steel and an elevator in 1982 with both open and enclosed observation decks.", 
+    "states": "AR", 
+    "tags": [
+      "mountains", 
+      "scenic overlook", 
+      "hot springs mountain", 
+      "hot springs mountain tower", 
+      "Hot Springs National Park"
+    ], 
+    "timeOfDay": [
+      "Day", 
+      "Dusk"
+    ], 
+    "timeOfDayDescription": "November - January<br /> 9:00 am to 5:00 pm<br /> *Tower closes 30 minutes prior to store closing<br /> <br /> February<br /> 9:00 am to 6:00 pm<br /> *Tower closes 30 minutes prior to store closing<br /> <br /> March - May 21<br /> 9:00 am to 7:00 pm<br /> *Tower closes 30 minutes prior to store closing<br /> <br /> May 22 - September 6<br /> 9:00 am to 8:00 pm<br /> *Tower closes 30 minutes prior to store closing<br /> <br /> September 7 to October 31<br /> 9:00 am to 6:30pm<br /> *Tower closes 30 minutes prior to store closing<br />  ", 
+    "title": "Ride to the Top of Hot Springs Mountain Tower", 
+    "topics": [
+      {
+        "id": "101F4D51-F99D-45A6-BBB6-CD481E5FACED", 
+        "name": "Mountains"
+      }, 
+      {
+        "id": "9C9FCBB6-360B-4743-8155-6F9341CBE01B", 
+        "name": "Scenic Views"
+      }
+    ], 
+    "url": "https://www.nps.gov/thingstodo/ride-to-the-top-of-the-hot-springs-mountain-tower.htm", 
+    "url_1": "https://www.nps.gov/hosp/index.htm"
+  }, 
+  {
+    "accessibilityInformation": "Water jug stastions are wheelchair accessible.", 
+    "activities": [
+      {
+        "id": "42FD78B9-2B90-4AA9-BC43-F10E9FEA8B5A", 
+        "name": "Hands-On"
+      }
+    ], 
+    "activityDescription": "People have been traveling for hundreds of years to drink the mineral rich, thermal waters in Hot Springs National Park. Make your way to one of these fountains and join all the others who have done the same. ", 
+    "age": "", 
+    "ageDescription": "", 
+    "amenities": null, 
+    "arePetsPermitted": "true", 
+    "arePetsPermittedWithRestrictions": "false", 
+    "credit": "", 
+    "designation": "National Park", 
+    "doFeesApply": "false", 
+    "duration": "", 
+    "durationDescription": "", 
+    "feeDescription": "", 
+    "fullName": "Hot Springs National Park", 
+    "geometryPoiId": "", 
+    "id": "C5116913-B775-438F-A5A8-754E5FEE9E97", 
+    "images": [
+      {
+        "altText": "Person filling up glass water jugs.", 
+        "caption": "Thermal Spring Jug Station", 
+        "credit": "NPS Photo/Mitch Smith", 
+        "crops": [
+          {
+            "aspectRatio": "1.78", 
+            "url": "https://www.nps.gov/common/uploads/cropped_image/primary/6669ABCE-0EC1-9AC4-C2CBA16E02103EDB.jpg"
+          }, 
+          {
+            "aspectRatio": "1.0", 
+            "url": "https://www.nps.gov/common/uploads/cropped_image/secondary/6669ABCE-0EC1-9AC4-C2CBA16E02103EDB.jpg"
+          }
+        ], 
+        "description": "", 
+        "title": "Thermal Spring Jug Station", 
+        "url": "https://www.nps.gov/common/uploads/cropped_image/6669ABCE-0EC1-9AC4-C2CBA16E02103EDB.jpg"
+      }
+    ], 
+    "isReservationRequired": "false", 
+    "latitude": "34.512081494200714", 
+    "location": "", 
+    "locationDescription": "<h3>Thermal Spring Fountains</h3> <ul> <li>In front of the Libbey Memorial Physical Medicine Center on Reserve St. - suitable for filling jugs.</li> <li>In front of the National Park Service Administration Building on Reserve St. - suitable for filling jugs.</li> <li>Between the Hale and Maurice Bathhouses on the Bathhouse Row</li> <li>The Noble Fountain on Reserve St. (at the south entrance of the Grand Promenade)</li> <li>The Dripping Spring between the Hale and Maurice Bathhouses</li> <li>The Shell Fountain on the Stevens Balustrade (between the Fordyce and the Maurice Bathhouses)</li> <li>Outside the park boundaries at the Hill Wheatley Plaza on Central Ave. - suitable for filling jugs.</li> </ul> <h3>Cold Spring Fountains</h3> <ul> <li>Happy Hollow</li> <li>Whittington Spring</li> </ul>", 
+    "longDescription": "<h2>Drink the Water</h2> <p>Is the water from hot springs good to drink? Water from the hot springs is Hot Spring's National Park's primary resource. Congress first protected the hot springs in 1832, and it intended for the water to be used. Drinking the hot springs water is perfectly normal, even encouraged. Go ahead, \"quaff the elixir,\" as they used to say in the heyday of the spa. Thousands of visitors highly endorse the good quality of the hot springs water and fill bottles to take home.<br /> <br /> Below are the fountain locations for your enjoyment.</p> <h3>Thermal Spring Fountains</h3> <ul> <li>In front of the Libbey Memorial Physical Medicine Center on Reserve St. - suitable for filling jugs.</li> <li>In front of the National Park Service Administration Building on Reserve St. - suitable for filling jugs.</li> <li>Between the Hale and Maurice Bathhouses on the Bathhouse Row</li> <li>The Noble Fountain on Reserve St. (at the south entrance of the Grand Promenade)</li> <li>The Dripping Spring between the Hale and Maurice Bathhouses</li> <li>The Shell Fountain on the Stevens Balustrade (between the Fordyce and the Maurice Bathhouses)</li> <li>Outside the park boundaries at the Hill Wheatley Plaza on Central Ave. - suitable for filling jugs.</li> </ul> <h3>Cold Spring Fountains</h3> <ul> <li>Happy Hollow</li> <li>Whittington Spring</li> </ul> <p>These two fountains dispense water from cold springs, whose sources are different from the hot springs. Whittington Spring flows out of West Mountain, and Happy Hollow Spring flows out of North Mountain. The Arkansas Department of health requires formal treatment of these springs, and ozone filtration systems are used because they have been deemed the least intrusive of the acceptable methods. Very little ozone remains in the water by the time it reaches the spigot. There is no \"treated\" taste.<br /> <br /> The park provides spring water free of charge at all of its jug fountains. Regulations prohibit private individuals from selling any of the park's waters.</p>", 
+    "longitude": "-93.05318349583845", 
+    "name": "Hot Springs", 
+    "parkCode": "hosp", 
+    "petsDescription": "Pets must be kept on a leash while in Hot Springs National Park. Please pick up after your pet.", 
+    "relatedOrganizations": [], 
+    "relatedParks": [
+      {
+        "designation": "National Park", 
+        "fullName": "Hot Springs National Park", 
+        "name": "Hot Springs", 
+        "parkCode": "hosp", 
+        "states": "AR", 
+        "url": "https://www.nps.gov/hosp/index.htm"
+      }
+    ], 
+    "relevanceScore": "1.0", 
+    "reservationDescription": "", 
+    "season": [
+      "Winter", 
+      "Spring", 
+      "Summer", 
+      "Fall"
+    ], 
+    "seasonDescription": "Thermal and Cold Spring fountains are open and flowing all year long, unless noted otherwise.", 
+    "shortDescription": "Thousands of visitors highly endorse the good quality of the hot springs water and fill bottles to take home.", 
+    "states": "AR", 
+    "tags": [
+      "Hot springs", 
+      "Hot Springs National Park", 
+      "water"
+    ], 
+    "timeOfDay": [
+      "Day", 
+      "Night", 
+      "Dawn", 
+      "Dusk"
+    ], 
+    "timeOfDayDescription": "Fountains are available 24/7, unless noted otherwise.", 
+    "title": "Drink the Water", 
+    "topics": [
+      {
+        "id": "2FC0C556-5B92-4217-AF03-AA395A207D7D", 
+        "name": "Hot Springs"
+      }
+    ], 
+    "url": "https://www.nps.gov/thingstodo/drink-the-water.htm", 
+    "url_1": "https://www.nps.gov/hosp/index.htm"
+  }, 
+  {
+    "accessibilityInformation": "Please visit the individual bathhouse websites for service availability and health conditions.", 
+    "activities": [
+      {
+        "id": "42FD78B9-2B90-4AA9-BC43-F10E9FEA8B5A", 
+        "name": "Hands-On"
+      }
+    ], 
+    "activityDescription": "This is the most immersive way to experience the thermal springs. Soaking in the thermal springs is only permitted in the bathhouses. ", 
+    "age": "10", 
+    "ageDescription": "Buckstaff Bathhouse: Persons taking the baths and massages must be 10 years old or older.<br /> <br /> Quapaw Bathhouse: Person taking the baths must be 14 or older.", 
+    "amenities": null, 
+    "arePetsPermitted": "false", 
+    "arePetsPermittedWithRestrictions": "false", 
+    "credit": "", 
+    "designation": "National Park", 
+    "doFeesApply": "true", 
+    "duration": "60 Minutes", 
+    "durationDescription": "The duration of this activity is largely dependent upon what you choose to do. Soaking can take as little as an hour to as long as over 3 hours.", 
+    "feeDescription": "<p>The Buckstaff is the only bathhouse that offers a traditional bathing experience and has been in continuous operation since opening its doors in 1912. <a href=\"https://www.buckstaffbaths.com/\">Visit the Buckstaff Baths website to find out about taking a bath.</a><br /> <br /> Quapaw offers private baths, public pools, and modern day spa services. Visit the <a href=\"http://quapawbaths.com/\">Quapaw Baths </a>website for more information.</p>", 
+    "fullName": "Hot Springs National Park", 
+    "geometryPoiId": "", 
+    "id": "52BC18E4-BA7F-47C0-B24E-546F9FA9AAAA", 
+    "images": [
+      {
+        "altText": "Three story building that reads Buckstaff Baths.", 
+        "caption": "Buckstaff Bathhouse, 2020.", 
+        "credit": "NPS Photo/Mitch Smith", 
+        "crops": [
+          {
+            "aspectRatio": "1.78", 
+            "url": "https://www.nps.gov/common/uploads/cropped_image/primary/652C93ED-063D-46A0-531C0073720B9FF2.jpg"
+          }, 
+          {
+            "aspectRatio": "1.0", 
+            "url": "https://www.nps.gov/common/uploads/cropped_image/secondary/652C93ED-063D-46A0-531C0073720B9FF2.jpg"
+          }
+        ], 
+        "description": "", 
+        "title": "Buckstaff Bathhouse", 
+        "url": "https://www.nps.gov/common/uploads/cropped_image/652C93ED-063D-46A0-531C0073720B9FF2.jpg"
+      }
+    ], 
+    "isReservationRequired": "true", 
+    "latitude": "34.5136", 
+    "location": "Bathhouse Row", 
+    "locationDescription": "There are two bathhouses that are open to the public that offer soaking opportunities. The Quapaw Bathhouse (has a large domed roof) and the Buckstaff Bathhouse (has bright blue awnings). Both bathhouses are located on Bathhouse Row in downtown Hot Springs.", 
+    "longDescription": "<p>Even though there are no soaking opportunities outdoors, Bathhouse Row does have 2 available facilities that offer visitors the chance to fully submerge and relax in the thermal water. The thermal springs are piped directly into both of these bathhouses, offering users a true and authentic experience of the water.</p> <ol> <li><a href=\"https://www.buckstaffbaths.com/services\">The Buckstaff Bathhouse</a> - Orginally opened in 1912, the Buckstaff is the only facility on the Row that has never fully closed since it first started offering baths. For information about services, rates, and reservations, please <a href=\"https://www.buckstaffbaths.com/services\">visit their website</a> or call them directly at (501) 623-2308.</li> <li><a href=\"http://quapawbaths.com/\">The Quapaw Bathhouse</a> - The Quapaw Bathhouse offers modern day spa services with amenities like thermal pools, private baths, and a steam cave. For information about services, rates, and reservations, please <a href=\"http://quapawbaths.com/\">visit their website</a> or call them directly at (501) 609-9822.</li> </ol>", 
+    "longitude": "-93.0539", 
+    "name": "Hot Springs", 
+    "parkCode": "hosp", 
+    "petsDescription": "", 
+    "relatedOrganizations": [], 
+    "relatedParks": [
+      {
+        "designation": "National Park", 
+        "fullName": "Hot Springs National Park", 
+        "name": "Hot Springs", 
+        "parkCode": "hosp", 
+        "states": "AR", 
+        "url": "https://www.nps.gov/hosp/index.htm"
+      }
+    ], 
+    "relevanceScore": "1.0", 
+    "reservationDescription": "", 
+    "season": [
+      "Winter", 
+      "Spring", 
+      "Summer", 
+      "Fall"
+    ], 
+    "seasonDescription": "", 
+    "shortDescription": "Even though there are no soaking opportunities outdoors, Bathhouse Row does have 2 available facilities that offer visitors the chance to fully submerge and relax in the thermal water. The thermal springs are piped directly into both of these bathhouses, offering users a true and authentic experience of the water.", 
+    "states": "AR", 
+    "tags": [
+      "Hot springs", 
+      "Hot Springs National Park", 
+      "Bathhouse Row", 
+      "Bathhouse"
+    ], 
+    "timeOfDay": [
+      "Day"
+    ], 
+    "timeOfDayDescription": "", 
+    "title": "Soak in the Springs", 
+    "topics": [
+      {
+        "id": "2FC0C556-5B92-4217-AF03-AA395A207D7D", 
+        "name": "Hot Springs"
+      }
+    ], 
+    "url": "https://www.nps.gov/thingstodo/soak-in-the-springs.htm", 
+    "url_1": "https://www.nps.gov/hosp/index.htm"
+  }
+]
